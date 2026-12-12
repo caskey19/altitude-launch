@@ -6,19 +6,19 @@
 <title>Altitude Ithaca | Cannabis on South Hill (concept)</title>
 <meta name="description" content="A concept redesign for Altitude Ithaca, a licensed adult-use cannabis shop at 1429 Danby Rd on South Hill. Browse the menu, order ahead and pick up in store. For adults 21 and older.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#eef0f3">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23151319'/%3E%3Cpath d='M8 50 L24 30 L30 37 L40 16 L50 32 L56 50Z' fill='%23b7aad6' stroke='%23f4f3f6' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#f3eee4">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f3a2b'/%3E%3Cpath d='M8 50 L24 30 L30 37 L40 16 L50 32 L56 50Z' fill='%23c98d3f' stroke='%23f3eee4' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,500;6..96,600&family=Figtree:wght@400;500;600;700&family=Marcellus&display=swap" rel="stylesheet">
 <style>
-/* VOICE  quiet, confident, editorial: a gallery for one plant, then a well-kept shop
-   IDEA   one live plant on a white studio sweep; each scroll step is a numbered plate with a tall serif caption
-   PICTURE the 3D plant centred on the stage, the Altitude mountain rising behind it on plate 02
-   COLOUR studio white #eef0f3 dominant, ink #151319, mute #6d6a76, lavender #b7aad6 as the brand trace, gold #d9a640 only for the 21+ button
-   TYPE   Bodoni Moda caps, tight, for plate captions and section heads; Figtree for reading; Marcellus for the wordmark
-   LAYOUT preloader, 21+ gate, sticky stage with six plates and a side index, then the menu, first visit, questions, find us, warnings */
-:root{--bg:#eef0f3;--card:#f7f6f4;--ink:#151319;--mute:#6d6a76;--line:#d9d8de;--lav:#b7aad6;--gold:#d9a640;
+/* VOICE  slow, calm, expensive: restraint is the luxury
+   IDEA   one unbroken 3D film scrubbed by the scroll wheel: a bud wakes, is ground, packed, sealed and bagged for pickup
+   PICTURE the film fills the pinned stage; huge serif caps sit low across the frame, one short line beside them
+   COLOUR cream #f3eee4 throughout, deep forest #1f3a2b and soft amber #c98d3f as the only accents, ink #1b231d
+   TYPE   Bodoni Moda caps, tight, for the film headlines and section heads; Figtree for reading and the small-caps stage labels; Marcellus for the wordmark
+   LAYOUT 21+ gate, preloader, pinned film with five stages, scroll progress, then three strains, the full menu, visit and a minimal footer */
+:root{--bg:#f3eee4;--card:#ebe5d8;--ink:#1b231d;--mute:#6b6b5f;--line:#dcd4c4;--forest:#1f3a2b;--forest-2:#2c4d3a;--amber:#c98d3f;
  --ease:cubic-bezier(.23,1,.32,1);--display:'Bodoni Moda',Didot,'Bodoni 72',Georgia,serif;--mark:Marcellus,Georgia,serif;color-scheme:light}
 *{box-sizing:border-box;min-width:0}html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-size-adjust:100%}
 a,button,label,summary{touch-action:manipulation}
@@ -29,145 +29,136 @@ img,canvas{display:block;max-width:100%}a{color:inherit;text-decoration:none}h1,
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
 :focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.cap-title{font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:-.035em;line-height:.86;font-optical-sizing:auto}
-.btn{display:inline-flex;align-items:center;gap:10px;height:44px;padding:0 6px 0 20px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;font-size:14px;transition:transform 160ms var(--ease),background-color 200ms ease}
-.btn i{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:#fff;color:var(--ink);font-style:normal;font-size:15px;transition:transform 300ms var(--ease)}
-@media(hover:hover) and (pointer:fine){.btn:hover{background:#2b2833}.btn:hover i{transform:translateX(2px)}}
+.cap-title{font-family:var(--display);font-weight:500;text-transform:uppercase;letter-spacing:-.045em;line-height:.84;font-optical-sizing:auto}
+.label{font-size:11px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:46px;padding:0 24px;border-radius:999px;background:var(--forest);color:var(--bg);font-weight:600;font-size:14px;transition:transform 160ms var(--ease),background-color 200ms ease}
+@media(hover:hover) and (pointer:fine){.btn:hover{background:var(--forest-2)}}
 .btn:active{transform:scale(.97)}
-.btn.plain{padding:0 20px}
-.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 30%,transparent);padding:0 20px}
-.btn.gold{background:var(--gold);color:var(--ink);padding:0 22px}
-.logo{font-family:var(--mark);font-size:20px;letter-spacing:.14em;line-height:1;display:inline-flex;align-items:center;gap:9px}
-.logo svg{width:28px;height:16px;flex:none}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1px color-mix(in srgb,currentColor 30%,transparent)}
+.btn.amber{background:var(--amber);color:var(--ink)}
+.logo{font-family:var(--mark);font-size:21px;letter-spacing:.14em;line-height:1;display:inline-flex;align-items:center;gap:9px;color:var(--forest)}
+.logo svg{width:30px;height:17px;flex:none}
 
 /* header */
-.top{position:fixed;inset:0 0 auto 0;z-index:40;height:calc(64px + env(safe-area-inset-top,0px));display:flex;align-items:center;gap:36px;padding:env(safe-area-inset-top,0px) max(2.8vw,env(safe-area-inset-right,0px)) 0 max(2.8vw,env(safe-area-inset-left,0px));transition:background-color 300ms ease}
-.top.solid{background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-.top nav{display:flex;gap:26px;font-size:13px;color:var(--mute)}
+.top{position:fixed;inset:0 0 auto 0;z-index:40;height:calc(68px + env(safe-area-inset-top,0px));display:flex;align-items:center;gap:40px;padding:env(safe-area-inset-top,0px) max(3vw,env(safe-area-inset-right,0px)) 0 max(3vw,env(safe-area-inset-left,0px));transition:background-color 300ms ease}
+.top.solid{background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.top nav{display:flex;gap:28px;font-size:13px;color:var(--mute)}
 .top nav a:hover{color:var(--ink)}
-.cartbtn{margin-left:auto;height:36px;padding:0 5px 0 16px;font-size:13px}
-.cartbtn b{display:grid;place-items:center;min-width:26px;height:26px;padding:0 7px;border-radius:999px;background:#fff;color:var(--ink);font-size:12px}
+.cartbtn{margin-left:auto;height:36px;padding:0 6px 0 16px;font-size:13px;background:var(--ink)}
+.cartbtn b{display:grid;place-items:center;min-width:24px;height:24px;padding:0 7px;border-radius:999px;background:var(--bg);color:var(--ink);font-size:11.5px}
 
-/* preloader + age gate */
-.pre{position:fixed;inset:0;z-index:60;background:var(--bg);display:grid;place-items:center;transition:opacity 600ms ease,visibility 600ms}
+/* age gate + preloader */
+.gate{position:fixed;inset:0;z-index:70;background:var(--bg);display:grid;place-items:center;padding:24px}
+.gate[hidden]{display:none}
+.gate .box{max-width:460px;text-align:center}
+.gate .logo{justify-content:center;font-size:24px}
+.gate h2{font-size:clamp(52px,9vw,84px);margin:34px 0 16px;color:var(--forest)}
+.gate p{color:var(--mute);margin-bottom:30px}
+.gate .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.gate .no{display:none;margin:18px 0 0;color:#8a4b16}
+.gate small{display:block;margin-top:30px;color:var(--mute);font-size:12px}
+.pre{position:fixed;inset:0;z-index:60;background:var(--bg);display:grid;place-items:center;transition:opacity 700ms ease,visibility 700ms}
 .pre.gone{opacity:0;visibility:hidden}
-.pre-in{display:grid;justify-items:center;gap:20px}
-.pre .logo{font-size:clamp(34px,5vw,64px);flex-direction:column;gap:16px}
-.pre .logo svg{width:clamp(90px,10vw,140px);height:auto}
-.pre-row{display:flex;align-items:center;gap:16px;font-size:12px;color:var(--mute)}
-.pre-bar{width:150px;height:1px;background:var(--line);overflow:hidden}
-.pre-bar i{display:block;height:100%;width:100%;background:var(--ink);transform:scaleX(0);transform-origin:left}
+.pre-in{display:grid;justify-items:center;gap:22px}
+.pre .logo{font-size:clamp(30px,4vw,52px);flex-direction:column;gap:16px}
+.pre .logo svg{width:clamp(80px,9vw,120px);height:auto}
+.pre-row{display:flex;align-items:center;gap:16px;font-size:11px;letter-spacing:.2em;color:var(--mute)}
+.pre-bar{width:140px;height:1px;background:var(--line);overflow:hidden}
+.pre-bar i{display:block;height:100%;width:100%;background:var(--forest);transform:scaleX(0);transform-origin:left}
 .pre-count{font-variant-numeric:tabular-nums;width:3ch}
 .pre-skip{position:absolute;bottom:32px;font-size:12px;color:var(--mute);text-decoration:underline;text-underline-offset:3px}
-.gate{position:fixed;inset:0;z-index:70;background:rgba(238,240,243,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:grid;place-items:center;padding:20px}
-.gate[hidden]{display:none}
-.gate .box{background:#fff;border-radius:28px;padding:44px 34px 32px;max-width:440px;text-align:center;box-shadow:0 40px 80px -40px rgba(21,19,25,.35)}
-.gate .logo{justify-content:center}
-.gate h2{font-size:46px;margin:26px 0 14px}
-.gate p{color:var(--mute);margin-bottom:26px}
-.gate .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.gate .no{display:none;margin:18px 0 0;color:#a0571c}
-.gate small{display:block;margin-top:22px;color:var(--mute);font-size:12px;line-height:1.45}
 
-/* the sticky stage */
+/* the pinned film */
 .root{position:relative}
-.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;container-type:size;isolation:isolate;background:radial-gradient(120% 90% at 50% 38%,#f7f7f9 0%,#eef0f3 52%,#e5e6ec 100%);touch-action:pan-y}
-.stage>canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;cursor:grab;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
-.stage>canvas:active{cursor:grabbing}
-.back,.front{position:absolute;inset:0;pointer-events:none}
-.back{z-index:1}.front{z-index:3}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;container-type:size;isolation:isolate;background:radial-gradient(110% 80% at 50% 36%,#f8f4ec 0%,#f3eee4 55%,#e9e2d4 100%);touch-action:pan-y}
+.stage>canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2}
+.grain{position:absolute;inset:0;z-index:4;pointer-events:none;opacity:.09;mix-blend-mode:multiply;background-size:220px 220px}
+.vig{position:absolute;inset:0;z-index:3;pointer-events:none;background:radial-gradient(120% 95% at 50% 42%,transparent 58%,rgba(120,100,70,.14) 100%)}
+.front{position:absolute;inset:0;z-index:5;pointer-events:none}
 .front a,.front button{pointer-events:auto}
 .fx{position:absolute;opacity:0;visibility:hidden;will-change:opacity,transform}
-
-.plate{width:min(25cqw,420px)}
-.plate.r{left:63cqw;top:30cqh}
-.plate.l{left:6cqw;top:30cqh}
-.eyebrow{font-size:11.5px;color:var(--mute);margin-bottom:14px}
-.plate h1,.plate h2{font-size:clamp(40px,4.5cqw,84px)}
-.plate p{font-size:13.5px;color:var(--mute);max-width:30em;margin-top:18px;line-height:1.55}
-.plate .btn{margin-top:22px}
-.num{left:3.2cqw;bottom:4cqh;font-family:var(--display);font-weight:500;font-size:clamp(28px,2.6cqw,44px);line-height:1;letter-spacing:-.02em}
-.ghost-word{left:4cqw;top:24cqh;font-size:12cqw;color:#e3e4ea;white-space:nowrap}
-.index{position:absolute;right:2.8cqw;top:50%;transform:translateY(-50%);z-index:4;display:grid;gap:6px;text-align:right}
-.index button{font-size:11px;color:#9a98a4;display:flex;align-items:center;justify-content:flex-end;gap:8px;min-height:24px;transition:color 200ms ease}
-.index button:after{content:"";width:10px;height:1px;background:currentColor;transition:width 300ms var(--ease)}
-.index button[aria-current=true]{color:var(--ink);font-weight:600}
-.index button[aria-current=true]:after{width:22px}
-.hint{left:50%;transform:translateX(-50%);bottom:4.4cqh;font-size:11.5px;color:var(--mute);display:flex;align-items:center;gap:10px}
-.hint svg{width:30px;height:12px}
-
-/* plate 05: floating product notes */
-.note{background:#fff;border-radius:6px;padding:12px 14px 12px;width:150px;box-shadow:0 18px 30px -18px rgba(21,19,25,.35);font-size:11.5px;color:var(--mute);line-height:1.35}
-.note b{display:block;font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:-.02em;font-size:17px;color:var(--ink);margin-bottom:6px}
-.note svg{display:block;width:100%;height:28px;margin-bottom:8px}
-.note strong{display:block;color:var(--ink);font-weight:600;font-size:12px}
-.n1{left:18cqw;top:30cqh;transform:rotate(-6deg)}
-.n2{left:31cqw;top:18cqh;transform:rotate(4deg)}
-.n3{left:16cqw;top:60cqh;transform:rotate(3deg)}
-
+.copy{left:3.4cqw;right:3.4cqw;bottom:6cqh;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,20em);gap:18px 5cqw;align-items:end}
+.copy .label{grid-column:1/-1;margin-bottom:-2px}
+.copy h1,.copy h2{font-size:clamp(54px,9.4cqw,200px);color:var(--forest)}
+.copy p{font-size:14px;color:var(--mute);line-height:1.55;padding-bottom:1.2cqw}
+.copy .btn{margin-top:16px}
+.scrollhint{left:50%;bottom:4cqh;translate:-50% 0;display:grid;justify-items:center;gap:10px;font-size:10.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--mute);z-index:5;pointer-events:none;position:absolute}
+.scrollhint i{width:1px;height:38px;background:linear-gradient(var(--mute),transparent)}
+.progress{position:absolute;z-index:5;right:3.2cqw;top:50%;translate:0 -50%;display:grid;justify-items:end;gap:14px;pointer-events:auto}
+.progress .track{position:absolute;right:0;top:0;bottom:0;width:1px;background:var(--line)}
+.progress .fill{position:absolute;right:0;top:0;width:1px;height:100%;background:var(--forest);transform-origin:top;transform:scaleY(0)}
+.progress button{position:relative;padding-right:16px;font-size:10.5px;letter-spacing:.18em;color:#a39e8e;transition:color 200ms ease;min-height:24px}
+.progress button[aria-current=true]{color:var(--forest);font-weight:600}
 @container (max-width:760px){
- .plate,.plate.r,.plate.l{left:6cqw;right:6cqw;width:auto;top:auto;bottom:11cqh}
- .plate h1,.plate h2{font-size:clamp(38px,12cqw,60px)}
- .plate p{font-size:13.5px;margin-top:12px}
- .plate .btn{margin-top:14px}
- .index,.hint,.ghost-word{display:none}
- .num{left:auto;right:6cqw;top:80px;bottom:auto}
- .note{width:122px;padding:10px}.note b{font-size:15px}.note svg{height:20px}
- .n1{left:4cqw;top:16cqh}.n2{left:auto;right:5cqw;top:13cqh}.n3{left:auto;right:7cqw;top:34cqh}
+ .copy{left:6cqw;right:6cqw;bottom:7cqh;grid-template-columns:1fr;gap:12px}
+ .copy h1,.copy h2{font-size:clamp(44px,13.5cqw,80px)}
+ .copy p{padding:0;max-width:30em}
+ .scrollhint{display:none}
+ .progress{top:auto;bottom:auto;right:5cqw;top:86px;translate:none;gap:6px}
+ .progress button{font-size:0;padding-right:10px;min-height:12px}
+ .progress button:after{content:attr(data-n);font-size:9.5px;letter-spacing:.12em}
 }
 @container (max-height:520px) and (min-aspect-ratio:1/1){
- .plate,.plate.r,.plate.l{left:auto;right:5cqw;width:42cqw;top:72px;bottom:auto}
- .plate h1,.plate h2{font-size:36px}.plate p{display:none}
- .index,.notes-float,.n1,.n2,.n3,.ghost-word{display:none}
+ .copy{left:auto;right:5cqw;width:44cqw;bottom:auto;top:76px;grid-template-columns:1fr}
+ .copy h1,.copy h2{font-size:40px}.copy p{display:none}
+ .progress{display:none}
 }
 
-/* normal-flow sections */
-.wrap{width:min(1240px,calc(100% - 48px));margin-inline:auto}
-.band{padding:clamp(80px,10vw,140px) 0}
-.sec-num{font-family:var(--display);font-weight:500;font-size:40px;line-height:1;margin-bottom:28px}
-.head{display:flex;justify-content:space-between;align-items:end;gap:24px 56px;flex-wrap:wrap;margin-bottom:34px}
-.head h2{font-size:clamp(40px,5.6vw,84px)}
-.head p{color:var(--mute);font-size:14px;max-width:34em}
+/* after the film */
+.wrap{width:min(1280px,calc(100% - 48px));margin-inline:auto}
+.band{padding:clamp(90px,11vw,160px) 0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px 56px;flex-wrap:wrap;margin-bottom:44px}
+.head h2{font-size:clamp(44px,6.4vw,104px);color:var(--forest)}
+.head p{color:var(--mute);font-size:14px;max-width:32em}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.feat .shot{aspect-ratio:4/5;background:var(--card);border-radius:3px;overflow:hidden}
+.feat .shot canvas{width:100%;height:100%;object-fit:cover;transition:transform 900ms var(--ease)}
+@media(hover:hover){.feat:hover .shot canvas{transform:scale(1.035)}}
+.feat .row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;margin-top:18px}
+.feat h3{font-family:var(--display);font-weight:500;text-transform:uppercase;letter-spacing:-.035em;font-size:34px;line-height:.9;color:var(--forest)}
+.feat .price{font-weight:600}
+.feat dl{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;margin:14px 0 18px;font-size:13px;border-top:1px solid var(--line);padding-top:12px}
+.feat dt{color:var(--mute)}.feat dd{margin:0}
+@media(max-width:860px){.three{grid-template-columns:1fr;gap:56px}}
 
-/* store */
-.shop{background:#f4f4f6}
-.bar{position:sticky;top:calc(64px + env(safe-area-inset-top,0px));z-index:20;background:#f4f4f6;padding:12px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:24px}
+/* full menu */
+.shop{border-top:1px solid var(--line)}
+.bar{position:sticky;top:calc(68px + env(safe-area-inset-top,0px));z-index:20;background:var(--bg);padding:12px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:26px}
 .tabs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1 1 520px;padding:2px}
 .tabs::-webkit-scrollbar{display:none}
 .tab{flex:none;height:38px;padding:0 15px;border-radius:999px;font-size:13px;font-weight:600;color:var(--mute);transition:background-color 160ms ease,color 160ms ease}
 .tab small{font-weight:500;opacity:.6;margin-left:4px}
-.tab[aria-pressed=true]{background:var(--ink);color:#fff}
-@media(hover:hover){.tab:hover{color:var(--ink)}.tab[aria-pressed=true]:hover{color:#fff}}
+.tab[aria-pressed=true]{background:var(--forest);color:var(--bg)}
 .search{flex:0 1 260px;position:relative}
-.search input{width:100%;height:40px;border-radius:999px;border:1px solid var(--line);background:#fff;padding:0 16px 0 38px;font:500 16px Figtree,sans-serif;color:var(--ink)}
-.search input:focus{outline:none;border-color:var(--ink)}
+.search input{width:100%;height:40px;border-radius:999px;border:1px solid var(--line);background:#faf7f1;padding:0 16px 0 38px;font:500 16px Figtree,sans-serif;color:var(--ink)}
+.search input:focus{outline:none;border-color:var(--forest)}
 .search svg{position:absolute;left:13px;top:11px;width:18px;height:18px;color:var(--mute)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:22px}
 .card{display:flex;flex-direction:column;text-align:left}
-.card .shot{aspect-ratio:1;background:var(--card);border-radius:4px;overflow:hidden;transition:transform 400ms var(--ease)}
-.card .shot canvas{width:100%;height:100%;transition:transform 600ms var(--ease)}
+.card .shot{aspect-ratio:1;background:var(--card);border-radius:3px;overflow:hidden}
+.card .shot canvas{width:100%;height:100%;transition:transform 700ms var(--ease)}
 @media(hover:hover){.card .shot:hover canvas{transform:scale(1.04)}}
 .card .meta{padding:14px 2px 0;display:grid;grid-template-columns:1fr auto;gap:2px 12px;align-items:start}
 .card .brand{font-size:11.5px;color:var(--mute);grid-column:1}
-.card h3{font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:-.02em;font-size:20px;line-height:1;grid-column:1;margin:2px 0 4px}
+.card h3{font-family:var(--display);font-weight:500;text-transform:uppercase;letter-spacing:-.03em;font-size:21px;line-height:.95;grid-column:1;margin:2px 0 4px;color:var(--forest)}
 .card .spec{font-size:12px;color:var(--mute);grid-column:1}
 .card .buy{grid-column:2;grid-row:1/4;display:flex;flex-direction:column;align-items:flex-end;gap:8px}
 .card .price{font-weight:600;font-size:14px}
-.add{height:32px;padding:0 14px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;font-size:12px}
-.add.done{background:#4f8a5f}
+.add{height:32px;padding:0 14px;border-radius:999px;background:var(--forest);color:var(--bg);font-weight:600;font-size:12px}
+.add.done{background:var(--amber);color:var(--ink)}
 .more{display:flex;justify-content:center;margin-top:40px}
 .empty{padding:40px 0;color:var(--mute);text-align:center;grid-column:1/-1}
-.src{margin-top:28px;font-size:12px;color:var(--mute);max-width:70ch}
+.src{margin-top:28px;font-size:12px;color:var(--mute);max-width:72ch}
 
-/* product sheet + cart drawer */
-.scrim{position:fixed;inset:0;z-index:50;background:rgba(21,19,25,.32);opacity:0;visibility:hidden;transition:opacity 300ms ease,visibility 300ms}
+/* product sheet + cart */
+.scrim{position:fixed;inset:0;z-index:50;background:rgba(27,35,29,.3);opacity:0;visibility:hidden;transition:opacity 300ms ease,visibility 300ms}
 .scrim.on{opacity:1;visibility:visible}
-.sheet{position:fixed;z-index:55;left:50%;top:50%;width:min(900px,calc(100% - 32px));max-height:calc(100dvh - 48px);overflow:auto;background:#fff;border-radius:8px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);transform:translate(-50%,-47%);opacity:0;visibility:hidden;transition:transform 380ms var(--ease),opacity 240ms ease,visibility 380ms}
+.sheet{position:fixed;z-index:55;left:50%;top:50%;width:min(920px,calc(100% - 32px));max-height:calc(100dvh - 48px);overflow:auto;background:#faf7f1;border-radius:6px;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);transform:translate(-50%,-47%);opacity:0;visibility:hidden;transition:transform 420ms var(--ease),opacity 260ms ease,visibility 420ms}
 .sheet.on{transform:translate(-50%,-50%);opacity:1;visibility:visible}
 .sheet .shot{background:var(--card)}
 .sheet .shot canvas{width:100%;height:100%}
-.sheet .body{padding:40px 34px 30px;display:flex;flex-direction:column;gap:10px}
-.sheet h2{font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:-.035em;line-height:.9;font-size:44px}
+.sheet .body{padding:42px 34px 30px;display:flex;flex-direction:column;gap:10px}
+.sheet h2{font-family:var(--display);font-weight:500;text-transform:uppercase;letter-spacing:-.045em;line-height:.86;font-size:48px;color:var(--forest)}
 .sheet .brand{color:var(--mute);font-size:12.5px}
 .sheet dl{display:grid;grid-template-columns:auto 1fr;gap:8px 22px;margin:14px 0;font-size:14px;border-top:1px solid var(--line);padding-top:14px}
 .sheet dt{color:var(--mute)}.sheet dd{margin:0}
@@ -177,70 +168,60 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .qty span{min-width:26px;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
 .sheet .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:6px}
 .sheet .fine{font-size:12px;color:var(--mute);margin-top:auto;padding-top:14px}
-.x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px var(--line);font-size:20px;line-height:1;z-index:2}
-.drawer{position:fixed;z-index:55;top:0;right:0;bottom:0;width:min(440px,100%);background:#fff;display:flex;flex-direction:column;transform:translateX(102%);transition:transform 420ms var(--ease);padding-bottom:env(safe-area-inset-bottom,0px)}
+.x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;background:#faf7f1;box-shadow:0 0 0 1px var(--line);font-size:20px;line-height:1;z-index:2}
+.drawer{position:fixed;z-index:55;top:0;right:0;bottom:0;width:min(440px,100%);background:#faf7f1;display:flex;flex-direction:column;transform:translateX(102%);transition:transform 460ms var(--ease);padding-bottom:env(safe-area-inset-bottom,0px)}
 .drawer.on{transform:none}
 .drawer header{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--line)}
-.drawer header h2{font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:-.03em;font-size:30px;line-height:1}
+.drawer header h2{font-family:var(--display);font-weight:500;text-transform:uppercase;letter-spacing:-.04em;font-size:32px;line-height:1;color:var(--forest)}
 .drawer .x{position:static}
 .lines{flex:1;overflow:auto;padding:6px 24px}
-.line{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid #eeedf1}
-.line canvas{width:64px;height:64px;border-radius:4px}
+.line{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.line canvas{width:64px;height:64px;border-radius:3px}
 .line b{display:block;font-weight:600;font-size:14px;line-height:1.25}
 .line small{color:var(--mute);font-size:12px}
 .line .qty button{width:32px;height:32px;font-size:16px}
 .line .lp{font-weight:600;text-align:right;font-size:14px}
-.drawer footer{padding:20px 24px 24px;border-top:1px solid var(--line);background:#fff;color:var(--ink)}
+.drawer footer{padding:20px 24px 24px;border-top:1px solid var(--line);color:var(--ink)}
 .sum{display:flex;justify-content:space-between;font-size:16px;font-weight:700;margin-bottom:4px}
 .drawer footer p{font-size:12px;color:var(--mute);margin-bottom:16px}
-.drawer footer .btn{width:100%;justify-content:center;padding:0 20px}
-.handoff{display:none;margin-top:14px;padding:16px;border-radius:6px;background:var(--bg);font-size:13px}
+.drawer footer .btn{width:100%}
+.handoff{display:none;margin-top:14px;padding:16px;border-radius:4px;background:var(--card);font-size:13px}
 .handoff.on{display:block}
 .handoff b{display:block;margin-bottom:4px}
 .nothing{padding:48px 0;text-align:center;color:var(--mute)}
-@media(max-width:700px){.sheet{grid-template-columns:1fr;top:auto;bottom:0;left:0;width:100%;max-height:92dvh;border-radius:14px 14px 0 0;transform:translateY(100%)}.sheet.on{transform:none}.sheet .shot{aspect-ratio:1.25}.sheet .body{padding:22px 20px calc(24px + env(safe-area-inset-bottom,0px))}.sheet h2{font-size:36px}}
+@media(max-width:700px){.sheet{grid-template-columns:1fr;top:auto;bottom:0;left:0;width:100%;max-height:92dvh;border-radius:14px 14px 0 0;transform:translateY(100%)}.sheet.on{transform:none}.sheet .shot{aspect-ratio:1.25}.sheet .body{padding:22px 20px calc(24px + env(safe-area-inset-bottom,0px))}.sheet h2{font-size:38px}}
 
-/* first visit */
-.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px;counter-reset:s}
-.steps li{counter-increment:s;padding-top:20px;border-top:1px solid var(--ink)}
-.steps li:before{content:"0" counter(s);display:block;font-family:var(--display);font-weight:500;font-size:30px;line-height:1;margin-bottom:22px}
-.steps h3{font-family:var(--display);font-weight:600;text-transform:uppercase;letter-spacing:-.025em;font-size:26px;line-height:.95;margin-bottom:12px}
-.steps p{color:var(--mute);font-size:14px}
-@media(max-width:900px){.steps{grid-template-columns:1fr 1fr;gap:34px 24px}}
-@media(max-width:560px){.steps{grid-template-columns:1fr}}
-
-.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:56px}
-.faq h2{font-size:clamp(40px,5vw,72px)}
+/* visit */
+.visit{border-top:1px solid var(--line)}
+.visit .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:64px;align-items:start}
+.visit h2{font-size:clamp(44px,6vw,96px);color:var(--forest)}
+.visit .about{color:var(--mute);font-size:15px;max-width:34em;margin-top:28px}
+.visit dl{display:grid;grid-template-columns:auto 1fr;gap:10px 28px;margin:0 0 30px;font-size:14px;border-top:1px solid var(--line);padding-top:20px}
+.visit dt{color:var(--mute)}.visit dd{margin:0}
+.visit .ctas{display:flex;gap:12px;flex-wrap:wrap}
+.faqs{margin-top:28px}
 details{border-bottom:1px solid var(--line)}
-summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:20px 0;font-size:16px;font-weight:600}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:16px 0;font-size:14.5px;font-weight:600}
 summary::-webkit-details-marker{display:none}
-summary:after{content:"+";font-size:22px;font-weight:400;line-height:1;transition:transform 200ms var(--ease)}
+summary:after{content:"+";font-size:20px;font-weight:400;line-height:1;transition:transform 200ms var(--ease)}
 details[open] summary:after{transform:rotate(45deg)}
-details p{color:var(--mute);padding:0 40px 20px 0;font-size:14px}
+details p{color:var(--mute);padding:0 30px 16px 0;font-size:13.5px}
 
-/* find us */
-.find .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:64px;align-items:center}
-.find h2{font-size:clamp(40px,5vw,76px)}
-.find address{font-style:normal;font-size:18px;margin:24px 0 20px}
-.find dl{display:grid;grid-template-columns:auto 1fr;gap:8px 24px;margin:0 0 28px;font-size:14px;border-top:1px solid var(--line);padding-top:18px}
-.find dt{color:var(--mute)}.find dd{margin:0}
-.find .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.map{width:100%;height:auto;border-radius:6px;background:#fff}
-
-footer.site{background:var(--ink);color:#b9b6c2;font-size:13.5px;padding:56px 0 calc(56px + env(safe-area-inset-bottom,0px))}
-.warn{border:1px solid #34313d;border-radius:6px;padding:22px 24px;margin-bottom:28px;color:#f4f3f6}
+footer.site{background:var(--forest);color:#c9d1c6;font-size:13px;padding:56px 0 calc(56px + env(safe-area-inset-bottom,0px))}
+.warn{border:1px solid #3b5847;border-radius:4px;padding:20px 22px;margin-bottom:26px;color:var(--bg)}
 .warn p{margin-bottom:8px}.warn p:last-child{margin:0}
-.warn .rot{color:var(--gold);min-height:1.6em}
+.warn .rot{color:#e2b56f;min-height:1.6em}
 .foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:28px;align-items:center}
-.foot .logo{color:#f4f3f6}
-footer.site p{max-width:72ch}
+.foot .logo{color:var(--bg)}
+.foot nav{display:flex;gap:22px}
+footer.site p{max-width:74ch}
 
 /* concept tag + notes */
-.concept{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:45;display:flex;align-items:center;gap:10px;height:36px;padding:0 5px 0 14px;border-radius:999px;background:var(--gold);color:var(--ink);font-size:12px;font-weight:600;box-shadow:0 10px 30px -12px rgba(21,19,25,.4)}
+.concept{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:45;display:flex;align-items:center;gap:10px;height:36px;padding:0 5px 0 14px;border-radius:999px;background:var(--amber);color:var(--ink);font-size:12px;font-weight:600;box-shadow:0 10px 30px -12px rgba(27,35,29,.45)}
 .concept button{height:26px;padding:0 11px;border-radius:999px;background:var(--ink);color:#fff;font-size:11.5px}
-.notes{position:fixed;z-index:56;right:max(16px,env(safe-area-inset-right,0px));bottom:62px;width:min(420px,calc(100% - 32px));max-height:calc(100dvh - 120px);overflow:auto;background:#fff;border-radius:10px;padding:26px;box-shadow:0 30px 60px -20px rgba(21,19,25,.4);transform:translateY(12px);opacity:0;visibility:hidden;transition:transform 300ms var(--ease),opacity 200ms ease,visibility 300ms}
+.notes{position:fixed;z-index:56;right:max(16px,env(safe-area-inset-right,0px));bottom:62px;width:min(420px,calc(100% - 32px));max-height:calc(100dvh - 120px);overflow:auto;background:#faf7f1;border-radius:8px;padding:26px;box-shadow:0 30px 60px -20px rgba(27,35,29,.45);transform:translateY(12px);opacity:0;visibility:hidden;transition:transform 300ms var(--ease),opacity 200ms ease,visibility 300ms}
 .notes.on{transform:none;opacity:1;visibility:visible}
-.notes h2{font-size:34px;margin-bottom:8px}
+.notes h2{font-size:38px;margin-bottom:8px;color:var(--forest)}
 .notes ul{padding-left:18px;margin:14px 0 0;font-size:13.5px}
 .notes li{margin-bottom:10px}
 .notes li b{display:block}
@@ -252,12 +233,11 @@ footer.site p{max-width:72ch}
  .top nav{display:none}
  .logo{font-size:17px}
  .wrap{width:calc(100% - 32px)}
- .faq,.find .wrap{grid-template-columns:1fr;gap:20px}
- .find .wrap{gap:40px}
+ .visit .wrap{grid-template-columns:1fr;gap:40px}
  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
- .card h3{font-size:17px}
+ .card h3{font-size:18px}
  .card .meta{grid-template-columns:1fr}.card .buy{grid-column:1;grid-row:auto;flex-direction:row;justify-content:space-between;align-items:center;margin-top:8px}
- .concept span{display:none}
+ .concept span{font-size:11.5px}.concept{gap:8px;padding-left:12px}
 }
 @media(prefers-reduced-motion:reduce){*{transition-duration:1ms!important;animation:none!important}}
 </style>
@@ -266,101 +246,71 @@ footer.site p{max-width:72ch}
 <body>
 <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
  <div class="box">
-  <span class="logo"><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M4 60 L34 26 L46 38 L66 6 L84 30 L94 22 L116 60Z" fill="#b7aad6" fill-opacity=".5" stroke="#151319" stroke-width="3.4" stroke-linejoin="round"/></svg>ALTITUDE</span>
+  <span class="logo"><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M4 60 L34 26 L46 38 L66 6 L84 30 L94 22 L116 60Z" fill="#c98d3f" fill-opacity=".35" stroke="#1f3a2b" stroke-width="3.4" stroke-linejoin="round"/></svg>ALTITUDE</span>
   <h2 class="cap-title" id="gate-title">Are you 21 or older?</h2>
   <p>This site is for adults 21 and older. You'll need a valid photo ID to shop in store.</p>
-  <div class="row"><button class="btn gold" type="button" id="gate-yes">Yes, I'm 21 or older</button><button class="btn ghost" type="button" id="gate-no">No</button></div>
+  <div class="row"><button class="btn" type="button" id="gate-yes">Yes, I'm 21 or older</button><button class="btn ghost" type="button" id="gate-no">No</button></div>
   <p class="no" id="gate-msg" role="status">Sorry, you have to be 21 or older to visit.</p>
   <small>Concept site. Not affiliated with or published by Altitude Ithaca.</small>
  </div>
 </div>
 
 <div class="pre" id="pre" aria-hidden="true">
- <div class="pre-in"><span class="logo"><svg viewBox="0 0 120 64"><path d="M4 60 L34 26 L46 38 L66 6 L84 30 L94 22 L116 60Z" fill="#b7aad6" fill-opacity=".5" stroke="#151319" stroke-width="2.6" stroke-linejoin="round"/><path d="M66 6 L60 22 L70 30 L62 44 M34 26 L38 40" fill="none" stroke="#151319" stroke-width="2.2" stroke-linecap="round"/></svg>ALTITUDE</span><div class="pre-row"><div class="pre-bar"><i id="pre-bar"></i></div><span class="pre-count" id="pre-count">000</span></div></div>
+ <div class="pre-in"><span class="logo"><svg viewBox="0 0 120 64"><path d="M4 60 L34 26 L46 38 L66 6 L84 30 L94 22 L116 60Z" fill="#c98d3f" fill-opacity=".35" stroke="#1f3a2b" stroke-width="2.6" stroke-linejoin="round"/><path d="M66 6 L60 22 L70 30 L62 44 M34 26 L38 40" fill="none" stroke="#1f3a2b" stroke-width="2.2" stroke-linecap="round"/></svg>ALTITUDE</span><div class="pre-row"><div class="pre-bar"><i id="pre-bar"></i></div><span class="pre-count" id="pre-count">000</span></div></div>
  <button class="pre-skip" id="pre-skip" type="button">Skip intro</button>
 </div>
 
 <header class="top" id="top">
- <a class="logo" href="#" data-scene="0" aria-label="Altitude, back to top"><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M4 60 L34 26 L46 38 L66 6 L84 30 L94 22 L116 60Z" fill="#b7aad6" fill-opacity=".6" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg>ALTITUDE</a>
+ <a class="logo" href="#" data-scene="0" aria-label="Altitude, back to top"><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M4 60 L34 26 L46 38 L66 6 L84 30 L94 22 L116 60Z" fill="#c98d3f" fill-opacity=".35" stroke="currentColor" stroke-width="4.5" stroke-linejoin="round"/></svg>ALTITUDE</a>
  <nav aria-label="Main">
   <a href="#shop">Shop</a>
-  <a href="#visit">First visit</a>
-  <a href="#faq">Questions</a>
-  <a href="#find">Visit</a>
+  <a href="#strains">Strains</a>
+  <a href="#about">About</a>
+  <a href="#visit">Visit</a>
  </nav>
- <button class="btn cartbtn" type="button" id="cart-open" aria-label="Open your order">Order <b id="cart-count">0</b></button>
+ <button class="btn cartbtn" type="button" id="cart-open" aria-label="Open your cart">Cart <b id="cart-count">0</b></button>
 </header>
 
 <main>
 <div class="root" id="root">
  <div class="stage" id="stage">
-  <div class="back">
-   <p class="fx ghost-word cap-title" data-a="3" data-b="3" aria-hidden="true">Take your time.</p>
-  </div>
-  <canvas id="c" role="img" aria-label="3D cannabis plant in a white ceramic pot. Drag sideways to turn it."></canvas>
+  <canvas id="c" role="img" aria-label="A 3D film: a cannabis bud opens, is ground in a metal grinder, packed into a pre-roll on a ceramic tray, sealed in a glass tube and bagged for pickup."></canvas>
+  <div class="vig"></div>
+  <div class="grain" id="grain"></div>
   <div class="front">
-   <section class="fx plate r" data-a="0" data-b="0" aria-labelledby="h1">
-    <p class="eyebrow">Altitude, Ithaca</p>
-    <h1 class="cap-title" id="h1">Cannabis on South Hill.</h1>
-    <p>A licensed adult-use shop at 1429 Danby Road, with budtenders who'll help you find what's right for you.</p>
-    <a class="btn" href="#shop">Browse the menu <i>→</i></a>
-   </section>
-   <section class="fx plate l" data-a="1" data-b="1" aria-labelledby="p2">
-    <p class="eyebrow">Getting here</p>
-    <h2 class="cap-title" id="p2">Six minutes from downtown.</h2>
-    <p>Up Danby Road from the Commons. No traffic, no lights, and free parking right outside the door.</p>
-    <a class="btn" href="#find">Get directions <i>→</i></a>
-   </section>
-   <section class="fx plate r" data-a="2" data-b="2" aria-labelledby="p3">
-    <p class="eyebrow">Up close</p>
-    <h2 class="cap-title" id="p3">Grown in New York.</h2>
-    <p>Every product on the shelf is grown and made by licensed farms and makers in New York State.</p>
-   </section>
-   <section class="fx plate r" data-a="3" data-b="3" aria-labelledby="p4">
-    <p class="eyebrow">Your first visit</p>
-    <h2 class="cap-title" id="p4">Ask us anything.</h2>
-    <p>New to this? Tell a budtender what you're after. They'll walk you through options and how to use each one.</p>
-    <a class="btn" href="#visit">What to expect <i>→</i></a>
-   </section>
-   <section class="fx plate r" data-a="4" data-b="4" aria-labelledby="p5">
-    <p class="eyebrow">On the shelf</p>
-    <h2 class="cap-title" id="p5">Know your pick.</h2>
-    <p>Every product page shows the farm, the size and the lab-tested content, so you can choose with your budtender before you come in.</p>
-    <a class="btn" href="#shop">Find your pick <i>→</i></a>
-   </section>
-   <div class="fx note n1" data-a="4" data-b="4"><svg viewBox="0 0 120 28" aria-hidden="true"><path d="M0 28 L22 14 L32 20 L52 4 L70 18 L82 12 L120 28Z" fill="#e4dff0"/><path d="M0 28 L22 14 L32 20 L52 4 L70 18 L82 12 L120 28" fill="none" stroke="#b7aad6" stroke-width="1.5"/></svg><b>Farm</b><strong>Grassroots</strong>Giggins Grapes #7</div>
-   <div class="fx note n2" data-a="4" data-b="4"><svg viewBox="0 0 120 28" aria-hidden="true"><path d="M0 28 L18 18 L40 8 L58 16 L78 6 L98 14 L120 28Z" fill="#e4dff0"/><path d="M0 28 L18 18 L40 8 L58 16 L78 6 L98 14 L120 28" fill="none" stroke="#b7aad6" stroke-width="1.5"/></svg><b>Size</b><strong>3.5 g</strong>An eighth, whole flower</div>
-   <div class="fx note n3" data-a="4" data-b="4"><svg viewBox="0 0 120 28" aria-hidden="true"><path d="M0 28 L26 10 L44 18 L64 6 L86 20 L102 12 L120 28Z" fill="#e4dff0"/><path d="M0 28 L26 10 L44 18 L64 6 L86 20 L102 12 L120 28" fill="none" stroke="#b7aad6" stroke-width="1.5"/></svg><b>Pickup</b><strong>Order ahead</strong>Ready at the counter</div>
-   <section class="fx plate r" data-a="5" data-b="5" aria-labelledby="p6">
-    <p class="eyebrow">Altitude</p>
-    <h2 class="cap-title" id="p6">Come up the hill.</h2>
-    <p>Stop in, ask questions, take your time. Bring a valid photo ID every visit, and there's an ATM inside.</p>
-    <a class="btn" href="#shop">Start your order <i>→</i></a>
-   </section>
-   <p class="fx num" data-a="0" data-b="0" aria-hidden="true">01</p>
-   <p class="fx num" data-a="1" data-b="1" aria-hidden="true">02</p>
-   <p class="fx num" data-a="2" data-b="2" aria-hidden="true">03</p>
-   <p class="fx num" data-a="3" data-b="3" aria-hidden="true">04</p>
-   <p class="fx num" data-a="4" data-b="4" aria-hidden="true">05</p>
-   <p class="fx num" data-a="5" data-b="5" aria-hidden="true">06</p>
-   <p class="fx hint" data-a="0" data-b="0" aria-hidden="true"><svg viewBox="0 0 34 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 7h32M6 2 1 7l5 5M28 2l5 5-5 5"/></svg>Drag to turn</p>
+   <section class="fx copy" data-a="0" data-b="0" aria-labelledby="s1"><p class="label">01 / Flower</p><h1 class="cap-title" id="s1">Wake the bud.</h1><p>Whole flower from New York farms, in jars from an eighth to an ounce. The shelf turns over every week.</p></section>
+   <section class="fx copy" data-a="1" data-b="1" aria-labelledby="s2"><p class="label">02 / Grind</p><h2 class="cap-title" id="s2">Ground to the second.</h2><p>Even, fluffy, no stems. Tell your budtender how you like to enjoy it and they'll point you to the right format.</p></section>
+   <section class="fx copy" data-a="2" data-b="2" aria-labelledby="s3"><p class="label">03 / Pack</p><h2 class="cap-title" id="s3">Packed with intent.</h2><p>Pre-rolls from Ruby Farms, Anthem, Florist Farms and 5Boro, from a single gram to ten-packs.</p></section>
+   <section class="fx copy" data-a="3" data-b="3" aria-labelledby="s4"><p class="label">04 / Seal</p><h2 class="cap-title" id="s4">Kept fresh.</h2><p>Everything leaves the counter sealed in child-resistant packaging, the way New York requires.</p></section>
+   <section class="fx copy" data-a="4" data-b="4" aria-labelledby="s5"><p class="label">05 / Pick up</p><h2 class="cap-title" id="s5">Slow is smooth.</h2><p>Order ahead online. It's bagged and waiting at the counter on South Hill.</p></section>
+   <section class="fx copy" data-a="5" data-b="5" aria-labelledby="s6"><p class="label">05 / Pick up</p><h2 class="cap-title" id="s6">Make time taste better.</h2><div><p>Six minutes from downtown, free parking, and budtenders who'll take their time with you.</p><a class="btn" href="#strains">See this week's strains</a></div></section>
   </div>
-  <nav class="index" aria-label="Sections of this page">
-   <button type="button" data-scene="0">Altitude</button>
-   <button type="button" data-scene="1">The hill</button>
-   <button type="button" data-scene="2">Up close</button>
-   <button type="button" data-scene="3">First visit</button>
-   <button type="button" data-scene="4">On the shelf</button>
-   <button type="button" data-scene="5">Come up</button>
+  <div class="scrollhint" id="hint" aria-hidden="true">Scroll<i></i></div>
+  <nav class="progress" aria-label="Film stages">
+   <span class="track"><span class="fill" id="fill"></span></span>
+   <button type="button" data-scene="0" data-n="01">01 Flower</button>
+   <button type="button" data-scene="1" data-n="02">02 Grind</button>
+   <button type="button" data-scene="2" data-n="03">03 Pack</button>
+   <button type="button" data-scene="3" data-n="04">04 Seal</button>
+   <button type="button" data-scene="4" data-n="05">05 Pick up</button>
   </nav>
  </div>
 </div>
 
+<section class="band" id="strains" aria-labelledby="strains-title">
+ <div class="wrap">
+  <div class="head">
+   <h2 class="cap-title" id="strains-title">Three strains,<br>on the shelf this week.</h2>
+   <p>A few jars from this week's menu. Ask a budtender about any of them, or reserve one for pickup.</p>
+  </div>
+  <div class="three" id="three"></div>
+ </div>
+</section>
+
 <section class="band shop" id="shop" aria-labelledby="shop-title">
  <div class="wrap">
-  <p class="sec-num" aria-hidden="true">07</p>
   <div class="head">
-   <h2 class="cap-title" id="shop-title">On the menu<br>this week.</h2>
+   <h2 class="cap-title" id="shop-title">The full menu.</h2>
    <p>Pick what you want, then reserve it for pickup. Your order is held at the counter, and you pay in store when you show your ID.</p>
   </div>
   <div class="bar">
@@ -373,66 +323,27 @@ footer.site p{max-width:72ch}
  </div>
 </section>
 
-<section class="band" id="visit" aria-labelledby="visit-title">
+<section class="band visit" id="visit" aria-labelledby="visit-title">
  <div class="wrap">
-  <p class="sec-num" aria-hidden="true">08</p>
-  <div class="head">
-   <h2 class="cap-title" id="visit-title">Your first visit.</h2>
-   <p>New to dispensaries? It takes about ten minutes, and nobody expects you to know the lingo.</p>
+  <div id="about">
+   <h2 class="cap-title" id="visit-title">Come up<br>the hill.</h2>
+   <p class="about">Altitude is a neighborhood cannabis shop on South Hill, owned by Eric and Kevin. It's six minutes from downtown with no traffic, no lights and free parking. Bring a valid photo ID every visit, take your time, and ask anything. There's an ATM inside.</p>
+   <div class="faqs">
+    <details><summary>Do I need a medical card?</summary><p>No. Altitude is a licensed adult-use shop. Anyone 21 or older with a valid photo ID can buy.</p></details>
+    <details><summary>How does ordering ahead work?</summary><p>Add products to your cart, then reserve them for pickup. Your order is held at the counter, and you pay in store.</p></details>
+    <details><summary>Where can I consume?</summary><p>Follow New York State law: not in a vehicle, not where smoking is banned, and never before driving.</p></details>
+   </div>
   </div>
-  <ol class="steps">
-   <li><h3>Bring your ID</h3><p>A valid government photo ID that shows you're 21 or older. It's checked at the door, every visit.</p></li>
-   <li><h3>Talk to a budtender</h3><p>Tell them what kind of experience you're after. They'll walk you through options and how to use each one.</p></li>
-   <li><h3>Pay at the counter</h3><p>Pay in store, or reserve online first and your order will be bagged and waiting. There's an ATM on site.</p></li>
-   <li><h3>Head home safely</h3><p>Start low and go slow. Never drive after consuming, and keep products sealed and away from children and pets.</p></li>
-  </ol>
- </div>
-</section>
-
-<section class="band" id="faq" style="padding-top:0" aria-labelledby="faq-title">
- <div class="wrap faq">
-  <h2 class="cap-title" id="faq-title">Questions.</h2>
   <div>
-   <details><summary>Do I need a medical card?</summary><p>No. Altitude is a licensed adult-use shop. Anyone 21 or older with a valid photo ID can buy.</p></details>
-   <details><summary>How does ordering ahead work?</summary><p>Add products to your order on this page, then reserve it for pickup. Your order is held at the counter until you arrive. You pay in store.</p></details>
-   <details><summary>How do I pay?</summary><p>At the counter. The shop takes cashless payments, and there's an ATM inside if you'd rather use cash.</p></details>
-   <details><summary>Where can I consume?</summary><p>Follow New York State law: not in a vehicle, not where smoking is banned, and never before driving.</p></details>
-   <details><summary>Is the shop accessible?</summary><p>Yes. The shop is listed as accessible, with free parking right outside.</p></details>
-   <details><summary>Can I return something?</summary><p>Ask at the counter. Under state rules, opened cannabis products generally can't be resold, so check your order before you leave.</p></details>
-  </div>
- </div>
-</section>
-
-<section class="band find" id="find" style="padding-top:0" aria-labelledby="find-title">
- <div class="wrap">
-  <div>
-   <h2 class="cap-title" id="find-title">Find us on South Hill.</h2>
-   <address>1429 Danby Rd, Ithaca, NY 14850</address>
    <dl>
-    <dt>Phone</dt><dd>(607) 219-3310</dd>
+    <dt>Address</dt><dd>1429 Danby Rd, Ithaca, NY 14850</dd>
     <dt>Hours</dt><dd>Today's hours go here</dd>
+    <dt>Phone</dt><dd>(607) 219-3310</dd>
     <dt>Instagram</dt><dd>@altitudeithaca</dd>
     <dt>Parking</dt><dd>Free, right outside</dd>
    </dl>
-   <div class="ctas"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=1429+Danby+Rd+Ithaca+NY+14850" target="_blank" rel="noopener">Get directions <i>→</i></a><a class="btn ghost" href="https://instagram.com/altitudeithaca" target="_blank" rel="noopener">Instagram</a></div>
+   <div class="ctas"><a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=1429+Danby+Rd+Ithaca+NY+14850" target="_blank" rel="noopener">Get directions</a><a class="btn ghost" href="https://instagram.com/altitudeithaca" target="_blank" rel="noopener">Instagram</a></div>
   </div>
-  <svg class="map" viewBox="0 0 600 420" role="img" aria-label="Map: Altitude is south of downtown Ithaca on Danby Road, about six minutes by car">
-   <path d="M150 0 C170 70 160 120 215 170 L262 170 C232 112 246 56 232 0Z" fill="#e4dff0"/>
-   <text x="150" y="40" fill="#6d6a76" font-size="14" font-family="Figtree,sans-serif">Cayuga Lake</text>
-   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M40 200 H560" stroke="#e7e7ec" stroke-width="12"/>
-    <path d="M300 60 V200" stroke="#e7e7ec" stroke-width="10"/>
-    <path d="M250 196 C262 252 300 300 340 368" stroke="#151319" stroke-width="3" stroke-dasharray="2 8"/>
-   </g>
-   <path d="M360 410 L420 330 L440 350 L480 290 L520 345 L540 330 L590 410Z" fill="#e4dff0"/>
-   <path d="M360 410 L420 330 L440 350 L480 290 L520 345 L540 330 L590 410" fill="none" stroke="#b7aad6" stroke-width="2"/>
-   <circle cx="250" cy="196" r="7" fill="#151319"/>
-   <text x="266" y="186" fill="#151319" font-size="15" font-family="Figtree,sans-serif">Downtown Ithaca</text>
-   <text x="304" y="282" fill="#6d6a76" font-size="13" font-family="Figtree,sans-serif">Danby Rd, about 6 min</text>
-   <circle cx="340" cy="368" r="16" fill="#151319"/>
-   <path d="M330 374 L336 364 L340 369 L346 358 L351 374Z" fill="#b7aad6"/>
-   <text x="364" y="374" fill="#151319" font-size="18" font-family="Marcellus,serif">Altitude</text>
-  </svg>
  </div>
 </section>
 </main>
@@ -446,9 +357,10 @@ footer.site p{max-width:72ch}
   </div>
   <p>If you or someone you know is struggling with substance use, the NYS HOPEline is free and confidential, 24/7: call 1-877-846-7369 or text HOPENY (467369).</p>
   <div class="foot">
-   <span class="logo"><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M4 60 L34 26 L46 38 L66 6 L84 30 L94 22 L116 60Z" fill="#b7aad6" fill-opacity=".5" stroke="#f4f3f6" stroke-width="4" stroke-linejoin="round"/></svg>ALTITUDE</span>
-   <p>Altitude Ithaca, licensed adult-use cannabis retailer, NY OCM license OCM-RETL-24-000141. Concept design by lilt, December 2026. Not the official Altitude Ithaca website.</p>
+   <span class="logo"><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M4 60 L34 26 L46 38 L66 6 L84 30 L94 22 L116 60Z" fill="#c98d3f" fill-opacity=".4" stroke="#f3eee4" stroke-width="4" stroke-linejoin="round"/></svg>ALTITUDE</span>
+   <nav aria-label="Footer"><a href="#shop">Shop</a><a href="#strains">Strains</a><a href="#about">About</a><a href="#visit">Visit</a></nav>
   </div>
+  <p style="margin-top:18px">Altitude Ithaca, licensed adult-use cannabis retailer, NY OCM license OCM-RETL-24-000141. Concept design by lilt, December 2026. Not the official Altitude Ithaca website.</p>
  </div>
 </footer>
 
@@ -458,12 +370,11 @@ footer.site p{max-width:72ch}
  <h2 class="cap-title">What's new.</h2>
  <p class="mute" style="font-size:13.5px">How this concept improves on the current site.</p>
  <ul>
-  <li><b>The shop is the site</b>The menu lives on Altitude's own page in Altitude's style, instead of a generic white ordering widget.</li>
-  <li><b>Real products</b>The store is filled with Altitude's actual menu: 94 products across six categories, with search and filters.</li>
+  <li><b>A film, not a page</b>One continuous 3D sequence you scrub with the scroll wheel, rendered live in the browser. No stock footage.</li>
+  <li><b>The shop is the site</b>The menu lives on Altitude's own page, instead of a generic white ordering widget.</li>
+  <li><b>Real products</b>94 products from Altitude's actual menu, with search, filters and a cart.</li>
   <li><b>Checkout stays licensed</b>Orders hand off to the shop's licensed ordering provider for pickup, so inventory and payment work as they do today.</li>
-  <li><b>A brand people remember</b>A live 3D plant on a studio stage, with the mountain from the business card rising behind it.</li>
-  <li><b>Built for New York's rules</b>21+ check on entry, the required OCM warnings and license number on every page, and no discounts, potency pitches or imagery aimed at minors.</li>
-  <li><b>Fixes on phones</b>The current mobile hero stacks "Shop cannabis" under "Sign up for updates". Here every button has room.</li>
+  <li><b>Built for New York's rules</b>21+ check on entry, the required OCM warnings and license number, no smoking imagery, discounts or potency pitches.</li>
  </ul>
 </aside>
 
@@ -476,12 +387,12 @@ footer.site p{max-width:72ch}
   <h2 id="p-name"></h2>
   <dl id="p-dl"></dl>
   <p class="price" id="p-price"></p>
-  <div class="row"><div class="qty"><button type="button" id="p-minus" aria-label="One fewer">−</button><span id="p-qty">1</span><button type="button" id="p-plus" aria-label="One more">+</button></div><button class="btn plain" type="button" id="p-add">Add to order</button></div>
+  <div class="row"><div class="qty"><button type="button" id="p-minus" aria-label="One fewer">−</button><span id="p-qty">1</span><button type="button" id="p-plus" aria-label="One more">+</button></div><button class="btn" type="button" id="p-add">Add to cart</button></div>
   <p class="fine">Price before tax. Ask a budtender about effects and how much to take.</p>
  </div>
 </div>
 <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title">
- <header><h2 id="cart-title">Your order</h2><button class="x" type="button" id="cart-close" aria-label="Close">×</button></header>
+ <header><h2 id="cart-title">Your cart</h2><button class="x" type="button" id="cart-close" aria-label="Close">×</button></header>
  <div class="lines" id="lines"></div>
  <footer>
   <div class="sum"><span>Subtotal</span><span id="subtotal">$0.00</span></div>
@@ -681,7 +592,7 @@ function drawCart() {
   const ids = Object.keys(cart), n = ids.reduce((a, id) => a + cart[id], 0), sub = ids.reduce((a, id) => a + cart[id] * byId(id).price, 0);
   $('#cart-count').textContent = n; $('#subtotal').textContent = money(sub); $('#reserve').disabled = !n; $('#reserve').style.opacity = n ? 1 : .5;
   const lines = $('#lines');
-  if (!n) { lines.innerHTML = '<p class="nothing">Your order is empty. Add something from the menu.</p>'; return; }
+  if (!n) { lines.innerHTML = '<p class="nothing">Your cart is empty. Add something from the menu.</p>'; return; }
   lines.innerHTML = ids.map(id => { const p = byId(id); return `<div class="line" data-id="${id}"><span class="ph"></span><div><b>${esc(p.name)}</b><small>${esc(p.brand)} · ${esc(p.size)}</small><div class="qty" style="margin-top:6px"><button type="button" data-dec="${id}" aria-label="One fewer">−</button><span>${cart[id]}</span><button type="button" data-inc="${id}" aria-label="One more">+</button></div></div><span class="lp">${money(p.price * cart[id])}</span></div>`; }).join('');
   lines.querySelectorAll('.line').forEach(l => l.querySelector('.ph').replaceWith(clone(packshot(byId(l.dataset.id), 128))));
 }
@@ -735,6 +646,17 @@ let ri = 0; setInterval(() => { ri = (ri + 1) % ROT.length; $('#rot').textConten
 /* header gets a solid background once the stage has scrolled away */
 const topbar = $('#top');
 new IntersectionObserver(([e]) => topbar.classList.toggle('solid', !e.isIntersecting), {rootMargin: '-80px 0px 0px 0px'}).observe($('#stage'));
+
+/* three strains on the shelf this week */
+const FEAT = ['Giggins Grapes #7', 'Sugar Kushions', 'Jet Fuel'].map(n => ALL.find(p => p.name === n)).filter(Boolean);
+$('#three').innerHTML = FEAT.map(p => `<article class="feat"><button class="shot" type="button" data-open="${p.id}" data-fid="${p.id}" aria-label="${esc(p.name)}, details"></button><div class="row"><h3>${esc(p.name)}</h3><span class="price">${money(p.price)}</span></div><dl><dt>Farm</dt><dd>${esc(p.brand)}</dd><dt>Size</dt><dd>${esc(p.size)}</dd><dt>Tested</dt><dd>${esc(p.thc)}</dd></dl><button class="btn" type="button" data-add="${p.id}">Add to cart</button></article>`).join('');
+$('#three').querySelectorAll('[data-fid]').forEach(el => el.append(clone(packshot(byId(el.dataset.fid), 640))));
+$('#three').addEventListener('click', e => { const o = e.target.closest('[data-open]'), a = e.target.closest('[data-add]'); if (o) openSheet(o.dataset.open); if (a) { add(a.dataset.add); a.textContent = 'Added'; setTimeout(() => { a.textContent = 'Add to cart'; }, 1200); } });
+
+/* film grain: one still noise tile, no animation */
+{ const c = document.createElement('canvas'); c.width = c.height = 220; const g = c.getContext('2d'), d = g.createImageData(220, 220);
+  for (let i = 0; i < d.data.length; i += 4) { const v = 110 + Math.random() * 145 | 0; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; }
+  g.putImageData(d, 0, 0); $('#grain').style.backgroundImage = `url(${c.toDataURL()})`; }
 }
 </script>
 
@@ -745,95 +667,92 @@ import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
 
 const root = document.getElementById('root'), stage = document.getElementById('stage'), canvas = document.getElementById('c');
 const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const N = 6, PER = 0.9;
+const coarse = matchMedia('(pointer: coarse)').matches;
+// six holds: five stages, plus a last hold where the closing headline takes over
+const N = 6, PER = 1.15;
 const SVH = CSS.supports('height', '100svh') ? '100svh' : '100vh';
 root.style.height = `calc(${SVH} * ${(1 + (N - 1) * PER).toFixed(3)})`;
-const coarse = matchMedia('(pointer: coarse)').matches;
 const TAU = Math.PI * 2;
 
-// ---------- scroll → plate coordinate (holds on each plate, eases between) ----------
+// ---------- scroll → film time ----------
+// lin: straight scroll position (0..5), drives the film itself so it scrubs like video
+// eased: holds on each stage, drives the camera and the words
 const cl = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x;
 const ease = t => t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3) / 2;
 const sm = x => { const t = cl(x); return t*t*(3 - 2*t); };
-function sceneCoord() {
-  const r = root.getBoundingClientRect(), travel = r.height - stage.clientHeight;
-  const p = travel > 0 ? cl(-r.top / travel) : 0, t = p * (N - 1), i = Math.min(Math.floor(t), N - 2), h = .2;
-  return i + ease(cl((t - i - h) / (1 - 2*h)));
-}
-const span = (c, a, b) => Math.min(sm((c - (a - .55)) / .3), sm((b + .55 - c) / .3));
+const k = (t, a, b) => sm((t - a) / (b - a));
+const lerp = (a, b, t) => a + (b - a) * t;
+function progress() { const r = root.getBoundingClientRect(), travel = r.height - stage.clientHeight; return travel > 0 ? cl(-r.top / travel) : 0; }
+function hold(lin) { const i = Math.min(Math.floor(lin), N - 2), h = .16; return i + ease(cl((lin - i - h) / (1 - 2*h))); }
+const span = (c, a, b) => Math.min(sm((c - (a - .46)) / .26), sm((b + .46 - c) / .26));
 function goScene(s) {
   const r = root.getBoundingClientRect(), travel = r.height - stage.clientHeight;
   scrollTo({top: scrollY + r.top + travel * (s / (N - 1)) + 1, behavior: reduce ? 'auto' : 'smooth'});
 }
 document.querySelectorAll('[data-scene]').forEach(el => el.addEventListener('click', e => { e.preventDefault(); goScene(+el.dataset.scene); }));
 
-// ---------- text layer ----------
-const fxs = [...document.querySelectorAll('.fx')].map(el => ({el, a: +el.dataset.a, b: +el.dataset.b, v: -1, still: el.classList.contains('ghost-word')}));
-const idx = [...document.querySelectorAll('.index button')];
-let cs = -1, lastIdx = -1;
-function paint(c) {
+// ---------- words, progress and the scroll hint ----------
+const fxs = [...document.querySelectorAll('.fx')].map(el => ({el, a: +el.dataset.a, b: +el.dataset.b, v: -1}));
+const marks = [...document.querySelectorAll('.progress button')], fill = document.getElementById('fill'), hint = document.getElementById('hint');
+let lastMark = -1, lastP = -1;
+function paint(c, p) {
   for (const f of fxs) {
     const v = span(c, f.a, f.b);
     if (Math.abs(v - f.v) < .002) continue; f.v = v;
     f.el.style.opacity = v.toFixed(3);
     f.el.style.visibility = v < .01 ? 'hidden' : 'visible';
-    f.el.style.translate = f.still ? `${((1 - v) * -40).toFixed(1)}px 0` : `0 ${((1 - v) * 26).toFixed(1)}px`;
+    f.el.style.translate = `0 ${((1 - v) * 30).toFixed(1)}px`;
   }
-  const s = Math.round(c);
-  if (s !== lastIdx) { lastIdx = s; idx.forEach((b, i) => b.setAttribute('aria-current', String(i === s))); }
-  hill = span(c, 1, 1);
+  if (Math.abs(p - lastP) > .0005) { lastP = p; fill.style.transform = `scaleY(${p.toFixed(4)})`; hint.style.opacity = (1 - sm(p * 25)).toFixed(3); }
+  const s = Math.min(4, Math.round(c));
+  if (s !== lastMark) { lastMark = s; marks.forEach((b, i) => b.setAttribute('aria-current', String(i === s))); }
 }
 
 // ---------- preloader ----------
 const pre = document.getElementById('pre'), bar = document.getElementById('pre-bar'), num = document.getElementById('pre-count');
 let preDone = reduce, built = false;
-const finishPre = () => { if (preDone && pre.classList.contains('gone')) return; preDone = true; pre.classList.add('gone'); introStart = performance.now(); };
+const finishPre = () => { if (preDone && pre.classList.contains('gone')) return; preDone = true; pre.classList.add('gone'); };
 document.getElementById('pre-skip').addEventListener('click', finishPre);
 if (reduce) pre.classList.add('gone');
 const preStart = performance.now();
 function preTick(now) {
   if (preDone) return;
-  const k = cl((now - preStart) / 2200), shown = built ? k : Math.min(k, .9);
+  const q = cl((now - preStart) / 2200), shown = built ? q : Math.min(q, .9);
   bar.style.transform = `scaleX(${shown})`; num.textContent = String(Math.round(shown * 100)).padStart(3, '0');
   if (shown >= 1) setTimeout(finishPre, 200); else requestAnimationFrame(preTick);
 }
 requestAnimationFrame(preTick);
-let introStart = reduce ? -1e9 : Infinity;
 
-// ---------- 3D ----------
+// ---------- renderer, light ----------
 let renderer = null;
 try { renderer = new THREE.WebGLRenderer({canvas, antialias: true, alpha: true}); } catch (e) { canvas.style.display = 'none'; }
 const scene = new THREE.Scene();
-scene.fog = new THREE.Fog(0xeef0f3, 300, 980);
-const camera = new THREE.PerspectiveCamera(24, 1, 0.5, 1400);
+const camera = new THREE.PerspectiveCamera(26, 1, 0.3, 600);
 if (renderer) {
   renderer.setPixelRatio(Math.min(devicePixelRatio, coarse ? 1.5 : 2));
   renderer.toneMapping = THREE.NeutralToneMapping;
   renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
   const pmrem = new THREE.PMREMGenerator(renderer);
   scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
-  scene.environmentIntensity = 0.7;
+  scene.environmentIntensity = 0.8;
 }
-const key = new THREE.DirectionalLight(0xfff4e6, 2.3); key.position.set(-22, 50, 26); key.castShadow = true;
-key.shadow.mapSize.set(coarse ? 1024 : 2048, coarse ? 1024 : 2048); Object.assign(key.shadow.camera, {left:-20, right:20, top:32, bottom:-10, near:1, far:130});
-key.shadow.bias = -0.0005; key.shadow.normalBias = 0.04; key.shadow.radius = 6; scene.add(key);
-const rim = new THREE.DirectionalLight(0xdcd2ff, 1.3); rim.position.set(26, 24, -30); scene.add(rim);
-scene.add(new THREE.HemisphereLight(0xffffff, 0xcfc9d8, 0.8));
+const key = new THREE.DirectionalLight(0xfff0dc, 2.4); key.position.set(-18, 40, 22); key.castShadow = true;
+key.shadow.mapSize.set(coarse ? 1024 : 2048, coarse ? 1024 : 2048); Object.assign(key.shadow.camera, {left:-24, right:24, top:24, bottom:-24, near:1, far:120});
+key.shadow.bias = -0.0004; key.shadow.normalBias = 0.03; key.shadow.radius = 8; scene.add(key);
+const rim = new THREE.DirectionalLight(0xffd9a0, 1.4); rim.position.set(22, 16, -26); scene.add(rim);
+scene.add(new THREE.HemisphereLight(0xfffaf0, 0xd8cdb8, 0.75));
 
-// seeded random so the plant grows the same way every visit
+// ---------- helpers ----------
 let seed = 20261211; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647; const rr = (a, b) => a + (b - a) * rnd();
 const V = (x, y, z) => new THREE.Vector3(x, y, z), UP = V(0, 1, 0);
-
-// a tube that tapers from r0 to r1 along a curve
-function taper(curve, r0, r1, seg = 20, rad = 8) {
-  const fr = curve.computeFrenetFrames(seg, false), pos = [], idx = [], uv = [];
-  for (let i = 0; i <= seg; i++) { const t = i / seg, p = curve.getPointAt(t), n = fr.normals[i], b = fr.binormals[i], r = r0 + (r1 - r0) * t;
-    for (let j = 0; j <= rad; j++) { const a = j / rad * TAU, c = Math.cos(a), s = Math.sin(a); pos.push(p.x + r * (c * n.x + s * b.x), p.y + r * (c * n.y + s * b.y), p.z + r * (c * n.z + s * b.z)); uv.push(j / rad, t); } }
-  for (let i = 0; i < seg; i++) for (let j = 0; j < rad; j++) { const a = i * (rad + 1) + j, b2 = a + rad + 1; idx.push(a, b2, a + 1, b2, b2 + 1, a + 1); }
-  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals(); return g;
+const DENS = coarse ? .6 : 1;
+const canvasTex = (w, h, draw, srgb = true) => { const c = document.createElement('canvas'); c.width = w; c.height = h; draw(c.getContext('2d'), w, h); const t = new THREE.CanvasTexture(c); if (srgb) t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; };
+function basisTo(dir, roll = 0) {
+  const y = dir.clone().normalize(); let x = new THREE.Vector3().crossVectors(y, UP); if (x.lengthSq() < 1e-4) x.set(1, 0, 0); x.normalize();
+  const z = new THREE.Vector3().crossVectors(x, y).normalize();
+  if (roll) { const q = new THREE.Quaternion().setFromAxisAngle(y, roll); x.applyQuaternion(q); z.applyQuaternion(q); }
+  return new THREE.Matrix4().makeBasis(x, y, z);
 }
-
-// one serrated leaflet, pointing +y, facing +z, folded along the midrib
 function leaflet(L, W, teeth = 13, fold = .32, droop = .12) {
   const M = teeth * 4, pos = [], uv = [], idx = [];
   for (let i = 0; i <= M; i++) {
@@ -844,191 +763,254 @@ function leaflet(L, W, teeth = 13, fold = .32, droop = .12) {
   for (let i = 0; i < M; i++) { const a = i * 3, b = a + 3; idx.push(a, b, a + 1, b, b + 1, a + 1, a + 1, b + 1, a + 2, b + 1, b + 2, a + 2); }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals(); return g;
 }
-function leafMap() {
-  const c = document.createElement('canvas'); c.width = 128; c.height = 512; const g = c.getContext('2d');
-  const gr = g.createLinearGradient(0, 0, 0, 512); gr.addColorStop(0, '#2c4d1f'); gr.addColorStop(.6, '#365c25'); gr.addColorStop(1, '#41692c'); g.fillStyle = gr; g.fillRect(0, 0, 128, 512);
-  const side = g.createLinearGradient(0, 0, 128, 0); side.addColorStop(0, 'rgba(20,40,10,.35)'); side.addColorStop(.5, 'rgba(255,255,255,0)'); side.addColorStop(1, 'rgba(20,40,10,.35)'); g.fillStyle = side; g.fillRect(0, 0, 128, 512);
-  g.strokeStyle = 'rgba(190,220,150,.55)'; g.lineWidth = 3; g.beginPath(); g.moveTo(64, 512); g.lineTo(64, 0); g.stroke();
-  g.lineWidth = 1.2; g.strokeStyle = 'rgba(180,210,140,.35)'; for (let y = 470; y > 20; y -= 26) { g.beginPath(); g.moveTo(64, y); g.quadraticCurveTo(40, y - 10, 4, y - 30); g.moveTo(64, y); g.quadraticCurveTo(88, y - 10, 124, y - 30); g.stroke(); }
-  for (let i = 0; i < 2500; i++) { g.fillStyle = `rgba(${rnd() > .5 ? '255,255,255' : '0,0,0'},.04)`; g.fillRect(rnd() * 128, rnd() * 512, 2, 2); }
-  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+const dot = canvasTex(32, 32, (g) => { const r = g.createRadialGradient(16, 16, 0, 16, 16, 16); r.addColorStop(0, 'rgba(255,255,255,1)'); r.addColorStop(.45, 'rgba(255,255,255,.75)'); r.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = r; g.fillRect(0, 0, 32, 32); });
+const speckle = (base, dots, foot) => canvasTex(1024, 512, (g, w, h) => {
+  g.fillStyle = base; g.fillRect(0, 0, w, h); if (foot) { g.fillStyle = foot; g.fillRect(0, h * .9, w, h * .1); }
+  for (let i = 0; i < 5200; i++) { const r = rnd() < .92 ? .5 + rnd() * 1.2 : 1.6 + rnd() * 1.8; g.fillStyle = `rgba(${dots},${.3 + rnd() * .55})`; g.beginPath(); g.arc(rnd() * w, rnd() * h * (foot ? .9 : 1), r, 0, 7); g.fill(); }
+});
+const points = (n, size, color, opacity = 1) => { const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(new Float32Array(n * 3), 3));
+  const m = new THREE.PointsMaterial({size, map: dot, color, transparent: true, opacity, depthWrite: false}); const p = new THREE.Points(g, m); p.frustumCulled = false; return p; };
+
+// ---------- the cast ----------
+const world = new THREE.Group(); scene.add(world);
+let bud, halves = [], kief, kiefSeed, grinder, lid, snow, snowSeed, tray, pile, joint, jointMat, tube, bag, floor;
+const TZ = 2.0;  // the tray sits a little toward the camera; the pile lands right under the grinder
+
+function teardrop(seg = 9) {
+  // a calyx: a bract that swells at the base and narrows to a point
+  const g = new THREE.SphereGeometry(1, seg, 7), p = g.attributes.position;
+  for (let i = 0; i < p.count; i++) { const y = p.getY(i), f = y > 0 ? 1 - .62 * Math.pow(y, 1.3) : 1 - .12 * y * y; p.setX(i, p.getX(i) * f); p.setZ(i, p.getZ(i) * f); p.setY(i, y > 0 ? y * 1.25 : y * .8); }
+  g.computeVertexNormals(); return g;
 }
-function dotSprite() { const c = document.createElement('canvas'); c.width = c.height = 32; const g = c.getContext('2d'); const r = g.createRadialGradient(16, 16, 0, 16, 16, 16); r.addColorStop(0, 'rgba(255,255,255,1)'); r.addColorStop(.4, 'rgba(255,255,255,.8)'); r.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = r; g.fillRect(0, 0, 32, 32); return new THREE.CanvasTexture(c); }
+const paintGeo = (g, col) => { const n = g.attributes.position.count, a = new Float32Array(n * 3); for (let v = 0; v < n; v++) { a[v * 3] = col.r; a[v * 3 + 1] = col.g; a[v * 3 + 2] = col.b; } g.setAttribute('color', new THREE.BufferAttribute(a, 3)); return g; };
 
-// orient local (x: side, y: along, z: face) onto a direction with the face kept upward
-function basisTo(dir, roll = 0) {
-  const y = dir.clone().normalize(); let x = new THREE.Vector3().crossVectors(y, UP); if (x.lengthSq() < 1e-4) x.set(1, 0, 0); x.normalize();
-  let z = new THREE.Vector3().crossVectors(x, y).normalize();
-  if (roll) { const q = new THREE.Quaternion().setFromAxisAngle(y, roll); x.applyQuaternion(q); z.applyQuaternion(q); }
-  return new THREE.Matrix4().makeBasis(x, y, z);
-}
-
-const plant = new THREE.Group(), world = new THREE.Group(); world.add(plant); scene.add(world);
-let mats = [], mountainMat = null, mountainMesh = null, floor = null, hill = 0;
-function build() {
-  const leafG = [], stemG = [], budG = [], pistil = [], frost = [];
-  const LEAFLET = [leaflet(1, .13), leaflet(1, .15, 12, .36, .16), leaflet(1, .11, 14, .28, .1)];
-  // a fan leaf of n leaflets at p, pointing along dir
-  function fan(p, dir, size, n = 7, droop = .35) {
-    const d = dir.clone().setY(0).normalize(); d.y = Math.sin(droop) * .4 + dir.y * .5; d.normalize();
-    const pet = size * .45, tip = p.clone().addScaledVector(d, pet);
-    const mid = p.clone().lerp(tip, .5); mid.y += pet * .12;
-    stemG.push(taper(new THREE.CatmullRomCurve3([p, mid, tip]), .05 * size, .025 * size, 6, 5));
-    const B = basisTo(d), tilt = new THREE.Matrix4().makeRotationX(-droop * .6);
-    for (let k = 0; k < n; k++) {
-      const a = (k / (n - 1) - .5) * 2.35, len = size * (.42 + .58 * Math.pow(Math.cos(a * .78), 1.6)) * rr(.92, 1.05);
-      const g = LEAFLET[k % 3].clone();
-      const m = new THREE.Matrix4().makeScale(len, len, len).premultiply(new THREE.Matrix4().makeRotationX(rr(-.12, .12) - Math.abs(a) * .18)).premultiply(new THREE.Matrix4().makeRotationZ(-a)).premultiply(tilt).premultiply(B).premultiply(new THREE.Matrix4().makeTranslation(tip.x, tip.y, tip.z));
-      g.applyMatrix4(m); leafG.push(g);
+function buildBud() {
+  // one dense cola, built in two halves so it can open along the middle
+  bud = new THREE.Group(); world.add(bud);
+  const H = 6.6, R = 2.4, calyx = teardrop(coarse ? 7 : 9), sugar = leaflet(1, .16, 9, .34, .18);
+  const parts = [0, 1].map(() => ({cal: [], leaf: [], pis: [], fro: []}));
+  const col = new THREE.Color(), cnt = Math.round(5200 * DENS);
+  const profile = t => Math.pow(Math.sin(Math.PI * (.1 + .9 * t)), .6) * (1 - .38 * t) + .08;
+  // the cola is a stack of small nugs; calyxes crowd onto each nug so the outline is lumpy, like real flower
+  const nugs = []; for (let j = 0; j < 54; j++) { const t = j < 4 ? .93 + rnd() * .07 : Math.pow(rnd(), .85) * .95, a = rnd() * TAU, r0 = R * profile(t) * .78; nugs.push({t, a, c: V(Math.cos(a) * r0, -H / 2 + t * H, Math.sin(a) * r0), r: R * rr(.26, .4) * (1 - .35 * t)}); }
+  for (let i = 0; i < cnt; i++) {
+    let lp, out, t, inner = false;
+    if (inner) { t = rnd(); const a = rnd() * TAU, rad = R * profile(t) * rr(.15, .8); lp = V(Math.cos(a) * rad, -H / 2 + t * H, Math.sin(a) * rad); out = V(Math.cos(a), .6, Math.sin(a)).normalize(); }
+    else { const n = nugs[Math.floor(rnd() * nugs.length)], d = V(rr(-1, 1), rr(-.6, 1), rr(-1, 1)).normalize(), radial = V(Math.cos(n.a), .35, Math.sin(n.a)).normalize();
+      if (d.dot(radial) < -.1) d.addScaledVector(radial, 1.2).normalize();
+      lp = n.c.clone().addScaledVector(d, n.r * rr(.75, 1.05)); t = n.t; out = d.clone().add(V(0, .45, 0)).normalize(); }
+    const P = parts[lp.x < 0 ? 0 : 1];
+    const s = R * rr(.042, .072) * (1 - .3 * t);
+    const g = calyx.clone();
+    g.applyMatrix4(new THREE.Matrix4().makeScale(s, s * rr(1.1, 1.45), s * .9).premultiply(basisTo(out, rnd() * TAU)).premultiply(new THREE.Matrix4().makeTranslation(lp.x, lp.y, lp.z)));
+    const q = rnd();
+    if (q < .03) col.setHSL(.8 + rnd() * .04, .18, .28 + rnd() * .06);
+    else if (q < .14) col.setHSL(.18 + rnd() * .02, .16 + rnd() * .08, .5 + rnd() * .08);
+    else col.setHSL(.21 + rnd() * .06, .36 + rnd() * .16, .21 + rnd() * .1);
+    P.cal.push(paintGeo(g, col));
+    if (!inner && rnd() < .42) {
+      // pistil: a thin hair that curls out of the calyx
+      const p0 = lp.clone().addScaledVector(out, s * 1.1), d = out.clone().add(V(rr(-.6, .6), rr(-.1, .7), rr(-.6, .6))).normalize(), L = s * rr(1.6, 3);
+      const p1 = p0.clone().addScaledVector(d, L * .4), p2 = p1.clone().addScaledVector(d.clone().add(V(rr(-.8, .8), rr(-.6, .3), rr(-.8, .8))).normalize(), L * .35), p3 = p2.clone().addScaledVector(V(rr(-1, 1), rr(-1, .2), rr(-1, 1)).normalize(), L * .3);
+      const tg = new THREE.TubeGeometry(new THREE.CatmullRomCurve3([p0, p1, p2, p3]), 6, s * .07, 3, false); tg.deleteAttribute('uv');
+      col.setHSL(.065 + rnd() * .03, .62 + rnd() * .2, .4 + rnd() * .12); P.pis.push(paintGeo(tg, col));
     }
+    for (let f = 0; f < (inner ? 2 : 9); f++) { const fp = lp.clone().addScaledVector(V(rr(-1, 1), rr(-.3, 1), rr(-1, 1)).normalize(), s * rr(.7, 1.25)).addScaledVector(out, s * .35); P.fro.push(fp.x, fp.y, fp.z); }
+    if (!inner && rnd() < .03 && t < .9) { const g2 = sugar.clone(), L2 = R * rr(.3, .5); g2.applyMatrix4(new THREE.Matrix4().makeScale(L2, L2, L2).premultiply(basisTo(out.clone().add(V(0, .9, 0)), rr(-1, 1))).premultiply(new THREE.Matrix4().makeTranslation(lp.x * .9, lp.y, lp.z * .9))); g2.deleteAttribute('uv'); P.leaf.push(g2); }
   }
-  // a bud: stacked calyxes around an axis, with sugar leaves, pistils and frost
-  const calyx = new THREE.SphereGeometry(1, 6, 4), DENS = coarse ? .55 : 1;
-  function bud(base, dir, h, r) {
-    const ax = dir.clone().normalize(), B = basisTo(ax), cnt = Math.round((90 + h * r * 210) * DENS);
-    const col = new THREE.Color();
-    for (let i = 0; i < cnt; i++) {
-      const t = Math.pow(rnd(), .9), prof = Math.pow(Math.sin(Math.PI * (.1 + .9 * t)), .5) * (1 - .5 * t) + .12, a = rnd() * TAU, rad = r * prof * rr(.72, 1);
-      const lp = V(Math.cos(a) * rad, t * h, Math.sin(a) * rad).applyMatrix4(B).add(base);
-      const s = r * rr(.13, .22) * (1 - .3 * t), g = calyx.clone();
-      const out = V(Math.cos(a), .9, Math.sin(a)).applyMatrix4(B).normalize();
-      g.applyMatrix4(new THREE.Matrix4().makeScale(s, s * 1.8, s * .85).premultiply(basisTo(out, rnd() * TAU)).premultiply(new THREE.Matrix4().makeTranslation(lp.x, lp.y, lp.z)));
-      const k = rnd(); if (k < .18) col.setHSL(.77 + rnd() * .03, .22, .26 + rnd() * .06); else if (k < .3) col.setHSL(.19, .2, .44 + rnd() * .08); else col.setHSL(.2 + rnd() * .05, .34 + rnd() * .14, .25 + rnd() * .1);
-      const n = g.attributes.position.count, cols = new Float32Array(n * 3); for (let v = 0; v < n; v++) { cols[v * 3] = col.r; cols[v * 3 + 1] = col.g; cols[v * 3 + 2] = col.b; }
-      g.setAttribute('color', new THREE.BufferAttribute(cols, 3)); budG.push(g);
-      if (rnd() < .7) { const p0 = lp.clone().addScaledVector(out, s * .9), p1 = p0.clone().addScaledVector(out, s * rr(.8, 1.6)).add(V(rr(-.3, .3), rr(0, .4), rr(-.3, .3)).multiplyScalar(s)); pistil.push(p0.x, p0.y, p0.z, p1.x, p1.y, p1.z); }
-      for (let f = 0; f < 4; f++) { const fp = lp.clone().addScaledVector(V(rr(-1, 1), rr(-1, 1), rr(-1, 1)).normalize(), s * 1.02); frost.push(fp.x, fp.y, fp.z); }
-      if (rnd() < .07) { const g2 = LEAFLET[2].clone(), L2 = r * rr(.6, 1.0); g2.applyMatrix4(new THREE.Matrix4().makeScale(L2, L2, L2).premultiply(basisTo(out.clone().add(V(0, .6, 0)), rr(-1, 1))).premultiply(new THREE.Matrix4().makeTranslation(lp.x, lp.y, lp.z))); leafG.push(g2); }
-    }
+  const calMat = new THREE.MeshPhysicalMaterial({vertexColors: true, roughness: .6, sheen: .45, sheenColor: new THREE.Color(0xf2f5e6), sheenRoughness: .4});
+  const leafMat = new THREE.MeshPhysicalMaterial({color: 0x5d7a3e, roughness: .6, side: THREE.DoubleSide, sheen: 1, sheenColor: new THREE.Color(0xe8eed8), sheenRoughness: .5});
+  const pisMat = new THREE.MeshStandardMaterial({vertexColors: true, roughness: .7});
+  const froMat = new THREE.PointsMaterial({size: .05, map: dot, transparent: true, opacity: 1, depthWrite: false, color: 0xf7f8f0});
+  // the body under the calyxes: a lumpy core with a dense flower texture, and flat cut faces for when it opens
+  const tissue = canvasTex(512, 512, (g, w, h) => {
+    g.fillStyle = '#3f5a22'; g.fillRect(0, 0, w, h);
+    for (let i = 0; i < 2600; i++) { const r = 2 + rnd() * 6, l = 18 + rnd() * 18; g.fillStyle = `hsl(${70 + rnd() * 25},${32 + rnd() * 20}%,${l}%)`; g.beginPath(); g.ellipse(rnd() * w, rnd() * h, r, r * 1.4, rnd() * 3, 0, 7); g.fill(); }
+    for (let i = 0; i < 5000; i++) { g.fillStyle = `rgba(245,246,232,${.25 + rnd() * .6})`; g.fillRect(rnd() * w, rnd() * h, 1.5, 1.5); }
+    for (let i = 0; i < 160; i++) { g.strokeStyle = `hsl(${22 + rnd() * 10},${60 + rnd() * 20}%,${40 + rnd() * 12}%)`; g.lineWidth = 1.5; g.beginPath(); const x = rnd() * w, y = rnd() * h; g.moveTo(x, y); g.quadraticCurveTo(x + rr(-14, 14), y + rr(-14, 14), x + rr(-20, 20), y + rr(-20, 20)); g.stroke(); }
+  });
+  tissue.wrapS = tissue.wrapT = THREE.RepeatWrapping;
+  const lump = (x, y, z) => .08 * Math.sin(x * 3.1 + y * 1.7) + .07 * Math.sin(z * 2.9 - y * 2.3) + .05 * Math.sin((x + z) * 5.3 + y * 4.1);
+  const corePts = []; for (let i = 0; i <= 40; i++) { const t = i / 40; corePts.push(new THREE.Vector2(Math.max(.001, R * profile(t) * .86), -H / 2 + t * H)); }
+  const coreMat = new THREE.MeshPhysicalMaterial({map: tissue, roughness: .7, sheen: .6, sheenColor: new THREE.Color(0xf0f3e2), sheenRoughness: .5, side: THREE.DoubleSide});
+  const cutGeo = sign => { const sh = new THREE.Shape(); corePts.forEach((p, i) => i ? sh.lineTo(p.x, p.y) : sh.moveTo(p.x, p.y)); for (let i = corePts.length - 1; i >= 0; i--) sh.lineTo(-corePts[i].x, corePts[i].y);
+    const g = new THREE.ShapeGeometry(sh, 2); g.rotateY(sign * Math.PI / 2); const uv = g.attributes.uv; for (let i = 0; i < uv.count; i++) uv.setXY(i, uv.getX(i) * .3, uv.getY(i) * .3); return g; };
+  for (const [i, P] of parts.entries()) {
+    const g = new THREE.Group(); bud.add(g); halves.push(g);
+    const lg = new THREE.LatheGeometry(corePts, 40, i ? 0 : Math.PI, Math.PI), lpp = lg.attributes.position;
+    for (let v = 0; v < lpp.count; v++) { const x = lpp.getX(v), y = lpp.getY(v), z = lpp.getZ(v), r = Math.hypot(x, z); if (r > .05 && Math.abs(x) > .02) { const f = 1 + lump(x, y, z) / Math.max(.4, r) * 1.6; lpp.setX(v, x * f); lpp.setZ(v, z * f); } }
+    lg.computeVertexNormals(); const luv = lg.attributes.uv; for (let v = 0; v < luv.count; v++) luv.setXY(v, luv.getX(v) * 3, luv.getY(v) * 2.4);
+    g.add(new THREE.Mesh(lg, coreMat)); g.add(new THREE.Mesh(cutGeo(i ? 1 : -1), coreMat));
+    const cm = new THREE.Mesh(mergeGeometries(P.cal), calMat); cm.castShadow = true; g.add(cm);
+    if (P.leaf.length) { const lm = new THREE.Mesh(mergeGeometries(P.leaf), leafMat); lm.castShadow = true; g.add(lm); }
+    g.add(new THREE.Mesh(mergeGeometries(P.pis), pisMat));
+    const fg = new THREE.BufferGeometry(); fg.setAttribute('position', new THREE.Float32BufferAttribute(P.fro, 3)); g.add(new THREE.Points(fg, froMat));
   }
-  // the main stem, with opposite pairs of branches turning 90° at each node
-  const H = 19, POT = 4.2, nodes = 9;
-  const stemPts = []; for (let i = 0; i <= 8; i++) { const y = POT + i / 8 * H; stemPts.push(V(Math.sin(i * 1.3) * .12, y, Math.cos(i * 1.7) * .1)); }
-  const stem = new THREE.CatmullRomCurve3(stemPts); stemG.push(taper(stem, .36, .1, 40, 10));
-  for (let i = 0; i < nodes; i++) {
-    const t = .1 + i / nodes * .8, p = stem.getPointAt(t), life = 1 - t, phase = i % 2 ? Math.PI / 2 : 0;
-    for (const side of [0, Math.PI]) {
-      const a = phase + side + rr(-.25, .25), out = V(Math.cos(a), 0, Math.sin(a));
-      const len = 1.6 + life * 4.6;
-      const end = p.clone().addScaledVector(out, len * .62).add(V(0, len * 1.15, 0)), mid = p.clone().addScaledVector(out, len * .5).add(V(0, len * .35, 0));
-      const br = new THREE.CatmullRomCurve3([p, mid, end]); stemG.push(taper(br, .14 + life * .1, .05, 14, 6));
-      fan(p.clone().add(V(0, .05, 0)), out.clone().applyAxisAngle(UP, .5), 3.8 + life * 3.6, life > .4 ? 7 : 5, .5);
-      if (life > .35) fan(br.getPointAt(.55), out.clone().applyAxisAngle(UP, -.6), 2.2 + life * 1.6, 5, .3);
-      bud(end.clone().add(V(0, -.5, 0)), V(out.x * .12, 1, out.z * .12), 1.5 + (1 - life) * 1.3, .5 + (1 - life) * .18);
-      fan(end.clone().add(V(0, -.3, 0)), out.clone().applyAxisAngle(UP, 2), 1.6, 5, .2);
-    }
-  }
-  const top = stem.getPointAt(1); bud(top.clone().add(V(0, -2.4, 0)), UP, 5.2, 1.05);
-  for (let k = 0; k < 4; k++) fan(top.clone().add(V(0, -1.6 - k * .7, 0)), V(Math.cos(k * 1.9), 0, Math.sin(k * 1.9)), 2 - k * .15, 5, .1);
-
-  const leafMat = new THREE.MeshStandardMaterial({map: leafMap(), roughness: .62, side: THREE.DoubleSide});
-  const stemMat = new THREE.MeshStandardMaterial({color: 0x5a7a38, roughness: .75});
-  const budMat = new THREE.MeshStandardMaterial({vertexColors: true, roughness: .55, metalness: 0});
-  const mk = (arr, mat) => { const m = new THREE.Mesh(mergeGeometries(arr), mat); m.castShadow = m.receiveShadow = true; plant.add(m); return m; };
-  mk(leafG, leafMat); mk(stemG, stemMat); mk(budG, budMat);
-  const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.Float32BufferAttribute(pistil, 3));
-  plant.add(new THREE.LineSegments(pg, new THREE.LineBasicMaterial({color: 0xd9782a, transparent: true, opacity: .9})));
-  const fg = new THREE.BufferGeometry(); fg.setAttribute('position', new THREE.Float32BufferAttribute(frost, 3));
-  plant.add(new THREE.Points(fg, new THREE.PointsMaterial({size: .055, map: dotSprite(), transparent: true, depthWrite: false, color: 0xf4f6ee})));
-
-  // speckled white ceramic pot with a bare clay foot, and soil
-  const potMap = (() => { const c = document.createElement('canvas'); c.width = 1024; c.height = 256; const g = c.getContext('2d');
-    g.fillStyle = '#efebe4'; g.fillRect(0, 0, 1024, 256); g.fillStyle = '#b4764e'; g.fillRect(0, 222, 1024, 34);
-    for (let i = 0; i < 2600; i++) { const y = rnd() * 220, r = rnd() < .9 ? .6 + rnd() * 1.3 : 1.8 + rnd() * 1.6; g.fillStyle = `rgba(${50 + rnd() * 40 | 0},${40 + rnd() * 30 | 0},${30 + rnd() * 20 | 0},${.35 + rnd() * .5})`; g.beginPath(); g.arc(rnd() * 1024, y, r, 0, 7); g.fill(); }
-    for (let i = 0; i < 900; i++) { g.fillStyle = 'rgba(255,255,255,.25)'; g.fillRect(rnd() * 1024, rnd() * 220, 2, 1); }
-    const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t; })();
-  const prof = []; for (let k = 0; k <= 24; k++) { const t = k / 24; prof.push(new THREE.Vector2(2.55 + .85 * Math.pow(t, .8) + .12 * Math.sin(t * Math.PI), t * POT)); }
-  for (let k = 1; k <= 6; k++) { const a = k / 6 * Math.PI; prof.push(new THREE.Vector2(3.52 - .16 + .16 * Math.cos(a), POT + .16 * Math.sin(a))); }
-  prof.push(new THREE.Vector2(3.2, POT - .3)); prof.unshift(new THREE.Vector2(0, 0));
-  const potGeo = new THREE.LatheGeometry(prof, 72); potGeo.attributes.uv.array.forEach((v, i, a) => { if (i % 2) a[i] = cl(v * 1.02); });
-  const pot = new THREE.Mesh(potGeo, new THREE.MeshPhysicalMaterial({map: potMap, roughness: .5, clearcoat: .35, clearcoatRoughness: .5}));
-  pot.castShadow = pot.receiveShadow = true; plant.add(pot);
-  const soil = new THREE.Mesh(new THREE.CircleGeometry(3.25, 64), new THREE.MeshStandardMaterial({color: 0x2e2219, roughness: 1})); soil.rotation.x = -Math.PI / 2; soil.position.y = POT - .3; soil.receiveShadow = true; plant.add(soil);
-  // studio floor that only shows the shadow
-  floor = new THREE.Mesh(new THREE.PlaneGeometry(200, 200), new THREE.ShadowMaterial({opacity: .16})); floor.rotation.x = -Math.PI / 2; floor.position.y = .01; floor.receiveShadow = true; world.add(floor);
-  // the Altitude mountain: three faceted peaks like the logo, the plant on the summit
-  const MW = 420, seg = coarse ? 110 : 170, mg = new THREE.PlaneGeometry(MW, MW, seg, seg); mg.rotateX(-Math.PI / 2);
-  const peaks = [[0, 0, 70, 120], [-95, -60, 52, 105], [100, -80, 46, 100], [-160, 40, 30, 90], [180, 30, 26, 90]];
-  const hsh = (x, z) => { const s = Math.sin(x * 12.9898 + z * 78.233) * 43758.5453; return s - Math.floor(s); };
-  const noise = (x, z) => { const xi = Math.floor(x), zi = Math.floor(z), xf = x - xi, zf = z - zi, u = xf * xf * (3 - 2 * xf), v = zf * zf * (3 - 2 * zf);
-    return THREE.MathUtils.lerp(THREE.MathUtils.lerp(hsh(xi, zi), hsh(xi + 1, zi), u), THREE.MathUtils.lerp(hsh(xi, zi + 1), hsh(xi + 1, zi + 1), u), v); };
-  const ridged = (x, z) => { let a = 0, f = 1 / 26, amp = 1; for (let o = 0; o < 4; o++) { a += (1 - Math.abs(noise(x * f, z * f) * 2 - 1)) * amp; f *= 2.1; amp *= .48; } return a; };
-  const P = mg.attributes.position, cols = new Float32Array(P.count * 3), cLow = new THREE.Color(0xb3a9cf), cMid = new THREE.Color(0xc9c0e0), cTop = new THREE.Color(0xf3f1f7), cc = new THREE.Color();
-  for (let i = 0; i < P.count; i++) {
-    const x = P.getX(i), z = P.getZ(i); let y = -80;
-    for (const [px, pz, ph, pr] of peaks) { const d = Math.hypot(x - px, z - pz), k = Math.max(0, 1 - d / pr); y = Math.max(y, ph * Math.pow(k, 1.25) - 70 + ridged(x, z) * 7 * k); }
-    const dc = Math.hypot(x, z); if (dc < 6) y = 0.2; else if (dc < 14) y = Math.min(y, THREE.MathUtils.lerp(0.2, y, (dc - 6) / 8));
-    P.setY(i, y - .3);
-    const hgt = cl((y + 70) / 72); cc.copy(cLow).lerp(cMid, sm(hgt * 1.4)).lerp(cTop, sm((hgt - .62) / .3));
-    const j = (hsh(x, z) - .5) * .06; cols[i * 3] = cc.r + j; cols[i * 3 + 1] = cc.g + j; cols[i * 3 + 2] = cc.b + j;
-  }
-  mg.setAttribute('color', new THREE.BufferAttribute(cols, 3));
-  const flat = mg.toNonIndexed(); flat.computeVertexNormals();
-  const mountain = new THREE.Mesh(flat, new THREE.MeshStandardMaterial({vertexColors: true, roughness: .92, flatShading: true}));
-  mountain.receiveShadow = true; world.add(mountain); mountainMat = mountain.material; mountainMat.transparent = true; mountainMat.opacity = 0; mountain.visible = false; mountainMesh = mountain;
-  mats = [leafMat, stemMat, budMat];
+  // kief: fine frost that drifts down past the bud
+  kief = points(1400, .045, 0xf1f2e4, .9); world.add(kief); kiefSeed = Float32Array.from({length: 1400 * 3}, (_, i) => i % 3 === 1 ? rnd() : rr(-1, 1));
 }
 
-// ---------- plates: where the plant sits, how it's seen ----------
-// fx/fy: offset as a fraction of the stage half-width/half-height; d: camera distance; az/el: camera angle in degrees; ty: look-at height; rot: plant turn
-const WIDE = [
-  {fx:-.14, fy:-.02, d:1.6,  az:12, el:7,  ty:12,   rot:0},
-  {fx:.26,  fy:-.26, d:7.4,  az:18, el:13, ty:-14,  rot:TAU*.5},
-  {fx:-.16, fy:-.02, d:.58,  az:28, el:10, ty:20.5, rot:TAU*.75},
-  {fx:-.08, fy:-.02, d:1.4,  az:6,  el:24, ty:13,   rot:TAU + .6},
-  {fx:-.04, fy:-.04, d:1.7,  az:10, el:8,  ty:11.5, rot:TAU + 1.6},
-  {fx:-.14, fy:-.04, d:1.85, az:10, el:10, ty:11,   rot:2*TAU},
+function buildGrinder() {
+  // anodised forest-green grinder: body and a knurled lid with the mountain engraved
+  grinder = new THREE.Group(); world.add(grinder);
+  const brushed = canvasTex(512, 64, (g, w, h) => { g.fillStyle = '#808080'; g.fillRect(0, 0, w, h); for (let i = 0; i < 900; i++) { g.fillStyle = `rgba(${rnd() > .5 ? '255,255,255' : '0,0,0'},.07)`; g.fillRect(0, rnd() * h, w, 1); } }, false);
+  const metal = new THREE.MeshPhysicalMaterial({color: 0x2f5a42, metalness: .75, roughness: .34, clearcoat: .6, clearcoatRoughness: .25, roughnessMap: brushed});
+  const bare = new THREE.MeshStandardMaterial({color: 0xd5d6d3, metalness: 1, roughness: .28});
+  const bodyP = [V(0, 0, 0), V(2.9, 0, 0), V(3.05, .06, 0), V(3.12, .2, 0), V(3.12, 2.2, 0), V(3.05, 2.32, 0), V(2.9, 2.36, 0)].map(p => new THREE.Vector2(p.x, p.y));
+  const body = new THREE.Mesh(new THREE.LatheGeometry(bodyP, 120), metal); body.castShadow = body.receiveShadow = true; grinder.add(body);
+  const ring = new THREE.Mesh(new THREE.TorusGeometry(3.13, .05, 10, 120), bare); ring.rotation.x = Math.PI / 2; ring.position.y = 1.18; grinder.add(ring);
+  const lidP = [V(3.0, 0, 0), V(3.2, .05, 0), V(3.25, .18, 0), V(3.25, 1.0, 0), V(3.15, 1.14, 0), V(2.6, 1.2, 0), V(0, 1.22, 0)].map(p => new THREE.Vector2(p.x, p.y));
+  const lg = new THREE.LatheGeometry(lidP, 360), lp = lg.attributes.position;
+  for (let i = 0; i < lp.count; i++) { const x = lp.getX(i), y = lp.getY(i), z = lp.getZ(i), r = Math.hypot(x, z); if (y > .22 && y < .96 && r > 3.2) { const th = Math.atan2(x, z), d = .06 * Math.cos(th * 72); lp.setX(i, x / r * (r + d)); lp.setZ(i, z / r * (r + d)); } }
+  lg.computeVertexNormals();
+  lid = new THREE.Mesh(lg, metal); lid.castShadow = true; grinder.add(lid);
+  const badge = new THREE.Mesh(new THREE.CircleGeometry(2.5, 64), new THREE.MeshPhysicalMaterial({metalness: .75, roughness: .34, clearcoat: .6, map: canvasTex(512, 512, (g) => {
+    g.fillStyle = '#2f5a42'; g.fillRect(0, 0, 512, 512); g.strokeStyle = '#e4e3dc'; g.lineWidth = 9; g.lineJoin = 'round';
+    g.beginPath(); g.moveTo(130, 318); g.lineTo(206, 230); g.lineTo(236, 262); g.lineTo(284, 178); g.lineTo(334, 252); g.lineTo(356, 230); g.lineTo(392, 318); g.closePath(); g.stroke();
+    g.beginPath(); g.arc(256, 256, 236, 0, 7); g.lineWidth = 3; g.stroke(); })}));
+  badge.rotation.x = -Math.PI / 2; badge.position.y = 1.225; lid.add(badge);
+  snow = points(2400, .1, 0x5f7d3a); world.add(snow); snowSeed = Float32Array.from({length: 2400 * 3}, () => rnd());
+}
+
+function buildTray() {
+  // speckled cream ceramic tray, the floor's shadow catcher, the ground pile and the pre-roll
+  tray = new THREE.Group(); world.add(tray);
+  const s = new THREE.Shape(), W = 8.6, D = 5.6, r = 1.8;
+  s.moveTo(-W + r, -D); s.lineTo(W - r, -D); s.quadraticCurveTo(W, -D, W, -D + r); s.lineTo(W, D - r); s.quadraticCurveTo(W, D, W - r, D); s.lineTo(-W + r, D); s.quadraticCurveTo(-W, D, -W, D - r); s.lineTo(-W, -D + r); s.quadraticCurveTo(-W, -D, -W + r, -D);
+  const tg = new THREE.ExtrudeGeometry(s, {depth: .42, bevelEnabled: true, bevelThickness: .22, bevelSize: .28, bevelSegments: 6, curveSegments: 24}); tg.rotateX(-Math.PI / 2); tg.translate(0, -.42, 0);
+  const tex = speckle('#efe7d8', '70,56,42'); tex.wrapS = tex.wrapT = THREE.RepeatWrapping; tex.repeat.set(.07, .07);
+  const tm = new THREE.Mesh(tg, new THREE.MeshPhysicalMaterial({map: tex, roughness: .5, clearcoat: .5, clearcoatRoughness: .35})); tm.castShadow = tm.receiveShadow = true; tray.add(tm);
+  floor = new THREE.Mesh(new THREE.PlaneGeometry(220, 220), new THREE.ShadowMaterial({opacity: .14})); floor.rotation.x = -Math.PI / 2; floor.position.y = -.68; floor.receiveShadow = true; world.add(floor);
+
+  // the ground pile: small irregular crumbs, a soft mound
+  pile = new THREE.InstancedMesh(new THREE.IcosahedronGeometry(1, 0), new THREE.MeshStandardMaterial({roughness: .75}), Math.round(1400 * DENS));
+  const m = new THREE.Matrix4(), c = new THREE.Color(), e = new THREE.Euler(), qq = new THREE.Quaternion(), sc = new THREE.Vector3(), ps = new THREE.Vector3();
+  for (let i = 0; i < pile.count; i++) { const a = rnd() * TAU, d = Math.sqrt(rnd()) * 2.1, h = Math.pow(1 - d / 2.1, 1.4) * 1.05 * Math.sqrt(rnd());
+    ps.set(Math.cos(a) * d, .24 + h, Math.sin(a) * d * .85); sc.set(rr(.05, .11), rr(.035, .07), rr(.05, .1)); qq.setFromEuler(e.set(rnd() * 3, rnd() * 3, rnd() * 3));
+    pile.setMatrixAt(i, m.compose(ps, qq, sc)); const r0 = rnd(); if (r0 < .12) c.setHSL(.07, .55, .42); else if (r0 < .3) c.setHSL(.16, .22, .55); else c.setHSL(.19 + rnd() * .06, .3 + rnd() * .15, .26 + rnd() * .12); pile.setColorAt(i, c); }
+  pile.castShadow = pile.receiveShadow = true; pile.position.set(0, 0, -TZ); tray.add(pile);
+
+  // pre-roll: paper cone with a rolled crutch, lying on the tray
+  const paper = canvasTex(256, 1024, (g, w, h) => {
+    g.fillStyle = '#f7f3ea'; g.fillRect(0, 0, w, h);
+    for (let i = 0; i < 2600; i++) { g.fillStyle = `rgba(150,140,120,${rnd() * .08})`; g.fillRect(rnd() * w, rnd() * h, 1, 3 + rnd() * 6); }
+    g.fillStyle = '#d8c39b'; g.fillRect(0, h * .83, w, h * .17); g.strokeStyle = 'rgba(120,96,60,.5)'; g.lineWidth = 3; for (let x = -h; x < w; x += 22) { g.beginPath(); g.moveTo(x, h); g.lineTo(x + h * .17, h * .83); g.stroke(); }
+    g.fillStyle = 'rgba(170,150,110,.25)'; g.fillRect(w * .48, 0, 6, h * .83);
+  });
+  const jp = [new THREE.Vector2(.001, 0), new THREE.Vector2(.3, .02)]; for (let i = 1; i <= 40; i++) { const t = i / 40, y = t * 9; jp.push(new THREE.Vector2(y < 1.5 ? .3 : .3 + .25 * Math.pow((y - 1.5) / 7, .9), y)); }
+  jp.push(new THREE.Vector2(.42, 9.3), new THREE.Vector2(.2, 9.6), new THREE.Vector2(.08, 9.85), new THREE.Vector2(.001, 9.95));
+  const jg = new THREE.LatheGeometry(jp, 48); jg.rotateZ(-Math.PI / 2); jg.translate(-4.8, 0, 0);
+  jointMat = new THREE.MeshStandardMaterial({map: paper, roughness: .85, transparent: true});
+  joint = new THREE.Mesh(jg, jointMat); joint.castShadow = true; joint.position.set(-.3, .62, 2.2); tray.add(joint);
+
+  // child-resistant tube: opaque cream body, a forest green pop cap and a printed band
+  tube = new THREE.Group(); world.add(tube);
+  const band = canvasTex(512, 1024, (g, w, h) => { g.fillStyle = '#1f3a2b'; g.fillRect(0, 0, w, h); g.fillStyle = '#f1ece1'; g.font = '500 64px Marcellus, Georgia, serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+    for (const u of [.25, .75]) { g.save(); g.translate(w * u, h / 2); g.rotate(Math.PI / 2); g.fillText('A L T I T U D E', 0, 0); g.restore(); } });
+  const shell = new THREE.MeshPhysicalMaterial({color: 0xf3efe6, roughness: .38, clearcoat: .4});
+  const gp = [new THREE.Vector2(.001, -5.4), new THREE.Vector2(.6, -5.4), new THREE.Vector2(.76, -5.3), new THREE.Vector2(.8, -5.1), new THREE.Vector2(.8, 4.9)];
+  const gg = new THREE.LatheGeometry(gp, 48); gg.rotateZ(-Math.PI / 2); const gm = new THREE.Mesh(gg, shell); gm.castShadow = true; tube.add(gm);
+  const lab = new THREE.Mesh(new THREE.CylinderGeometry(.815, .815, 3.2, 48, 1, true), new THREE.MeshStandardMaterial({map: band, roughness: .5})); lab.rotation.z = Math.PI / 2; lab.position.x = -.6; tube.add(lab);
+  const cap = new THREE.Mesh(new THREE.CylinderGeometry(.9, .9, 1.4, 48), new THREE.MeshPhysicalMaterial({color: 0x1f3a2b, roughness: .32, clearcoat: .6})); cap.rotation.z = Math.PI / 2; cap.position.x = 5.5; cap.castShadow = true; tube.add(cap);
+  const lip = new THREE.Mesh(new THREE.TorusGeometry(.9, .06, 8, 48), cap.material); lip.rotation.y = Math.PI / 2; lip.position.x = 4.82; tube.add(lip);
+
+  // kraft pickup bag with the Altitude mark, top folded and stapled
+  const kraft = canvasTex(512, 640, (g, w, h) => {
+    g.fillStyle = '#b48f63'; g.fillRect(0, 0, w, h);
+    for (let i = 0; i < 12000; i++) { g.fillStyle = `rgba(${rnd() > .5 ? '90,60,30' : '240,220,190'},${rnd() * .09})`; g.fillRect(rnd() * w, rnd() * h, 1 + rnd() * 4, 1); }
+    g.strokeStyle = '#1f3a2b'; g.lineWidth = 7; g.lineJoin = 'round'; g.beginPath(); g.moveTo(146, 300); g.lineTo(210, 226); g.lineTo(236, 252); g.lineTo(276, 182); g.lineTo(318, 242); g.lineTo(338, 224); g.lineTo(370, 300); g.closePath(); g.stroke();
+    g.fillStyle = '#1f3a2b'; g.font = '46px Marcellus, Georgia, serif'; g.textAlign = 'center'; g.fillText('A L T I T U D E', w / 2, 372); g.font = '600 18px Figtree, sans-serif'; g.fillText('I T H A C A ,  N Y', w / 2, 410);
+    g.fillStyle = '#f3eee4'; g.fillRect(120, 520, 272, 58); g.fillStyle = '#1f3a2b'; g.font = '600 17px Figtree, sans-serif'; g.fillText('Child-resistant. Keep sealed.', w / 2, 556);
+  });
+  const plain = new THREE.MeshStandardMaterial({color: 0xab8659, roughness: .95}), front = new THREE.MeshStandardMaterial({map: kraft, roughness: .95});
+  bag = new THREE.Group(); world.add(bag);
+  const bb = new THREE.Mesh(new THREE.BoxGeometry(6.4, 8, 3.4), [plain, plain, plain, plain, front, plain]); bb.position.y = 4; bb.castShadow = bb.receiveShadow = true; bag.add(bb);
+  const fold = new THREE.Mesh(new THREE.BoxGeometry(6.4, 1.5, .22), plain); fold.position.set(0, 7.5, 1.82); fold.castShadow = true; bag.add(fold);
+  const crease = new THREE.Mesh(new THREE.CylinderGeometry(.13, .13, 6.4, 12), plain); crease.rotation.z = Math.PI / 2; crease.position.set(0, 8.08, 1.7); bag.add(crease);
+  const seal = new THREE.Mesh(new THREE.CircleGeometry(.42, 32), new THREE.MeshStandardMaterial({color: 0x1f3a2b, roughness: .5})); seal.position.set(0, 7.3, 1.94); bag.add(seal);
+}
+
+// ---------- the film: everything is a pure function of scroll ----------
+const tmp = new THREE.Vector3();
+function pose(t) {
+  // 01 the bud turns and opens; kief drifts down
+  const open = k(t, .06, .46) * (1 - k(t, .48, .68)), down = k(t, .48, .74), shut = k(t, .82, .86);
+  bud.visible = shut < .999;
+  bud.position.set(0, lerp(9, 6.1, down), 0); bud.rotation.y = t * 1.1; bud.rotation.z = .05 * Math.sin(t * 2) * (1 - down);
+  bud.scale.setScalar(lerp(1, .46, down));
+  halves[0].position.x = -open * 1.1; halves[1].position.x = open * 1.1; halves[0].rotation.z = open * .12; halves[1].rotation.z = -open * .12;
+  const kv = (1 - down) * (.3 + .7 * open + .3 * (1 - k(t, 0, .2))), kp = kief.geometry.attributes.position;
+  for (let i = 0; i < kp.count; i++) { const a = kiefSeed[i * 3], f = kiefSeed[i * 3 + 1], b = kiefSeed[i * 3 + 2], y = 13 - ((f * 11 + t * 3) % 11), spread = 1 + (13 - y) * .16;
+    kp.setXYZ(i, a * spread * 2.2, y, b * spread * 2.2); }
+  kp.needsUpdate = true; kief.material.opacity = .9 * cl(kv); kief.visible = kv > .01;
+
+  // 02 the grinder rises in, the lid closes over the bud and turns; ground flower falls like snow
+  const gy = lerp(-30, 4.4, k(t, .36, .8)) + 42 * k(t, 1.55, 1.95);
+  grinder.position.y = gy; grinder.visible = gy < 44 && gy > -29.5;
+  lid.position.y = 2.38 + (1 - k(t, .75, .93)) * (16 + 4.4 - lerp(-30, 4.4, k(t, .36, .8))); lid.rotation.y = k(t, .86, 1.6) * TAU * 1.2;
+  grinder.rotation.y = -k(t, .86, 1.6) * .45;
+  const ty = lerp(-18, 0, k(t, 1.08, 1.5)), floorY = ty + .3;
+  const sv = k(t, .9, 1.0) * (1 - k(t, 1.5, 1.66)), sp = snow.geometry.attributes.position, drop = Math.max(.5, gy - floorY);
+  for (let i = 0; i < sp.count; i++) { const a = snowSeed[i * 3] * TAU, f = snowSeed[i * 3 + 1], d = snowSeed[i * 3 + 2], fall = (f * drop + t * 9) % drop, y = gy - fall, rad = (.3 + 1.7 * d) * (.4 + fall / drop * .7);
+    sp.setXYZ(i, Math.cos(a) * rad, y, Math.sin(a) * rad * .85); }
+  sp.needsUpdate = true; snow.material.opacity = sv; snow.visible = sv > .01;
+
+  // 03 the tray rises in, the pile gathers under the snow, then the pre-roll lies beside it
+  tray.position.set(0, ty - 22 * k(t, 3.12, 3.55), TZ); tray.visible = tray.position.y > -17.9;
+  const pg = k(t, 1.18, 1.62) * (1 - .3 * k(t, 1.7, 1.95)) * (1 - k(t, 2.2, 2.5)); pile.scale.set(pg, pg, pg); pile.visible = pg > .01;
+  const jv = k(t, 1.66, 1.92); jointMat.opacity = jv; joint.scale.set(lerp(.7, 1, jv), lerp(.85, 1, jv), lerp(.85, 1, jv)); joint.visible = jv > .01 && t < 2.8;
+
+  // 04 the tube slides over it and the cap seals it
+  const slide = k(t, 2.2, 2.78), stand = k(t, 3.1, 3.7);
+  tube.visible = slide > .002;
+  const lyingX = lerp(28, -.3, slide), lyingY = 1.02 + ty - 22 * k(t, 3.12, 3.55) * (1 - stand);
+  const ts = lerp(1, .58, stand); tube.scale.setScalar(ts);
+  tube.position.set(lerp(lyingX, -2.6, stand), lerp(lyingY, -.68 + 5.4 * ts, stand), lerp(TZ + 2.2, 2.2, stand));
+  tube.rotation.set(0, lerp(0, .4, stand), lerp(0, Math.PI / 2, stand));
+
+  // 05 the pickup bag rises in and the tube stands beside it
+  bag.position.set(2.6, lerp(-22, -.68, k(t, 3.25, 3.8)), -.6); bag.rotation.y = -.28 - .1 * k(t, 4, 5); bag.visible = bag.position.y > -21.5;
+  floor.material.opacity = .14 * k(t, .9, 1.4);
+}
+
+// camera keyframes per hold: look-at point, distance, elevation, azimuth,
+// and where the subject sits in the frame (fx pushes right on wide screens, fy lifts it)
+const CAM = [
+  {x:0, y:9,   z:0,   R:25, el:6,  az:0,   fx:.13, fy:.12, rt:1.5},
+  {x:0, y:5.2, z:0,   R:30, el:16, az:14,  fx:.13, fy:.2, rt:1.5},
+  {x:.6, y:.6, z:2.6, R:25, el:36, az:22,  fx:.12, fy:.26, rt:1.95},
+  {x:0, y:.9,  z:3.8, R:27, el:30, az:-12, fx:.12, fy:.26, rt:2.0},
+  {x:.6, y:3.6,z:.6,  R:31, el:14, az:-16, fx:.14, fy:.24, rt:1.6},
+  {x:.6, y:3.6,z:.6,  R:35, el:19, az:-30, fx:.14, fy:.28, rt:1.55},
 ];
-const TALL = WIDE.map((p, i) => ({...p, fx:0, fy: i === 1 ? .08 : i === 2 ? .3 : .36, d: p.d * (i === 1 ? 1.35 : 1.45)}));
-const SHORT = WIDE.map((p, i) => ({...p, fx: i === 1 ? -.3 : -.4}));
-const KEYS = Object.keys(WIDE[0]);
-const lerp = (a, b, t) => a + (b - a) * t;
-function sceneParams(c) {
-  const P = short ? SHORT : tall ? TALL : WIDE, i = Math.min(Math.floor(c), N - 2), t = c - i, o = {};
-  for (const k of KEYS) o[k] = lerp(P[i][k], P[i + 1][k], t);
-  return o;
-}
+const CK = Object.keys(CAM[0]);
+function camAt(c) { const i = Math.min(Math.floor(c), N - 2), t = c - i, o = {}; for (const kk of CK) o[kk] = lerp(CAM[i][kk], CAM[i + 1][kk], t); return o; }
 
-// ---------- input: drag sideways to turn ----------
-const U = {spin: 0, vel: 0, drag: false, x: 0, t: 0};
-canvas.addEventListener('pointerdown', e => { if (U.drag) return; U.drag = true; U.vel = 0; U.x = e.clientX; U.t = performance.now(); canvas.setPointerCapture(e.pointerId); });
-canvas.addEventListener('pointermove', e => { if (!U.drag) return; const now = performance.now(), dx = e.clientX - U.x; U.spin += dx * .012; U.vel = dx * .012 / Math.max(8, now - U.t) * 1000; U.x = e.clientX; U.t = now; });
-const up = e => { if (!U.drag) return; U.drag = false; if (e.type === 'pointercancel' || performance.now() - U.t > 80) U.vel = 0; };
-canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up);
-
-// ---------- loop ----------
-let visible = true; new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(stage);
-let W = 0, Hs = 0, tall = false, short = false;
-function resize() { W = stage.clientWidth; Hs = stage.clientHeight; short = Hs < 520 && W >= Hs; tall = !short && (W < 761 || W / Hs < .8); if (renderer) renderer.setSize(W, Hs, false); camera.aspect = W / Hs; camera.fov = tall ? 30 : 24; camera.updateProjectionMatrix(); }
-let dirty = true;
+// ---------- loop: draw only when the scroll moves ----------
+let visible = true; const stageIO = new IntersectionObserver(([e]) => { visible = e.isIntersecting; }); stageIO.observe(stage);
+let W = 0, Hs = 0, tall = false, short = false, dirty = true;
+function resize() { W = stage.clientWidth; Hs = stage.clientHeight; short = Hs < 520 && W >= Hs; tall = !short && (W < 761 || W / Hs < .8); if (renderer) renderer.setSize(W, Hs, false); camera.aspect = W / Hs; camera.fov = tall ? 34 : 26; camera.updateProjectionMatrix(); }
 const stageRO = new ResizeObserver(() => { resize(); dirty = true; }); stageRO.observe(stage); resize();
-const target = new THREE.Vector3();
-let last = performance.now();
+let lin = -1, c = 0, last = performance.now();
 function frame(now) {
   requestAnimationFrame(frame);
   const dt = Math.min(.05, (now - last) / 1000); last = now;
-  const c = sceneCoord(), prev = cs;
-  cs = cs < 0 || reduce ? c : cs + (c - cs) * Math.min(1, dt * 8);
-  if (Math.abs(c - cs) < .0005) cs = c;
-  if (cs !== prev || dirty) paint(cs);
-  if (!renderer || !built || !visible) return;
-  const sway = !coarse && !reduce;
-  if (!(dirty || sway || cs !== prev || U.drag || Math.abs(U.vel) > .002 || now - introStart < 1900)) return;
+  const p = progress(), target = p * (N - 1), prev = lin;
+  // a light follow so a wheel notch glides instead of jumping
+  lin = lin < 0 || reduce ? target : lin + (target - lin) * Math.min(1, dt * 7);
+  if (Math.abs(target - lin) < .0004) lin = target;
+  const moved = lin !== prev;
+  c = hold(lin);
+  if (moved || dirty) paint(c, p);
+  if (!renderer || !built || !visible || !(moved || dirty)) return;
   dirty = false;
-  const P = sceneParams(cs);
-  if (!U.drag) { U.spin += U.vel * dt; U.vel *= Math.pow(.05, dt); }
-  const ik = cl((now - introStart) / 1800), intro = 1 - Math.pow(1 - ik, 3);
-  plant.rotation.y = P.rot + U.spin + (1 - intro) * -2.2 + (sway ? Math.sin(now / 2600) * .05 : 0);
-  plant.scale.setScalar(.6 + .4 * intro);
-  plant.rotation.z = sway ? Math.sin(now / 1900) * .006 : 0;
-  // the mountain rises in for plate 02; the rest is a clean studio sweep
-  mountainMesh.visible = hill > .01; mountainMat.opacity = hill; mountainMat.depthWrite = hill > .5; floor.material.opacity = .16 * (1 - hill);
-  const R = 52 * P.d, az = P.az * Math.PI / 180, el = P.el * Math.PI / 180;
-  target.set(0, P.ty, 0);
-  camera.position.set(R * Math.cos(el) * Math.sin(az), P.ty + R * Math.sin(el), R * Math.cos(el) * Math.cos(az));
-  camera.lookAt(target);
-  camera.setViewOffset(W, Hs, -P.fx * W / 2, P.fy * Hs / 2, W, Hs);
-  scene.fog.near = R * .85 + 30; scene.fog.far = R * .85 + 520;
+  pose(lin);
+  const P = camAt(c), az = P.az * Math.PI / 180, el = P.el * Math.PI / 180, R = P.R * (tall ? P.rt : short ? .9 : 1);
+  tmp.set(P.x, P.y, P.z);
+  camera.position.set(P.x + R * Math.cos(el) * Math.sin(az), P.y + R * Math.sin(el), P.z + R * Math.cos(el) * Math.cos(az));
+  camera.lookAt(tmp);
+  const fy = tall ? P.fy + .3 : short ? 0 : P.fy, fx = tall ? 0 : short ? .2 : P.fx;
+  camera.setViewOffset(W, Hs, -fx * W, fy * Hs / 2, W, Hs);
   renderer.render(scene, camera);
 }
 requestAnimationFrame(frame);
@@ -1036,9 +1018,8 @@ requestAnimationFrame(frame);
 (async () => {
   if (!renderer) { built = true; return; }
   try { await Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 2000))]); } catch {}
-  build();
-  built = true; dirty = true; stage.classList.add('ready');
-  if (reduce) introStart = -1e9;
+  buildBud(); buildGrinder(); buildTray();
+  built = true; dirty = true;
 })();
 </script>
 </body>
