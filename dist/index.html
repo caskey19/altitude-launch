@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Altitude Ithaca | Cannabis on South Hill (concept)</title>
+<meta name="description" content="A concept redesign for Altitude Ithaca, a licensed adult-use cannabis shop at 1429 Danby Rd on South Hill. Browse the menu, order ahead and pick up in store. For adults 21 and older.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ebe7f2" id="theme">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232a2142'/%3E%3Cpath d='M8 50 L24 30 L30 37 L40 16 L50 32 L56 50Z' fill='%23b7aad6' stroke='%23ebe7f2' stroke-width='2.5' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Figtree:wght@400;500;600;700&family=Marcellus&display=swap" rel="stylesheet">
+<style>
+/* VOICE  calm, local and welcoming: the shop on the hill with people who'll walk you through it
+   IDEA   one live cannabis plant growing on top of the Altitude mountain; scroll to pull back, look close, then shop
+   PICTURE a 3D plant (leaves, buds, pistils, frost) on a sticky stage, standing on a faceted lavender peak
+   COLOUR mist #ebe7f2 dominant, night violet #2a2142 for the feature scenes, ink #1c1828, lavender #b7aad6 marker, sun gold #e2b04a accent
+   TYPE   Marcellus (the logo's carved capitals) for names and headlines, Figtree for reading, Caveat for scribbled notes
+   LAYOUT preloader, 21+ gate, sticky 100svh stage with seven scenes, then the store, first visit, questions, find us, warnings */
+:root{--paper:#ebe7f2;--panel:#ddd6ea;--ink:#1c1828;--mute:#5d5672;--night:#2a2142;--night-2:#3a2f5c;--night-ink:#f1eef7;--night-mute:#bdb3d6;--lav:#b7aad6;--gold:#e2b04a;--line:#cfc6e0;
+ --ease:cubic-bezier(.23,1,.32,1);--serif:Marcellus,Georgia,'Times New Roman',serif;--hand:Caveat,'Bradley Hand','Segoe Print',cursive;--dark:0;color-scheme:light}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:auto;-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+a,button,label,summary{touch-action:manipulation}
+button,.btn,.chip,.dots,summary,.tab{-webkit-user-select:none;user-select:none}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+body.locked{overflow:hidden}
+img,canvas{display:block;max-width:100%}a{color:inherit;text-decoration:none}h1,h2,h3,p,figure{margin:0;font-weight:inherit;font-size:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:50px;padding:0 24px;border-radius:999px;background:var(--night);color:var(--night-ink);font-weight:600;font-size:15px;transition:transform 160ms var(--ease),background-color 200ms ease}
+.btn:active{transform:scale(.97)}
+@media(hover:hover) and (pointer:fine){.btn:hover{background:var(--night-2)}}
+.btn.light{background:var(--night-ink);color:var(--night)}
+@media(hover:hover) and (pointer:fine){.btn.light:hover{background:#fff}}
+.btn.gold{background:var(--gold);color:var(--ink)}
+@media(hover:hover) and (pointer:fine){.btn.gold:hover{background:#ecc164}}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 1.5px color-mix(in srgb,currentColor 35%,transparent)}
+.logo{font-family:var(--serif);font-size:24px;letter-spacing:.16em;line-height:1;display:inline-flex;align-items:center;gap:10px}
+.logo svg{width:34px;height:20px;flex:none}
+
+/* fixed header, recoloured by JS on the dark scenes */
+.top{position:fixed;inset:0 0 auto 0;z-index:40;height:calc(72px + env(safe-area-inset-top,0px));display:flex;align-items:center;padding:env(safe-area-inset-top,0px) max(3.4vw,env(safe-area-inset-right,0px)) 0 max(3.4vw,env(safe-area-inset-left,0px));gap:24px;color:color-mix(in srgb,var(--night-ink) calc(var(--dark)*100%),var(--ink));transition:background-color 300ms ease}
+.top.solid{background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.top nav{margin-left:auto;display:flex;align-items:center;gap:30px;font-size:14px;font-weight:500}
+.top nav button,.top nav a.link{position:relative;padding:6px 0}
+.top nav button:after,.top nav a.link:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform 300ms var(--ease)}
+@media(hover:hover){.top nav button:hover:after,.top nav a.link:hover:after{transform:scaleX(1);transform-origin:left}}
+.top nav button[aria-current=true]:after{transform:scaleX(1)}
+.top .btn{height:42px;padding:0 18px;font-size:14px}
+.top.dark .btn{background:var(--night-ink);color:var(--night)}
+.cartbtn b{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:var(--gold);color:var(--ink);font-size:12px}
+
+/* preloader + age gate */
+.pre{position:fixed;inset:0;z-index:60;background:var(--paper);display:grid;place-items:center;transition:opacity 600ms ease,visibility 600ms}
+.pre.gone{opacity:0;visibility:hidden}
+.pre-in{display:grid;justify-items:center;gap:18px}
+.pre .logo{font-size:clamp(40px,7vw,92px);color:var(--night);flex-direction:column;gap:14px}
+.pre .logo svg{width:clamp(110px,14vw,180px);height:auto}
+.pre-row{display:flex;align-items:center;gap:16px;font-size:13px;color:var(--mute)}
+.pre-bar{width:160px;height:2px;background:var(--panel);overflow:hidden;border-radius:2px}
+.pre-bar i{display:block;height:100%;width:100%;background:var(--night);transform:scaleX(0);transform-origin:left}
+.pre-count{font-variant-numeric:tabular-nums;width:3ch}
+.pre-skip{position:absolute;bottom:32px;font-size:13px;color:var(--mute);text-decoration:underline;text-underline-offset:3px}
+.gate{position:fixed;inset:0;z-index:70;background:rgba(28,24,40,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);display:grid;place-items:center;padding:20px}
+.gate[hidden]{display:none}
+.gate .box{background:var(--night);color:var(--night-ink);border-radius:28px;padding:40px 32px 32px;max-width:440px;text-align:center}
+.gate .logo{justify-content:center;font-size:22px}
+.gate h2{font-family:var(--serif);font-size:34px;line-height:1.05;margin:22px 0 12px}
+.gate p{color:var(--night-mute);font-size:15px;margin-bottom:24px}
+.gate .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.gate .no{display:none;margin:18px 0 0;color:var(--gold)}
+.gate small{display:block;margin-top:22px;color:#958bb3;font-size:12.5px;line-height:1.45}
+
+/* the sticky stage */
+.root{position:relative}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;container-type:size;isolation:isolate;background:var(--stage-bg,var(--paper));touch-action:pan-y}
+.stage>canvas{position:absolute;inset:0;width:100%;height:100%;z-index:2;cursor:grab;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.stage>canvas:active{cursor:grabbing}
+.back,.front{position:absolute;inset:0;pointer-events:none}
+.back{z-index:1}.front{z-index:3}
+.front a,.front button,.front input{pointer-events:auto}
+.fx{position:absolute;opacity:0;visibility:hidden;will-change:opacity,transform}
+.on-dark{color:var(--night-ink)}
+.mute{color:var(--mute)}.on-dark .mute{color:var(--night-mute)}
+
+/* scene 0: hero */
+.hero{left:6cqw;top:22cqh;width:44cqw}
+.chip{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:600;padding:7px 14px 7px 10px;border-radius:999px;background:color-mix(in srgb,var(--panel) 85%,transparent)}
+.chip i{width:8px;height:8px;border-radius:50%;background:#5aa36f;box-shadow:0 0 0 4px rgba(90,163,111,.2)}
+.h1{font-family:var(--serif);font-size:clamp(42px,5.2cqw,88px);line-height:1.02;letter-spacing:-.01em;color:var(--night);margin:3cqh 0 2.6cqh;text-wrap:balance}
+.lede{font-size:clamp(15px,1.15cqw,19px);color:var(--mute);max-width:31em}
+.ctas{display:flex;align-items:center;gap:24px;margin-top:4cqh;flex-wrap:wrap}
+.textlink{font-weight:600;font-size:15px;border-bottom:1px solid currentColor;padding-bottom:2px}
+.thread{left:6cqw;bottom:6cqh;width:54cqw}
+.thread h3{font-size:13px;font-weight:600;margin-bottom:14px}
+.items{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2cqw}
+.item{display:flex;gap:12px;align-items:center;font-size:13px;line-height:1.35;color:var(--mute);text-align:left;transition:color 200ms ease}
+@media(hover:hover){.item:hover{color:var(--ink)}}
+.item canvas{width:52px;height:52px;border-radius:10px;flex:none;background:var(--panel);transition:transform 300ms var(--ease)}
+@media(hover:hover){.item:hover canvas{transform:scale(1.06) rotate(-2deg)}}
+.hint{right:6cqw;bottom:14cqh;font-size:13px;color:var(--mute);display:flex;align-items:center;gap:10px}
+.hint svg{width:34px;height:14px}
+
+/* scenes 1-2: the wordmark, the mountain and the close-up */
+.word{left:0;right:0;top:11cqh;text-align:center;font-family:var(--serif);line-height:.8;letter-spacing:.06em;font-size:15.5cqw;color:var(--night);white-space:nowrap}
+.cap{top:46cqh;font-size:clamp(16px,1.45cqw,24px);line-height:1.25;white-space:pre-line;font-family:var(--serif)}
+.cap-l{right:79cqw;text-align:right}.cap-r{left:79cqw}
+.cap.low{top:60cqh}
+.tag{left:6cqw;bottom:13cqh;font-size:13px;font-weight:600;color:var(--mute);white-space:nowrap}
+.words{left:6cqw;right:6cqw;bottom:6cqh;display:flex;justify-content:space-between}
+.words span{position:relative;font-weight:600;font-size:14px;opacity:.45;transition:opacity 300ms ease}
+.words span[data-on]{opacity:1}
+.words span:after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:2px;border-radius:2px;background:var(--night);transform:scaleX(0);transform-origin:left;transition:transform 400ms var(--ease)}
+.words span[data-on]:after{transform:scaleX(1)}
+
+/* scenes 3-5: the menu on night violet */
+.spec-l{left:6cqw;top:20cqh;width:31cqw}
+.fam{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600;color:var(--night-mute)}
+.fam i{width:9px;height:9px;border-radius:2px;background:var(--lav)}
+.name{font-family:var(--serif);font-size:clamp(44px,5.4cqw,100px);line-height:1;margin:3cqh 0 1.4cqh}
+.sub{font-family:var(--serif);font-size:clamp(17px,1.4cqw,22px);color:var(--night-mute);margin-bottom:2.6cqh}
+.blurb{font-size:clamp(15px,1.05cqw,17px);color:var(--night-mute);max-width:28em}
+.facts{display:flex;gap:3.4cqw;margin-top:4.5cqh;font-size:14px}
+.facts b{display:block;font-weight:600;margin-bottom:6px;color:var(--night-ink)}
+.facts span{color:var(--night-mute)}
+.spec-r{right:6cqw;top:20cqh;width:21cqw}
+.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:3cqh}
+.thumbs canvas{width:100%;height:auto;aspect-ratio:1;border-radius:12px}
+.note h3{font-size:15px;font-weight:600;margin-bottom:8px}
+.note p{font-size:14px;color:var(--night-mute)}
+.spec-r .btn{width:100%;margin-top:3.4cqh}
+.dots{left:6cqw;bottom:6cqh;display:flex;gap:6px}
+.dots button{width:26px;height:26px;display:grid;place-items:center}
+.dots i{width:7px;height:7px;border-radius:50%;background:var(--night-ink);opacity:.35;transition:opacity 200ms ease,transform 200ms var(--ease)}
+.dots button[aria-current=true] i{opacity:1;transform:scale(1.3);background:var(--gold)}
+.count{right:6cqw;bottom:14cqh;font-size:13px;color:var(--night-mute);font-variant-numeric:tabular-nums}
+
+/* scene 6: the scribbled ending */
+.end-l{left:6cqw;top:20cqh;width:29cqw}
+.end-l h2{font-family:var(--serif);font-size:clamp(34px,3.6cqw,60px);line-height:1.04;color:var(--night);text-wrap:balance}
+.end-l p{color:var(--mute);margin-top:2.4cqh;font-size:clamp(15px,1.05cqw,17px)}
+.end-l .btn{margin-top:4cqh}
+.big{left:0;right:0;bottom:2cqh;text-align:center;font-family:var(--hand);font-weight:700;font-size:min(19cqw,34cqh);line-height:.8;color:var(--night);white-space:nowrap}
+.big span{display:inline-block;clip-path:inset(0 var(--draw,100%) 0 0)}
+.scrib{font-family:var(--hand);font-weight:500;font-size:clamp(22px,1.9cqw,32px);line-height:1.05;color:var(--night);white-space:pre-line}
+.scrib svg{display:block;margin-top:6px;overflow:visible}
+.scrib path{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-dasharray:var(--len);stroke-dashoffset:calc(var(--len)*(1 - var(--p,0)))}
+.s1{left:64cqw;top:18cqh;transform:rotate(-4deg)}
+.s2{left:71cqw;top:50cqh;transform:rotate(3deg)}
+.s3{right:61cqw;top:60cqh;text-align:right;transform:rotate(-3deg)}
+
+@container (max-width:760px){
+ .hero{left:6cqw;right:6cqw;width:auto;top:92px}
+ .h1{font-size:clamp(36px,10.5cqw,56px);margin:14px 0 10px}
+ .lede{font-size:15px}
+ .ctas{margin-top:16px;gap:18px}
+ .thread,.hint,.cap,.spec-r,.count,.s3{display:none}
+ .word{top:15cqh;font-size:17cqw}
+ .tag{left:6cqw;bottom:13cqh}
+ .words{left:5cqw;right:5cqw;bottom:6cqh}.words span{font-size:13px}
+ .spec-l{left:6cqw;right:6cqw;width:auto;top:auto;bottom:10cqh}
+ .name{font-size:42px;margin:10px 0 6px}.sub{font-size:17px;margin-bottom:8px}
+ .blurb{font-size:15px}
+ .facts{margin-top:12px;gap:22px;font-size:13px}
+ .dots{bottom:3cqh}
+ .end-l{left:6cqw;right:6cqw;width:auto;top:88px}
+ .end-l h2{font-size:32px}.end-l .btn{margin-top:14px}
+ .big{font-size:24cqw;bottom:3cqh}
+ .s1{left:auto;right:5cqw;top:auto;bottom:34cqh}
+ .s2{left:6cqw;top:auto;bottom:22cqh}
+ .scrib{font-size:23px}
+}
+@container (max-height:640px) and (min-width:761px){.thread{display:none}}
+@container (max-height:520px) and (min-aspect-ratio:1/1){
+ .hero,.spec-l,.end-l{left:max(5cqw,env(safe-area-inset-left,0px));right:auto;width:46cqw;top:68px;bottom:auto}
+ .chip,.thread,.hint,.spec-r,.count,.scrib,.tag,.words,.big,.fam,.facts{display:none}
+ .h1{font-size:30px;margin:0 0 8px}.lede,.blurb{font-size:14px}.ctas{margin-top:12px;gap:14px}
+ .btn{height:44px;padding:0 18px}
+ .word{left:max(5cqw,env(safe-area-inset-left,0px));right:auto;top:64px;text-align:left;font-size:11cqw}
+ .cap{display:block;font-size:17px;white-space:normal;width:44cqw;text-align:left}
+ .cap-l{left:max(5cqw,env(safe-area-inset-left,0px));right:auto;top:auto;bottom:30cqh}.cap-r{left:max(5cqw,env(safe-area-inset-left,0px));top:auto;bottom:12cqh}
+ .name{font-size:34px;margin:0 0 4px}.sub{font-size:15px;margin-bottom:6px}
+ .end-l h2{font-size:26px}.end-l p{font-size:14px;margin-top:8px}.end-l .btn{margin-top:12px}
+}
+
+/* normal-flow sections */
+.wrap{width:min(1200px,calc(100% - 48px));margin-inline:auto}
+.band{padding:clamp(72px,9vw,120px) 0}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 56px;align-items:end;margin-bottom:36px}
+.head h2,.faq h2,.find h2{font-family:var(--serif);font-size:clamp(36px,4.4vw,58px);line-height:1.02;color:var(--night)}
+.head p{color:var(--mute);font-size:17px}
+
+/* store */
+.shop{background:#f6f4fa;border-top:1px solid var(--line)}
+.bar{position:sticky;top:calc(72px + env(safe-area-inset-top,0px));z-index:20;background:#f6f4fa;padding:12px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:28px}
+.tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1 1 520px;padding:2px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;height:42px;padding:0 16px;border-radius:999px;font-size:14.5px;font-weight:600;color:var(--mute);box-shadow:inset 0 0 0 1px var(--line);background:#fff;transition:background-color 160ms ease,color 160ms ease}
+.tab small{font-weight:500;opacity:.7;margin-left:4px}
+.tab[aria-pressed=true]{background:var(--night);color:var(--night-ink);box-shadow:none}
+.search{flex:0 1 280px;position:relative}
+.search input{width:100%;height:44px;border-radius:999px;border:1px solid var(--line);background:#fff;padding:0 16px 0 40px;font:500 16px Figtree,sans-serif;color:var(--ink)}
+.search input:focus{outline:none;border-color:var(--night)}
+.search svg{position:absolute;left:14px;top:13px;width:18px;height:18px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.card{display:flex;flex-direction:column;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 0 0 1px var(--line);transition:box-shadow 200ms ease,transform 200ms var(--ease);text-align:left}
+@media(hover:hover){.card:hover{box-shadow:0 0 0 1px var(--lav),0 14px 30px -18px rgba(42,33,66,.45);transform:translateY(-2px)}}
+.card .shot{aspect-ratio:1;background:var(--panel)}
+.card .shot canvas{width:100%;height:100%}
+.card .meta{padding:14px 16px 16px;display:flex;flex-direction:column;gap:2px;flex:1}
+.card .brand{font-size:12.5px;color:var(--mute);font-weight:600}
+.card h3{font-family:var(--serif);font-size:19px;line-height:1.15;margin:2px 0 4px}
+.card .spec{font-size:13px;color:var(--mute)}
+.card .buy{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:12px}
+.card .price{font-weight:700;font-size:16px}
+.add{height:38px;padding:0 16px;border-radius:999px;background:var(--night);color:var(--night-ink);font-weight:600;font-size:14px}
+.add.done{background:#5aa36f}
+.more{display:flex;justify-content:center;margin-top:32px}
+.empty{padding:40px 0;color:var(--mute);text-align:center;grid-column:1/-1}
+.src{margin-top:22px;font-size:13px;color:var(--mute)}
+
+/* product sheet + cart drawer */
+.scrim{position:fixed;inset:0;z-index:50;background:rgba(28,24,40,.45);opacity:0;visibility:hidden;transition:opacity 300ms ease,visibility 300ms}
+.scrim.on{opacity:1;visibility:visible}
+.sheet{position:fixed;z-index:55;left:50%;top:50%;width:min(860px,calc(100% - 32px));max-height:calc(100dvh - 48px);overflow:auto;background:#fff;border-radius:28px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);transform:translate(-50%,-46%) scale(.98);opacity:0;visibility:hidden;transition:transform 380ms var(--ease),opacity 240ms ease,visibility 380ms}
+.sheet.on{transform:translate(-50%,-50%);opacity:1;visibility:visible}
+.sheet .shot{background:var(--panel);min-height:100%}
+.sheet .shot canvas{width:100%;height:100%;object-fit:cover}
+.sheet .body{padding:32px;display:flex;flex-direction:column;gap:10px}
+.sheet h2{font-family:var(--serif);font-size:34px;line-height:1.05}
+.sheet .brand{color:var(--mute);font-weight:600;font-size:14px}
+.sheet dl{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;margin:10px 0;font-size:15px}
+.sheet dt{color:var(--mute)}.sheet dd{margin:0}
+.sheet .price{font-size:26px;font-weight:700}
+.qty{display:inline-flex;align-items:center;border-radius:999px;box-shadow:inset 0 0 0 1px var(--line)}
+.qty button{width:44px;height:44px;font-size:20px}
+.qty span{min-width:28px;text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
+.sheet .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.sheet .fine{font-size:13px;color:var(--mute);margin-top:auto}
+.x{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:0 0 0 1px var(--line);font-size:22px;line-height:1;z-index:2}
+.drawer{position:fixed;z-index:55;top:0;right:0;bottom:0;width:min(440px,100%);background:#fff;display:flex;flex-direction:column;transform:translateX(102%);transition:transform 420ms var(--ease);padding-bottom:env(safe-area-inset-bottom,0px)}
+.drawer.on{transform:none}
+.drawer header{display:flex;justify-content:space-between;align-items:center;padding:22px 24px;border-bottom:1px solid var(--line)}
+.drawer header h2{font-family:var(--serif);font-size:28px}
+.drawer .x{position:static}
+.lines{flex:1;overflow:auto;padding:8px 24px}
+.line{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid #eee9f5}
+.line canvas{width:64px;height:64px;border-radius:12px}
+.line b{display:block;font-weight:600;font-size:15px;line-height:1.25}
+.line small{color:var(--mute);font-size:13px}
+.line .qty button{width:36px;height:36px;font-size:17px}
+.line .lp{font-weight:600;text-align:right;font-size:15px}
+.drawer footer{padding:20px 24px 24px;border-top:1px solid var(--line);background:#fff;color:var(--ink)}
+.sum{display:flex;justify-content:space-between;font-size:17px;font-weight:700;margin-bottom:4px}
+.drawer footer p{font-size:13px;color:var(--mute);margin-bottom:16px}
+.drawer footer .btn{width:100%}
+.handoff{display:none;margin-top:14px;padding:16px;border-radius:16px;background:var(--paper);font-size:14px;color:var(--ink)}
+.handoff.on{display:block}
+.handoff b{display:block;margin-bottom:4px}
+.nothing{padding:48px 0;text-align:center;color:var(--mute)}
+@media(max-width:700px){.sheet{grid-template-columns:1fr;top:auto;bottom:0;left:0;width:100%;max-height:92dvh;border-radius:28px 28px 0 0;transform:translateY(100%)}.sheet.on{transform:none}.sheet .shot{aspect-ratio:1.3;min-height:0}.sheet .body{padding:24px 20px calc(24px + env(safe-area-inset-bottom,0px))}}
+
+/* first visit */
+.steps{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 28px;counter-reset:s;border-top:2px solid var(--night)}
+.steps li{counter-increment:s;padding-top:22px}
+.steps li:before{content:counter(s);display:block;font-family:var(--serif);font-size:56px;line-height:1;color:var(--lav);margin-bottom:12px}
+.steps h3{font-family:var(--serif);font-size:24px;margin-bottom:8px}
+.steps p{color:var(--mute);font-size:15.5px}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr;gap:12px 24px}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:56px}
+details{border-bottom:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-size:18px;font-weight:600}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:26px;font-weight:400;line-height:1;color:var(--night);transition:transform 200ms var(--ease)}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--mute);padding:0 40px 22px 0}
+
+/* find us */
+.find{background:var(--night);color:var(--night-ink)}
+.find .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:56px;align-items:center}
+.find h2{color:var(--night-ink)}
+.find address{font-style:normal;font-size:21px;margin:20px 0 24px;font-family:var(--serif)}
+.find dl{display:grid;grid-template-columns:auto 1fr;gap:8px 24px;margin:0 0 28px;font-size:15.5px}
+.find dt{color:var(--night-mute)}.find dd{margin:0}
+.find .ctas{margin-top:0}
+.map{width:100%;height:auto;border-radius:24px;background:#221b38}
+
+footer.site{background:#1f1933;color:#c3bad9;font-size:14px;padding:48px 0 calc(48px + env(safe-area-inset-bottom,0px))}
+.warn{border:1px solid #463c64;border-radius:20px;padding:22px 24px;margin-bottom:28px;color:var(--night-ink)}
+.warn p{margin-bottom:8px}.warn p:last-child{margin:0}
+.warn .rot{color:var(--gold);min-height:1.6em}
+.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:24px;align-items:center}
+.foot .logo{color:var(--night-ink);font-size:20px}
+footer.site p{max-width:70ch}
+
+/* concept pill + notes */
+.concept{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:45;display:flex;align-items:center;gap:10px;height:40px;padding:0 6px 0 14px;border-radius:999px;background:var(--gold);color:var(--ink);font-size:13px;font-weight:600;box-shadow:0 10px 30px -12px rgba(28,24,40,.5)}
+.concept button{height:30px;padding:0 12px;border-radius:999px;background:var(--ink);color:#fff;font-size:12.5px}
+.notes{position:fixed;z-index:56;right:max(16px,env(safe-area-inset-right,0px));bottom:68px;width:min(420px,calc(100% - 32px));max-height:calc(100dvh - 120px);overflow:auto;background:#fff;border-radius:24px;padding:26px;box-shadow:0 30px 60px -20px rgba(28,24,40,.5);transform:translateY(12px);opacity:0;visibility:hidden;transition:transform 300ms var(--ease),opacity 200ms ease,visibility 300ms}
+.notes.on{transform:none;opacity:1;visibility:visible}
+.notes h2{font-family:var(--serif);font-size:28px;margin-bottom:6px}
+.notes ul{padding-left:18px;margin:14px 0 0;font-size:14.5px}
+.notes li{margin-bottom:10px}
+.notes li b{display:block}
+.notes .x{top:12px;right:12px}
+
+@media(max-width:760px){
+ .top{height:calc(64px + env(safe-area-inset-top,0px));padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));gap:12px}
+ .top nav{gap:12px}.top nav button[data-scene],.top nav a.link{display:none}
+ .logo{font-size:20px}
+ .bar{top:calc(64px + env(safe-area-inset-top,0px))}
+ .wrap{width:calc(100% - 32px)}
+ .head,.faq,.find .wrap{grid-template-columns:1fr;gap:12px}
+ .find .wrap{gap:36px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+ .card .meta{padding:12px}.card h3{font-size:17px}
+ .card .buy{flex-wrap:wrap;gap:8px}
+ .concept span{display:none}
+}
+@media(prefers-reduced-motion:reduce){*{transition-duration:1ms!important;animation:none!important}}
+</style>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.180.0/build/three.module.min.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.180.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-title">
+ <div class="box">
+  <span class="logo"><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M4 60 L34 26 L46 38 L66 6 L84 30 L94 22 L116 60Z" fill="#b7aad6" fill-opacity=".45" stroke="#f1eef7" stroke-width="3" stroke-linejoin="round"/><path d="M66 6 L60 22 L70 30 L62 44" fill="none" stroke="#f1eef7" stroke-width="2.4" stroke-linecap="round"/></svg>ALTITUDE</span>
+  <h2 id="gate-title">Are you 21 or older?</h2>
+  <p>This site is for adults 21 and older. You'll need a valid photo ID to shop in store.</p>
+  <div class="row"><button class="btn gold" type="button" id="gate-yes">Yes, I'm 21 or older</button><button class="btn ghost" type="button" id="gate-no">No</button></div>
+  <p class="no" id="gate-msg" role="status">Sorry, you have to be 21 or older to visit.</p>
+  <small>Concept site. Not affiliated with or published by Altitude Ithaca.</small>
+ </div>
+</div>
+
+<div class="pre" id="pre" aria-hidden="true">
+ <div class="pre-in"><span class="logo"><svg viewBox="0 0 120 64"><path d="M4 60 L34 26 L46 38 L66 6 L84 30 L94 22 L116 60Z" fill="#b7aad6" fill-opacity=".5" stroke="#2a2142" stroke-width="2.6" stroke-linejoin="round"/><path d="M66 6 L60 22 L70 30 L62 44 M34 26 L38 40" fill="none" stroke="#2a2142" stroke-width="2.2" stroke-linecap="round"/></svg>ALTITUDE</span><div class="pre-row"><div class="pre-bar"><i id="pre-bar"></i></div><span class="pre-count" id="pre-count">000</span></div></div>
+ <button class="pre-skip" id="pre-skip" type="button">Skip intro</button>
+</div>
+
+<header class="top" id="top">
+ <a class="logo" href="#" data-scene="0" aria-label="Altitude, back to top"><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M4 60 L34 26 L46 38 L66 6 L84 30 L94 22 L116 60Z" fill="#b7aad6" fill-opacity=".55" stroke="currentColor" stroke-width="4" stroke-linejoin="round"/></svg>ALTITUDE</a>
+ <nav aria-label="Main">
+  <button type="button" data-scene="1">The hill</button>
+  <button type="button" data-scene="3">What we carry</button>
+  <a class="link" href="#shop">Menu</a>
+  <a class="link" href="#visit">First visit</a>
+  <a class="link" href="#find">Find us</a>
+  <button class="btn cartbtn" type="button" id="cart-open" aria-label="Open your order">Order <b id="cart-count">0</b></button>
+ </nav>
+</header>
+
+<main>
+<div class="root" id="root">
+ <div class="stage" id="stage">
+  <div class="back">
+   <div class="fx word" data-a="1" data-b="1" aria-hidden="true">ALTITUDE</div>
+  </div>
+  <canvas id="c" role="img" aria-label="3D cannabis plant growing on top of the Altitude mountain. Drag sideways to turn it."></canvas>
+  <div class="front">
+   <!-- 0 hero -->
+   <section class="fx hero" data-a="0" data-b="0" aria-labelledby="h1">
+    <span class="chip"><i></i>Open for pickup on South Hill</span>
+    <h1 class="h1" id="h1">Cannabis on South Hill, six minutes from downtown.</h1>
+    <p class="lede">Altitude is Ithaca's licensed adult-use shop at 1429 Danby Road. No traffic, no lights, free parking, and budtenders who'll help you find what's right for you.</p>
+    <div class="ctas"><a class="btn" href="#shop">Browse the menu</a><button class="textlink" type="button" data-scene="1">Take a look around</button></div>
+   </section>
+   <div class="fx thread" data-a="0" data-b="0">
+    <h3>On the menu this week</h3>
+    <div class="items" id="thread"></div>
+   </div>
+   <p class="fx hint" data-a="0" data-b="0" aria-hidden="true"><svg viewBox="0 0 34 14" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 7h32M6 2 1 7l5 5M28 2l5 5-5 5"/></svg>Drag the plant to turn it</p>
+
+   <!-- 1-2 the hill and the close-up -->
+   <p class="fx tag" data-a="1" data-b="1">1429 Danby Rd, South Hill, Ithaca</p>
+   <p class="fx tag" data-a="2" data-b="2">Up close</p>
+   <p class="fx cap cap-l" data-a="1" data-b="1">Six minutes
+from downtown</p>
+   <p class="fx cap cap-r" data-a="1" data-b="1">No traffic, no lights,
+free parking</p>
+   <p class="fx cap cap-l" data-a="2" data-b="2">Every product here is
+grown and made in New York</p>
+   <p class="fx cap cap-l low" data-a="2" data-b="2">Not sure what to try?
+Ask a budtender</p>
+   <div class="fx words" data-a="1" data-b="2" id="words" aria-hidden="true"><span>Park</span><span>Show ID</span><span>Ask</span><span>Choose</span><span>Pick up</span></div>
+
+   <!-- 3-5 what we carry -->
+   <section class="fx spec-l on-dark" data-a="3" data-b="3" aria-labelledby="f1">
+    <p class="fam"><i></i>On the menu, 1 of 3</p>
+    <h2 class="name" id="f1">Flower</h2>
+    <p class="sub">Eighths to full ounces</p>
+    <p class="blurb">Whole flower from New York farms like Leal, Grassroots, Florist Farms, Dark Heart and Rolling Green, in sizes from 3.5 grams to an ounce.</p>
+    <div class="facts"><p><b>Sizes</b><span>1/8, 1/4, 1/2, 1 oz</span></p><p><b>Brands</b><span>6 farms</span></p><p><b>Pickup</b><span>Order ahead</span></p></div>
+   </section>
+   <section class="fx spec-l on-dark" data-a="4" data-b="4" aria-labelledby="f2">
+    <p class="fam"><i></i>On the menu, 2 of 3</p>
+    <h2 class="name" id="f2">Pre-rolls and vapes</h2>
+    <p class="sub">Single joints, packs and carts</p>
+    <p class="blurb">Single joints, blunts and multi-packs from Ruby Farms, Anthem and 5Boro, plus 510 cartridges and live rosin carts from Nanticoke, Florist Farms and Oilio.</p>
+    <div class="facts"><p><b>Pre-rolls</b><span>1 g to 10-packs</span></p><p><b>Carts</b><span>0.5 g and 1 g</span></p><p><b>Also</b><span>Concentrates</span></p></div>
+   </section>
+   <section class="fx spec-l on-dark" data-a="5" data-b="5" aria-labelledby="f3">
+    <p class="fam"><i></i>On the menu, 3 of 3</p>
+    <h2 class="name" id="f3">Edibles and tinctures</h2>
+    <p class="sub">Measured servings, clear labels</p>
+    <p class="blurb">Gummies, chocolates and drops from WYLD, Off Hours, Ayrloom, Good Tide and Soft Power Sweets, many with CBD, CBG or CBN blended in. Start with one serving and wait.</p>
+    <div class="facts"><p><b>Serving</b><span>Up to 10 mg</span></p><p><b>Blends</b><span>CBD, CBG, CBN</span></p><p><b>Also</b><span>Balms</span></p></div>
+   </section>
+   <aside class="fx spec-r on-dark" data-a="3" data-b="5">
+    <div class="thumbs" id="thumbs"></div>
+    <div class="note"><h3>Order ahead, pick up in store</h3><p>Put your order in online and it'll be bagged and waiting at the counter. Bring your ID and you're in and out.</p></div>
+    <a class="btn light" href="#shop" id="spec-shop">Shop this category</a>
+   </aside>
+   <div class="fx dots on-dark" data-a="3" data-b="5"><button type="button" data-scene="3" aria-label="Flower"><i></i></button><button type="button" data-scene="4" aria-label="Pre-rolls and vapes"><i></i></button><button type="button" data-scene="5" aria-label="Edibles and tinctures"><i></i></button></div>
+   <p class="fx count" data-a="3" data-b="5" id="count" aria-hidden="true">1 of 3</p>
+
+   <!-- 6 the ending -->
+   <section class="fx end-l" data-a="6" data-b="6" aria-labelledby="end-title">
+    <h2 id="end-title">Come up the hill.</h2>
+    <p>Altitude is a neighborhood shop run by people from around here. Stop in, ask questions, take your time. We'll help you feel confident about what you take home.</p>
+    <a class="btn" href="#shop">Start your order</a>
+   </section>
+   <p class="fx scrib s1" data-a="6" data-b="6" aria-hidden="true">free parking
+<svg width="90" height="40" viewBox="0 0 90 40"><path style="--len:120" d="M4 6 C 30 4, 60 14, 78 34 M66 30 l12 5 l-1 -13"/></svg></p>
+   <p class="fx scrib s2" data-a="6" data-b="6" aria-hidden="true">ATM on site
+<svg width="120" height="30" viewBox="0 0 120 30"><path style="--len:160" d="M110 4 C 80 26, 40 24, 8 14 M18 6 l-10 8 l12 6"/></svg></p>
+   <p class="fx scrib s3" data-a="6" data-b="6" aria-hidden="true">bring your ID,
+every time</p>
+  </div>
+ </div>
+</div>
+
+<section class="band shop" id="shop" aria-labelledby="shop-title">
+ <div class="wrap">
+  <div class="head">
+   <h2 id="shop-title">The menu</h2>
+   <p>Pick what you want, then reserve it for pickup. Your order is held at the counter, and you pay in store when you show your ID.</p>
+  </div>
+  <div class="bar">
+   <div class="tabs" id="tabs" role="toolbar" aria-label="Categories"></div>
+   <label class="search"><span class="sr-only">Search the menu</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" placeholder="Search strains or brands" autocomplete="off"></label>
+  </div>
+  <div class="grid" id="grid" aria-live="polite"></div>
+  <div class="more"><button class="btn ghost" type="button" id="more">Show more</button></div>
+  <p class="src">Products, sizes and prices are from Altitude's public menu on December 11, 2026, before tax. Stock changes daily. Product images are drawn by this site, not photos of the actual packaging.</p>
+ </div>
+</section>
+
+<section class="band" id="visit" aria-labelledby="visit-title">
+ <div class="wrap">
+  <div class="head">
+   <h2 id="visit-title">Your first visit</h2>
+   <p>New to dispensaries? It takes about ten minutes, and nobody expects you to know the lingo.</p>
+  </div>
+  <ol class="steps">
+   <li><h3>Bring your ID</h3><p>A valid government photo ID that shows you're 21 or older. It's checked at the door, every visit.</p></li>
+   <li><h3>Talk to a budtender</h3><p>Tell them what kind of experience you're after. They'll walk you through options and how to use each one.</p></li>
+   <li><h3>Pay at the counter</h3><p>Pay in store, or reserve online first and your order will be bagged and waiting. There's an ATM on site.</p></li>
+   <li><h3>Head home safely</h3><p>Start low and go slow. Never drive after consuming, and keep products sealed and away from children and pets.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band" id="faq" style="padding-top:0" aria-labelledby="faq-title">
+ <div class="wrap faq">
+  <h2 id="faq-title">Questions</h2>
+  <div>
+   <details><summary>Do I need a medical card?</summary><p>No. Altitude is a licensed adult-use shop. Anyone 21 or older with a valid photo ID can buy.</p></details>
+   <details><summary>How does ordering ahead work?</summary><p>Add products to your order on this page, then reserve it for pickup. Your order is held at the counter until you arrive. You pay in store.</p></details>
+   <details><summary>How do I pay?</summary><p>At the counter. The shop takes cashless payments, and there's an ATM inside if you'd rather use cash.</p></details>
+   <details><summary>Where can I consume?</summary><p>Follow New York State law: not in a vehicle, not where smoking is banned, and never before driving.</p></details>
+   <details><summary>Is the shop accessible?</summary><p>Yes. The shop is listed as accessible, with free parking right outside.</p></details>
+   <details><summary>Can I return something?</summary><p>Ask at the counter. Under state rules, opened cannabis products generally can't be resold, so check your order before you leave.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="band find" id="find" aria-labelledby="find-title">
+ <div class="wrap">
+  <div>
+   <h2 id="find-title">Find us on South Hill</h2>
+   <address>1429 Danby Rd<br>Ithaca, NY 14850</address>
+   <dl>
+    <dt>Phone</dt><dd>(607) 219-3310</dd>
+    <dt>Hours</dt><dd>Today's hours go here</dd>
+    <dt>Instagram</dt><dd>@altitudeithaca</dd>
+    <dt>Parking</dt><dd>Free, right outside</dd>
+   </dl>
+   <div class="ctas"><a class="btn gold" href="https://www.google.com/maps/dir/?api=1&amp;destination=1429+Danby+Rd+Ithaca+NY+14850" target="_blank" rel="noopener">Get directions</a><a class="btn ghost" href="https://instagram.com/altitudeithaca" target="_blank" rel="noopener">Instagram</a></div>
+  </div>
+  <svg class="map" viewBox="0 0 600 420" role="img" aria-label="Map: Altitude is south of downtown Ithaca on Danby Road, about six minutes by car">
+   <path d="M150 0 C170 70 160 120 215 170 L262 170 C232 112 246 56 232 0Z" fill="#3a2f5c"/>
+   <text x="150" y="40" fill="#bdb3d6" font-size="15" font-family="Figtree,sans-serif">Cayuga Lake</text>
+   <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M40 200 H560" stroke="#3a2f5c" stroke-width="12"/>
+    <path d="M300 60 V200" stroke="#3a2f5c" stroke-width="10"/>
+    <path d="M250 196 C262 252 300 300 340 368" stroke="#f1eef7" stroke-width="7"/>
+    <path d="M250 196 C262 252 300 300 340 368" stroke="#e2b04a" stroke-width="3" stroke-dasharray="2 10"/>
+   </g>
+   <path d="M360 410 L420 330 L440 350 L480 290 L520 345 L540 330 L590 410Z" fill="#3a2f5c" opacity=".8"/>
+   <circle cx="250" cy="196" r="9" fill="#f1eef7"/>
+   <text x="268" y="186" fill="#f1eef7" font-size="17" font-family="Figtree,sans-serif">Downtown Ithaca</text>
+   <text x="300" y="282" fill="#bdb3d6" font-size="14" font-family="Figtree,sans-serif">Danby Rd, about 6 min</text>
+   <circle cx="340" cy="368" r="18" fill="#e2b04a"/>
+   <path d="M329 375 L336 364 L340 369 L346 358 L352 375Z" fill="#2a2142"/>
+   <text x="366" y="374" fill="#f1eef7" font-size="19" font-family="Marcellus,serif">Altitude</text>
+  </svg>
+ </div>
+</section>
+</main>
+
+<footer class="site">
+ <div class="wrap">
+  <div class="warn" role="note">
+   <p><b>For use only by adults 21 years of age and older. Keep out of reach of children and pets.</b></p>
+   <p>In case of accidental ingestion or overconsumption, contact the Poison Center at <span style="white-space:nowrap">1-800-222-1222</span> or call 9-1-1. Please consume responsibly.</p>
+   <p class="rot" id="rot">Cannabis can impair concentration and coordination. Do not operate a vehicle or machinery under the influence of cannabis.</p>
+  </div>
+  <p>If you or someone you know is struggling with substance use, the NYS HOPEline is free and confidential, 24/7: call 1-877-846-7369 or text HOPENY (467369).</p>
+  <div class="foot">
+   <span class="logo"><svg viewBox="0 0 120 64" aria-hidden="true"><path d="M4 60 L34 26 L46 38 L66 6 L84 30 L94 22 L116 60Z" fill="#b7aad6" fill-opacity=".5" stroke="#f1eef7" stroke-width="4" stroke-linejoin="round"/></svg>ALTITUDE</span>
+   <p>Altitude Ithaca, licensed adult-use cannabis retailer, NY OCM license OCM-RETL-24-000141. Concept design by lilt, December 2026. Not the official Altitude Ithaca website.</p>
+  </div>
+ </div>
+</footer>
+
+<div class="concept" id="concept"><span>Concept by lilt</span><button type="button" id="notes-open">What's new</button></div>
+<aside class="notes" id="notes" aria-label="What's new in this concept">
+ <button class="x" type="button" id="notes-close" aria-label="Close">×</button>
+ <h2>What's new</h2>
+ <p class="mute" style="font-size:14px">How this concept improves on the current site.</p>
+ <ul>
+  <li><b>The shop is the site</b>The menu lives on Altitude's own page in Altitude's colors, instead of a generic white ordering widget.</li>
+  <li><b>Real products</b>The store is filled with Altitude's actual menu: 94 products across six categories, with search and filters.</li>
+  <li><b>Checkout stays licensed</b>Orders hand off to the shop's licensed ordering provider for pickup, so inventory and payment work as they do today.</li>
+  <li><b>A brand people remember</b>The hand-drawn mountain from the business card becomes a live 3D scene with a plant growing on the summit.</li>
+  <li><b>Built for New York's rules</b>21+ check on entry, the required OCM warnings and license number on every page, and no discounts, potency pitches or imagery aimed at minors.</li>
+  <li><b>Fixes on phones</b>The current mobile hero stacks "Shop cannabis" under "Sign up for updates". Here every button has room.</li>
+ </ul>
+</aside>
+
+<div class="scrim" id="scrim"></div>
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="p-name">
+ <button class="x" type="button" id="sheet-close" aria-label="Close">×</button>
+ <div class="shot" id="p-shot"></div>
+ <div class="body">
+  <p class="brand" id="p-brand"></p>
+  <h2 id="p-name"></h2>
+  <dl id="p-dl"></dl>
+  <p class="price" id="p-price"></p>
+  <div class="row"><div class="qty"><button type="button" id="p-minus" aria-label="One fewer">−</button><span id="p-qty">1</span><button type="button" id="p-plus" aria-label="One more">+</button></div><button class="btn" type="button" id="p-add">Add to order</button></div>
+  <p class="fine">Price before tax. Ask a budtender about effects and how much to take.</p>
+ </div>
+</div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title">
+ <header><h2 id="cart-title">Your order</h2><button class="x" type="button" id="cart-close" aria-label="Close">×</button></header>
+ <div class="lines" id="lines"></div>
+ <footer>
+  <div class="sum"><span>Subtotal</span><span id="subtotal">$0.00</span></div>
+  <p>Before tax. Pay in store at pickup with a valid 21+ photo ID.</p>
+  <button class="btn" type="button" id="reserve">Reserve for pickup</button>
+  <div class="handoff" id="handoff" role="status"><b>This is a concept preview.</b>On the live site, this button sends your order to Altitude's licensed online ordering so it's held for pickup. Ordering is turned off here.</div>
+ </footer>
+</aside>
+
+<script>
+{
+/* ===== The menu =====
+   Altitude's public menu on Dec 11, 2026: [name, brand, size, THC or dose, price].
+   Category keys match the tabs; packshots are drawn from these fields. */
+const MENU = {
+ flower: {label:'Flower', items:[
+  ['La Bomba','Florist Farms','7 g (1/4 oz)','22.6% THC',67.80],['Macaroon','Leal','3.5 g (1/8 oz)','24.9% THC',28.00],['Rainbow Belts','Rolling Green','3.5 g (1/8 oz)','28.1% THC',40.68],
+  ['Sugar Kushions','Dark Heart','3.5 g (1/8 oz)','34.3% THC',52.00],['Delphi Diesel','Dark Heart','3.5 g (1/8 oz)','26.7% THC',52.00],['Fortune Cookie','Leal','28 g (1 oz)','25.7% THC',160.00],
+  ['Gorilla Zkittlez','Leal','7 g (1/4 oz)','32.0% THC',50.00],['Grandmas House','Dark Heart','3.5 g (1/8 oz)','30.8% THC',52.00],['King Sherb','Florist Farms','7 g (1/4 oz)','26.8% THC',67.80],
+  ['Nic The Bruiser','Leal','3.5 g (1/8 oz)','28.0% THC',28.00],['Triple Mints','Grassroots','28 g (1 oz)','31.1% THC',170.00],['Modified Grape','Rolling Green','3.5 g (1/8 oz)','28.9% THC',40.68],
+  ['Big Bad Wolf','House','3.5 g (1/8 oz)','25.8% THC',30.00],['Permanent Marker','House','3.5 g (1/8 oz)','23.8% THC',30.00],['Super Lemon Haze','House','3.5 g (1/8 oz)','25.6% THC',30.00],
+  ['Blue Lobster','Grassroots','14 g (1/2 oz)','32.3% THC',105.00],['Floral Frost','Grassroots','3.5 g (1/8 oz)','32.3% THC',45.00],['Giggins Grapes #7','Grassroots','3.5 g (1/8 oz)','33.4% THC',45.00],
+  ['Golden Sands','Grassroots','14 g (1/2 oz)','31.7% THC',105.00],['Orange Z','Grassroots','3.5 g (1/8 oz)','27.7% THC',45.00],['Papaya Drip','Grassroots','3.5 g (1/8 oz)','30.0% THC',45.00],
+  ['Death Star OG','Leal','28 g (1 oz)','24.0% THC',160.00],['Super Boof','Leal','7 g (1/4 oz)','28.7% THC',28.00],['Jet Fuel','Rolling Green','3.5 g (1/8 oz)','31.1% THC',50.00]]},
+ preroll: {label:'Pre-rolls', items:[
+  ['La Bomba joint','Florist Farms','1 g','24.2% THC',14.00],['Platinum Lemon Cherry Gelato','Leal','1 g joint','29.5% THC',8.25],['Ghost Train Haze #2','Ruby Farms','7 × 0.7 g','25.3% THC',56.50],
+  ['Kosher Kush','Ruby Farms','7 × 0.7 g','25.1% THC',56.50],['Strawberry Guava','Ruby Farms','7 × 0.7 g','23.3% THC',56.50],['Indica Blend Minis','Anthem','10 × 0.35 g','33.8% THC',36.00],
+  ['Granddaddy Purple','Ruby Farms','7 × 0.7 g','25.3% THC',56.50],['Amnesia Haze blunt','5Boro Cannabis','1.5 g','21.0% THC',18.08],['Biscotti joint','Florist Farms','1 g','25.0% THC',14.00],
+  ['Cereal Milk blunt','5Boro Cannabis','1.5 g','27.9% THC',18.08],['Limoncello','Ruby Farms','7 × 0.7 g','26.0% THC',56.50],['Fuel Pump joint','5Boro Cannabis','1 g','24.3% THC',13.00],
+  ['Garlic Budder','Leal','5 × 1 g','20.1% THC',40.00],['Hella Jelly joint','Leal','1 g','24.2% THC',8.25],['Iced Sangria Minis','Florist Farms','7 × 0.5 g','23.1% THC',42.94],
+  ['Kombucha Minis','Florist Farms','7 × 0.5 g','21.9% THC',42.94],['Thin Mint GSC joint','Leal','1 g','27.7% THC',8.25],['Cheesecake joint','House','1 g','30.6% THC',13.00],
+  ['Cherry Pie joint','House','1 g','27.1% THC',13.00],['Maui OG joint','House','1 g','23.1% THC',13.00],['King Sherb half grams','House','5 × 0.5 g','41.8% THC',45.20],
+  ['Hazy Trails','Anthem','10 × 0.35 g','33.0% THC',36.00],['Ice House','Anthem','10 × 0.35 g','26.1% THC',36.00],['Moon Walker','Florist Farms','7 × 0.5 g','20.0% THC',42.94]]},
+ vape: {label:'Vapes', items:[
+  ['Gorilla Glue cart','Florist Farms','1 g','79.6% THC',45.20],['Pineapple Whip cart','Nanticoke','0.5 g','87.9% THC',23.00],['Blue Dream cart','Florist Farms','1 g','83.8% THC',45.20],
+  ['Amnesia Haze cart','Nanticoke','1 g','85.5% THC',50.85],['Coconut Cream cured resin','Nanticoke','1 g','80.5% THC',50.85],['Gelato cart','Florist Farms','1 g','85.8% THC',45.20],
+  ['Lilac Diesel cured resin','Nanticoke','1 g','79.7% THC',50.85],['Nanti Nitro Bubble Melon','Nanticoke','0.5 g','87.0% THC',23.00],['Pineapple Express cart','Florist Farms','1 g','82.5% THC',45.20],
+  ['Rocket Pop cart','Nanticoke','0.5 g','87.7% THC',23.00],['Cherry live rosin cart','Oilio','0.5 g','79.4% THC',45.20],['Guava Lychee live rosin cart','Oilio','0.5 g','79.3% THC',45.20]]},
+ conc: {label:'Concentrates', items:[
+  ['Apples & Oranges badder','Blotter','1 g','78.8% THC',40.68],['Macaron Peaches live sugar','Blotter','1 g','81.3% THC',50.85],['Neapolitan crumble','Blotter','1 g','81.7% THC',40.68],
+  ['Green Crack rosin','Mind Melters','1 g','70.2% THC',67.80],['Mendo Crumble rosin','Mind Melters','1 g','70.4% THC',67.80],['Mango Dog live badder','Blotter','1 g','66.8% THC',50.85]]},
+ edible: {label:'Edibles', items:[
+  ['Blood Orange gummies','Generic AF','20 pieces','5 mg each',22.60],['Happy Strawberry Lemonade','Florist Farms','10 pieces','10 mg each',27.12],['Illuminate Peach Mango 10:2 THC:CBG','Off Hours','10 pieces','10 mg each',31.64],
+  ['Mango gummies','Generic AF','20 pieces','5 mg each',22.60],['Offline Grape Punch 10:10:4','Off Hours','10 pieces','10 mg each',31.64],['Grapefruit 1:1:1 THC:CBG:CBC','WYLD','10 pieces','10 mg each',33.90],
+  ['Mellow Blue Raspberry 10:2:2','Off Hours','10 pieces','10 mg each',31.64],['Passion Fruit 1:1:1','Good Tide','10 pieces','10 mg each',36.16],['Pear 1:1 THC:CBG','WYLD','10 pieces','10 mg each',33.90],
+  ['Euphoric Watermelon Lemonade','Off Hours','10 pieces','10 mg each',31.64],['Limelight Cherry Limeade','Off Hours','10 pieces','10 mg each',31.64],['Orchard Sunrise','Ayrloom','10 pieces','10 mg each',28.25],
+  ['Strawberry 20:1 CBD:THC','WYLD','10 pieces','1 mg THC, 20 mg CBD',29.38],['Island Time','Ayrloom','10 pieces','10 mg THC, 5 mg CBD',28.25],['Offline Cherry Berry 10:10:4','Off Hours','10 pieces','10 mg each',31.64],
+  ['Calm Peach gummies','Florist Farms','10 pieces','10 mg THC, 10 mg CBD',27.12],['Dreamweaver','Ayrloom','10 pieces','10 mg THC, 30 mg CBN',28.25],['Serenity Paradise Cooler','Off Hours','10 pieces','10 mg each',31.64],
+  ['Party Animal Passion Pop','Off Hours','1 piece','100 mg total',29.38],['Dulce de Leche chocolate','Soft Power Sweets','1 bar','100 mg total',19.21],['Energize Sour Watermelon','Florist Farms','10 pieces','10 mg each',27.12],['Orange chocolate-covered gummies','Soft Power Sweets','10 pieces','10 mg each',32.00],
+  ['Sour Green Apple gummies','Generic AF','20 pieces','5 mg each',22.60],['Strawberry chocolate-covered gummies','Soft Power Sweets','10 pieces','10 mg each',32.00]]},
+ tincture: {label:'Tinctures and more', items:[
+  ['Focus tincture 1:4 THC:CBG','Head & Heal','30 ml','150 mg THC',79.10],['High Dose tincture','Ayrloom','30 ml','1000 mg THC',67.80],['RSO dablicator','Head & Heal','1 g','67.2% THC',79.10],
+  ['Rescue Balm','Ayrloom','Topical','1000 mg THC, 1000 mg CBD',62.15]]}
+};
+const ALL = [];
+for (const [cat, {items}] of Object.entries(MENU)) items.forEach(([name, brand, size, thc, price], i) => ALL.push({id:`${cat}-${i}`, cat, name, brand, size, thc, price}));
+window.ALTITUDE = {ALL, MENU};
+
+const $ = s => document.querySelector(s);
+const money = n => `$${n.toFixed(2)}`;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let hash = s => { let h = 2166136261; for (const ch of s) { h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
+
+/* ===== Packshots: every product image is drawn here, no photos ===== */
+const LIDS = ['#2a2142','#4b3a78','#6c55a3','#1f3b34','#7b2f4a','#a77d22','#33363d'];
+const shotCache = new Map();
+function packshot(p, size = 480) {
+  const key = p.id + ':' + size; if (shotCache.has(key)) return shotCache.get(key);
+  const c = document.createElement('canvas'); c.width = c.height = size; const g = c.getContext('2d'); const S = size / 480; g.scale(S, S);
+  const h = hash(p.name + p.brand), lid = LIDS[h % LIDS.length], rnd = (() => { let s = h % 2147483646 + 1; return () => (s = s * 16807 % 2147483647) / 2147483647; })();
+  const bg = g.createRadialGradient(240, 200, 40, 240, 260, 360); bg.addColorStop(0, '#f4f1f9'); bg.addColorStop(1, '#d6cde6'); g.fillStyle = bg; g.fillRect(0, 0, 480, 480); g.translate(240, 250); g.scale(1.18, 1.18); g.translate(-240, -250);
+  const shadow = (x, y, w) => { const r = g.createRadialGradient(x, y, 4, x, y, w); r.addColorStop(0, 'rgba(40,30,60,.35)'); r.addColorStop(1, 'rgba(40,30,60,0)'); g.fillStyle = r; g.save(); g.translate(x, y); g.scale(1, .18); g.translate(-x, -y); g.beginPath(); g.arc(x, y, w, 0, 7); g.fill(); g.restore(); };
+  const rr = (x, y, w, hh, r) => { g.beginPath(); g.roundRect(x, y, w, hh, r); };
+  const label = (x, y, w, hh, tone = '#fbfaf7') => {
+    rr(x, y, w, hh, 10); g.fillStyle = tone; g.fill();
+    g.fillStyle = lid; g.font = '600 15px Figtree, sans-serif'; g.textAlign = 'center'; g.fillText(p.brand.toUpperCase(), x + w / 2, y + 30);
+    g.font = '26px Marcellus, Georgia, serif'; g.fillStyle = '#1c1828';
+    const words = p.name.split(' '), lines = []; let cur = '';
+    for (const wd of words) { const t = cur ? cur + ' ' + wd : wd; if (g.measureText(t).width > w - 24 && cur) { lines.push(cur); cur = wd; } else cur = t; }
+    lines.push(cur); lines.slice(0, 3).forEach((l, i) => g.fillText(l, x + w / 2, y + 64 + i * 28));
+    g.font = '500 14px Figtree, sans-serif'; g.fillStyle = '#5d5672'; g.fillText(p.size, x + w / 2, y + hh - 18);
+  };
+  const gloss = (x, y, w, hh) => { const l = g.createLinearGradient(x, 0, x + w, 0); l.addColorStop(0, 'rgba(255,255,255,.0)'); l.addColorStop(.12, 'rgba(255,255,255,.55)'); l.addColorStop(.22, 'rgba(255,255,255,.05)'); l.addColorStop(.85, 'rgba(255,255,255,0)'); l.addColorStop(.93, 'rgba(255,255,255,.3)'); l.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = l; g.fillRect(x, y, w, hh); };
+  const nug = (x, y, r) => { const hues = [[110,52,38],[96,40,34],[270,28,36],[84,46,44]];
+    for (let i = 0; i < 26; i++) { const a = rnd() * 6.28, d = rnd() * r * .75, [hh, s, l] = hues[(rnd() * 4) | 0]; g.fillStyle = `hsl(${hh} ${s}% ${l + rnd() * 10}%)`; g.beginPath(); g.ellipse(x + Math.cos(a) * d, y + Math.sin(a) * d * .8, r * .32, r * .24, a, 0, 7); g.fill(); }
+    g.strokeStyle = '#d07a2c'; g.lineWidth = 1.4; for (let i = 0; i < 14; i++) { const a = rnd() * 6.28, d = rnd() * r * .7, x0 = x + Math.cos(a) * d, y0 = y + Math.sin(a) * d * .8; g.beginPath(); g.moveTo(x0, y0); g.quadraticCurveTo(x0 + 5, y0 - 6, x0 + (rnd() - .5) * 14, y0 - 9); g.stroke(); }
+    g.fillStyle = 'rgba(255,255,255,.7)'; for (let i = 0; i < 70; i++) { const a = rnd() * 6.28, d = rnd() * r * .85; g.fillRect(x + Math.cos(a) * d, y + Math.sin(a) * d * .8, 1.6, 1.6); } };
+  g.textAlign = 'center';
+  if (p.cat === 'flower') {
+    shadow(240, 410, 150);
+    const jb = g.createLinearGradient(120, 0, 360, 0); jb.addColorStop(0, 'rgba(255,255,255,.35)'); jb.addColorStop(.5, 'rgba(255,255,255,.15)'); jb.addColorStop(1, 'rgba(255,255,255,.4)');
+    rr(128, 150, 224, 262, 26); g.fillStyle = jb; g.fill(); g.strokeStyle = 'rgba(80,70,110,.25)'; g.lineWidth = 2; g.stroke();
+    nug(200, 196, 46); nug(276, 206, 42); nug(240, 176, 34);
+    label(140, 238, 200, 150);
+    gloss(128, 150, 224, 262);
+    rr(118, 104, 244, 56, 14); g.fillStyle = lid; g.fill();
+    g.fillStyle = 'rgba(255,255,255,.12)'; for (let x = 130; x < 352; x += 9) g.fillRect(x, 110, 3, 44);
+    g.fillStyle = 'rgba(255,255,255,.25)'; g.fillRect(124, 110, 232, 4);
+  } else if (p.cat === 'preroll') {
+    const pack = /×/.test(p.size);
+    shadow(240, 400, 170);
+    if (pack) { rr(150, 120, 180, 270, 18); g.fillStyle = lid; g.fill(); label(166, 150, 148, 170, '#f4f0ea'); g.fillStyle = 'rgba(255,255,255,.12)'; g.fillRect(150, 344, 180, 3); }
+    const joint = (x, y, ang, len) => { g.save(); g.translate(x, y); g.rotate(ang);
+      g.beginPath(); g.moveTo(0, -9); g.lineTo(len * .78, -16); g.quadraticCurveTo(len, -8, len * 1.02, 0); g.quadraticCurveTo(len, 8, len * .78, 16); g.lineTo(0, 9); g.closePath();
+      const pg = g.createLinearGradient(0, -16, 0, 16); pg.addColorStop(0, '#fffdf8'); pg.addColorStop(.5, '#efe9df'); pg.addColorStop(1, '#cfc6b6'); g.fillStyle = pg; g.fill();
+      g.fillStyle = '#d9c39a'; g.fillRect(0, -9, 34, 18); g.strokeStyle = 'rgba(120,100,70,.35)'; g.lineWidth = 1; for (let i = 6; i < 34; i += 6) { g.beginPath(); g.moveTo(i, -9); g.lineTo(i, 9); g.stroke(); }
+      g.fillStyle = '#6f8a3e'; g.beginPath(); g.ellipse(len * 1.0, 0, 4, 9, 0, 0, 7); g.fill(); g.restore(); };
+    if (pack) { joint(96, 380, -.12, 200); joint(196, 410, -.06, 200); }
+    else { joint(70, 330, -.18, 320); joint(110, 395, -.08, 300); rr(300, 150, 120, 46, 10); g.fillStyle = '#fff'; g.fill(); g.fillStyle = lid; g.font = '600 13px Figtree'; g.fillText(p.brand.toUpperCase(), 360, 170); g.font = '15px Marcellus, serif'; g.fillStyle = '#1c1828'; g.fillText(p.name.replace(/ (joint|blunt)$/,'').slice(0, 16), 360, 188); }
+  } else if (p.cat === 'vape') {
+    shadow(240, 420, 90);
+    const oil = g.createLinearGradient(0, 170, 0, 380); oil.addColorStop(0, '#f2c25a'); oil.addColorStop(1, '#b46a12');
+    rr(206, 96, 68, 74, 14); g.fillStyle = '#222'; g.fill(); g.fillStyle = 'rgba(255,255,255,.15)'; g.fillRect(214, 104, 8, 58);
+    rr(200, 166, 80, 214, 12); g.fillStyle = 'rgba(255,255,255,.35)'; g.fill();
+    rr(208, 200, 64, 172, 8); g.fillStyle = oil; g.fill();
+    g.fillStyle = 'rgba(255,255,255,.5)'; for (let i = 0; i < 8; i++) { g.beginPath(); g.arc(222 + rnd() * 36, 220 + rnd() * 140, 1.5 + rnd() * 2.5, 0, 7); g.fill(); }
+    g.fillStyle = '#cfcfd6'; g.fillRect(236, 170, 8, 205);
+    gloss(200, 166, 80, 214);
+    const metal = g.createLinearGradient(200, 0, 280, 0); metal.addColorStop(0, '#8b8b93'); metal.addColorStop(.35, '#f2f2f5'); metal.addColorStop(1, '#77777f');
+    rr(198, 376, 84, 38, 6); g.fillStyle = metal; g.fill(); g.fillStyle = 'rgba(0,0,0,.2)'; g.fillRect(198, 390, 84, 2);
+    rr(300, 210, 128, 120, 12); g.fillStyle = '#fff'; g.fill(); g.fillStyle = lid; g.font = '600 12px Figtree'; g.fillText(p.brand.toUpperCase(), 364, 236);
+    g.font = '17px Marcellus, serif'; g.fillStyle = '#1c1828'; p.name.replace(/ cart$/,'').split(' ').slice(0, 4).reduce((a, w) => { const l = a[a.length - 1]; if ((l + ' ' + w).length > 12 && l) a.push(w); else a[a.length - 1] = (l ? l + ' ' : '') + w; return a; }, ['']).slice(0, 3).forEach((l, i) => g.fillText(l, 364, 262 + i * 20));
+    g.font = '500 12px Figtree'; g.fillStyle = '#5d5672'; g.fillText(p.size + ' cartridge', 364, 318);
+  } else if (p.cat === 'conc') {
+    shadow(220, 392, 130);
+    g.save(); g.beginPath(); g.ellipse(210, 300, 96, 26, 0, 0, 7); g.rect(114, 300, 192, 80); g.ellipse(210, 380, 96, 26, 0, 0, 7); g.restore();
+    const jar = g.createLinearGradient(114, 0, 306, 0); jar.addColorStop(0, 'rgba(255,255,255,.5)'); jar.addColorStop(.5, 'rgba(255,255,255,.2)'); jar.addColorStop(1, 'rgba(255,255,255,.55)');
+    g.fillStyle = jar; g.beginPath(); g.moveTo(114, 300); g.lineTo(114, 380); g.ellipse(210, 380, 96, 26, 0, Math.PI, 0, true); g.lineTo(306, 300); g.ellipse(210, 300, 96, 26, 0, 0, Math.PI, false); g.fill();
+    const wax = g.createRadialGradient(200, 330, 6, 210, 350, 90); wax.addColorStop(0, '#fbe08a'); wax.addColorStop(.6, '#e6b23e'); wax.addColorStop(1, '#b87b16');
+    g.fillStyle = wax; g.beginPath(); g.ellipse(210, 352, 80, 20, 0, 0, 7); g.fill(); g.beginPath(); g.ellipse(196, 340, 44, 16, -.2, 0, 7); g.fill();
+    g.fillStyle = 'rgba(255,255,255,.55)'; g.beginPath(); g.ellipse(186, 334, 16, 4, -.3, 0, 7); g.fill();
+    g.strokeStyle = 'rgba(80,70,110,.3)'; g.lineWidth = 2; g.beginPath(); g.ellipse(210, 300, 96, 26, 0, 0, 7); g.stroke();
+    g.save(); g.translate(352, 230); g.rotate(.22); g.fillStyle = lid; g.beginPath(); g.ellipse(0, 0, 90, 24, 0, 0, 7); g.fill(); g.fillRect(-90, -50, 180, 50); g.beginPath(); g.ellipse(0, -50, 90, 24, 0, 0, 7); g.fillStyle = '#fff'; g.fill();
+    g.fillStyle = lid; g.font = '600 13px Figtree'; g.fillText(p.brand.toUpperCase(), 0, -56); g.font = '17px Marcellus, serif'; g.fillStyle = '#1c1828'; g.fillText(p.name.split(' ').slice(0, 2).join(' '), 0, -36); g.restore();
+  } else if (p.cat === 'edible') {
+    shadow(240, 410, 170);
+    const choc = /chocolate/i.test(p.name), bar = /bar/.test(p.size);
+    const tone = `hsl(${h % 360} 45% 46%)`;
+    rr(130, 90, 220, 300, 22); g.fillStyle = bar ? '#3b2418' : tone; g.fill();
+    g.fillStyle = 'rgba(255,255,255,.14)'; rr(130, 90, 220, 26, 22); g.fill(); g.fillRect(130, 108, 220, 2);
+    label(150, 140, 180, 160, '#fbfaf7');
+    g.fillStyle = '#fff'; g.font = '600 13px Figtree'; g.fillText(p.thc.toUpperCase(), 240, 336);
+    gloss(130, 90, 220, 300);
+    for (let i = 0; i < 4; i++) { const x = 150 + i * 62 + rnd() * 8, y = 400 + rnd() * 18;
+      if (choc || bar) { g.fillStyle = '#4a2c1c'; rr(x - 22, y - 22, 44, 36, 8); g.fill(); g.fillStyle = 'rgba(255,255,255,.18)'; g.fillRect(x - 16, y - 18, 20, 3); }
+      else { g.fillStyle = `hsl(${(h + i * 35) % 360} 70% 58%)`; rr(x - 22, y - 20, 44, 36, 12); g.fill(); g.fillStyle = 'rgba(255,255,255,.75)'; for (let k = 0; k < 18; k++) g.fillRect(x - 20 + rnd() * 40, y - 18 + rnd() * 32, 2, 2); g.fillStyle = 'rgba(255,255,255,.35)'; g.fillRect(x - 14, y - 15, 16, 4); } }
+  } else {
+    shadow(240, 410, 120);
+    if (/Balm/.test(p.name)) {
+      g.fillStyle = lid; g.beginPath(); g.ellipse(240, 330, 120, 34, 0, 0, 7); g.fill(); g.fillRect(120, 270, 240, 60); g.beginPath(); g.ellipse(240, 270, 120, 34, 0, 0, 7); g.fillStyle = '#efe9f6'; g.fill();
+      g.fillStyle = lid; g.font = '600 14px Figtree'; g.fillText(p.brand.toUpperCase(), 240, 264); g.font = '24px Marcellus, serif'; g.fillStyle = '#1c1828'; g.fillText(p.name, 240, 290);
+    } else if (/dablicator/i.test(p.name)) {
+      g.save(); g.translate(240, 260); g.rotate(-.5); rr(-20, -150, 40, 300, 14); g.fillStyle = 'rgba(255,255,255,.55)'; g.fill(); rr(-12, -60, 24, 180, 8); const o = g.createLinearGradient(0, -60, 0, 120); o.addColorStop(0, '#6b3a12'); o.addColorStop(1, '#2b1606'); g.fillStyle = o; g.fill(); rr(-22, -190, 44, 50, 10); g.fillStyle = lid; g.fill(); g.restore();
+      rr(296, 140, 132, 96, 12); g.fillStyle = '#fff'; g.fill(); g.fillStyle = lid; g.font = '600 12px Figtree'; g.fillText(p.brand.toUpperCase(), 362, 168); g.font = '18px Marcellus, serif'; g.fillStyle = '#1c1828'; g.fillText('RSO', 362, 194); g.font = '500 12px Figtree'; g.fillStyle = '#5d5672'; g.fillText(p.size, 362, 216);
+    } else {
+      const amber = g.createLinearGradient(170, 0, 310, 0); amber.addColorStop(0, '#5a2a08'); amber.addColorStop(.3, '#a8561a'); amber.addColorStop(.6, '#7a3a0c'); amber.addColorStop(1, '#3f1c05');
+      rr(170, 200, 140, 210, 22); g.fillStyle = amber; g.fill();
+      rr(206, 160, 68, 46, 8); g.fillStyle = '#1c1828'; g.fill();
+      rr(220, 82, 40, 86, 18); g.fillStyle = lid; g.fill(); g.fillStyle = 'rgba(255,255,255,.18)'; g.fillRect(228, 92, 6, 64);
+      label(180, 250, 120, 130, '#fbfaf7');
+      gloss(170, 200, 140, 210);
+    }
+  }
+  shotCache.set(key, c); return c;
+}
+const clone = src => { const c = document.createElement('canvas'); c.width = src.width; c.height = src.height; c.getContext('2d').drawImage(src, 0, 0); return c; };
+window.ALTITUDE.packshot = (p, s) => clone(packshot(p, s));
+
+/* ===== Store ===== */
+const TABS = [['all', 'All'], ...Object.entries(MENU).map(([k, v]) => [k, v.label])];
+let cat = 'all', query = '', shown = 12;
+const tabs = $('#tabs'), grid = $('#grid'), moreBtn = $('#more');
+tabs.innerHTML = TABS.map(([k, l]) => `<button class="tab" type="button" data-cat="${k}" aria-pressed="${k === cat}">${esc(l)}<small>${k === 'all' ? ALL.length : MENU[k].items.length}</small></button>`).join('');
+const list = () => { const q = query.trim().toLowerCase(); return ALL.filter(p => (cat === 'all' || p.cat === cat) && (!q || (p.name + ' ' + p.brand + ' ' + MENU[p.cat].label).toLowerCase().includes(q))); };
+const lazy = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { const el = e.target; lazy.unobserve(el); const p = ALL.find(x => x.id === el.dataset.id); el.replaceChildren(clone(packshot(p, 480))); } }, {rootMargin: '300px'});
+function render() {
+  const items = list();
+  grid.innerHTML = items.length ? items.slice(0, shown).map(p => `<article class="card"><button class="shot" type="button" data-open="${p.id}" data-id="${p.id}" aria-label="${esc(p.name)}, details"></button><div class="meta"><p class="brand">${esc(p.brand)}</p><h3>${esc(p.name)}</h3><p class="spec">${esc(p.size)} · ${esc(p.thc)}</p><div class="buy"><span class="price">${money(p.price)}</span><button class="add" type="button" data-add="${p.id}">Add</button></div></div></article>`).join('')
+    : `<p class="empty">Nothing matches "${esc(query)}". Try a strain, brand or category.</p>`;
+  grid.querySelectorAll('.shot').forEach(el => lazy.observe(el));
+  moreBtn.parentElement.style.display = items.length > shown ? '' : 'none';
+  moreBtn.textContent = `Show ${Math.min(12, items.length - shown)} more`;
+}
+function setCat(k) { cat = k; shown = 12; tabs.querySelectorAll('.tab').forEach(t => t.setAttribute('aria-pressed', String(t.dataset.cat === k))); render(); }
+window.ALTITUDE.setCat = setCat;
+tabs.addEventListener('click', e => { const t = e.target.closest('.tab'); if (t) setCat(t.dataset.cat); });
+$('#q').addEventListener('input', e => { query = e.target.value; shown = 12; render(); });
+moreBtn.addEventListener('click', () => { shown += 12; render(); });
+render();
+
+/* cart: kept in this browser only */
+let cart = {}; try { cart = JSON.parse(localStorage.getItem('altitude-cart') || '{}') || {}; } catch { cart = {}; }
+const save = () => { try { localStorage.setItem('altitude-cart', JSON.stringify(cart)); } catch {} };
+const byId = id => ALL.find(p => p.id === id);
+function drawCart() {
+  for (const id of Object.keys(cart)) if (!byId(id) || cart[id] < 1) delete cart[id];
+  const ids = Object.keys(cart), n = ids.reduce((a, id) => a + cart[id], 0), sub = ids.reduce((a, id) => a + cart[id] * byId(id).price, 0);
+  $('#cart-count').textContent = n; $('#subtotal').textContent = money(sub); $('#reserve').disabled = !n; $('#reserve').style.opacity = n ? 1 : .5;
+  const lines = $('#lines');
+  if (!n) { lines.innerHTML = '<p class="nothing">Your order is empty. Add something from the menu.</p>'; return; }
+  lines.innerHTML = ids.map(id => { const p = byId(id); return `<div class="line" data-id="${id}"><span class="ph"></span><div><b>${esc(p.name)}</b><small>${esc(p.brand)} · ${esc(p.size)}</small><div class="qty" style="margin-top:6px"><button type="button" data-dec="${id}" aria-label="One fewer">−</button><span>${cart[id]}</span><button type="button" data-inc="${id}" aria-label="One more">+</button></div></div><span class="lp">${money(p.price * cart[id])}</span></div>`; }).join('');
+  lines.querySelectorAll('.line').forEach(l => l.querySelector('.ph').replaceWith(clone(packshot(byId(l.dataset.id), 128))));
+}
+function add(id, q = 1) { cart[id] = (cart[id] || 0) + q; save(); drawCart(); }
+drawCart();
+addEventListener('storage', e => { if (e.key === 'altitude-cart') { try { cart = JSON.parse(e.newValue || '{}') || {}; } catch { cart = {}; } drawCart(); } });
+
+/* overlays */
+const scrim = $('#scrim'), sheet = $('#sheet'), drawer = $('#drawer');
+let lastFocus = null, current = null, qty = 1;
+const lock = on => document.body.classList.toggle('locked', on);
+function openSheet(id) {
+  current = byId(id); qty = 1; lastFocus = document.activeElement;
+  $('#p-shot').replaceChildren(clone(packshot(current, 720)));
+  $('#p-brand').textContent = current.brand; $('#p-name').textContent = current.name; $('#p-price').textContent = money(current.price); $('#p-qty').textContent = qty;
+  const rows = [['Category', MENU[current.cat].label], ['Size', current.size], [current.cat === 'edible' || current.cat === 'tincture' ? 'Dose' : 'Tested', current.thc]];
+  $('#p-dl').innerHTML = rows.map(([a, b]) => `<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('');
+  sheet.classList.add('on'); scrim.classList.add('on'); lock(true); $('#sheet-close').focus();
+}
+function closeAll() { sheet.classList.remove('on'); drawer.classList.remove('on'); scrim.classList.remove('on'); lock(false); if (lastFocus) lastFocus.focus(); }
+function openCart() { lastFocus = document.activeElement; $('#handoff').classList.remove('on'); drawer.classList.add('on'); scrim.classList.add('on'); lock(true); $('#cart-close').focus(); }
+grid.addEventListener('click', e => {
+  const o = e.target.closest('[data-open]'), a = e.target.closest('[data-add]');
+  if (o) openSheet(o.dataset.open);
+  if (a) { add(a.dataset.add); a.textContent = 'Added'; a.classList.add('done'); setTimeout(() => { a.textContent = 'Add'; a.classList.remove('done'); }, 1200); }
+});
+$('#thread').addEventListener('click', e => { const o = e.target.closest('[data-open]'); if (o) openSheet(o.dataset.open); });
+$('#p-minus').onclick = () => { qty = Math.max(1, qty - 1); $('#p-qty').textContent = qty; };
+$('#p-plus').onclick = () => { qty = Math.min(10, qty + 1); $('#p-qty').textContent = qty; };
+$('#p-add').onclick = () => { add(current.id, qty); closeAll(); openCart(); };
+$('#lines').addEventListener('click', e => { const i = e.target.closest('[data-inc]'), d = e.target.closest('[data-dec]'); if (i) add(i.dataset.inc, 1); if (d) add(d.dataset.dec, -1); });
+$('#cart-open').onclick = openCart;
+$('#cart-close').onclick = closeAll; $('#sheet-close').onclick = closeAll; scrim.onclick = closeAll;
+$('#reserve').onclick = () => $('#handoff').classList.add('on');
+addEventListener('keydown', e => { if (e.key === 'Escape') { closeAll(); $('#notes').classList.remove('on'); } });
+
+/* hero thread + feature thumbnails */
+const pick = ids => ids.map(byId);
+$('#thread').innerHTML = pick(['flower-17', 'preroll-2', 'edible-11']).map(p => `<button class="item" type="button" data-open="${p.id}"><span class="ph" data-id="${p.id}"></span>${esc(p.name)}, ${esc(p.brand)}</button>`).join('');
+$('#thread').querySelectorAll('.ph').forEach(el => el.replaceWith(clone(packshot(byId(el.dataset.id), 128))));
+const THUMBS = [['flower-3', 'flower-20'], ['preroll-5', 'vape-4'], ['edible-2', 'tincture-1']], SPEC = ['flower', 'preroll', 'edible'];
+window.ALTITUDE.feature = i => { $('#thumbs').replaceChildren(...THUMBS[i].map(id => clone(packshot(byId(id), 240)))); $('#spec-shop').dataset.cat = SPEC[i]; $('#spec-shop').textContent = `Shop ${MENU[SPEC[i]].label.toLowerCase()}`; };
+window.ALTITUDE.feature(0);
+$('#spec-shop').addEventListener('click', e => setCat(e.currentTarget.dataset.cat));
+
+/* age gate: remembered for this browser session */
+const gate = $('#gate');
+let ok = false; try { ok = sessionStorage.getItem('altitude-21') === 'yes'; } catch {}
+if (ok) gate.hidden = true; else { lock(true); $('#gate-yes').focus(); }
+$('#gate-yes').onclick = () => { gate.hidden = true; lock(false); try { sessionStorage.setItem('altitude-21', 'yes'); } catch {} };
+$('#gate-no').onclick = () => { $('#gate-msg').style.display = 'block'; };
+
+/* concept notes */
+$('#notes-open').onclick = () => { $('#notes').classList.add('on'); $('#notes-close').focus(); };
+$('#notes-close').onclick = () => { $('#notes').classList.remove('on'); $('#notes-open').focus(); };
+
+/* required warnings: the Office's rotating statements, one at a time */
+const ROT = ['Cannabis can impair concentration and coordination. Do not operate a vehicle or machinery under the influence of cannabis.', 'Cannabis can be addictive.', 'There may be health risks associated with consumption of this product.', 'Cannabis is not recommended for use by persons who are pregnant or nursing.'];
+let ri = 0; setInterval(() => { ri = (ri + 1) % ROT.length; $('#rot').textContent = ROT[ri]; }, 8000);
+
+/* header gets a solid background once the stage has scrolled away */
+const topbar = $('#top');
+new IntersectionObserver(([e]) => topbar.classList.toggle('solid', !e.isIntersecting), {rootMargin: '-80px 0px 0px 0px'}).observe($('#stage'));
+}
+</script>
+
+<script type="module">
+import * as THREE from 'three';
+import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+import {mergeGeometries} from 'three/addons/utils/BufferGeometryUtils.js';
+
+const root = document.getElementById('root'), stage = document.getElementById('stage'), canvas = document.getElementById('c');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const N = 7, PER = 0.85;
+const SVH = CSS.supports('height', '100svh') ? '100svh' : '100vh';
+root.style.height = `calc(${SVH} * ${(1 + (N - 1) * PER).toFixed(3)})`;
+const coarse = matchMedia('(pointer: coarse)').matches;
+const TAU = Math.PI * 2;
+
+// ---------- scroll → scene coordinate (holds on each scene, eases between) ----------
+const cl = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x;
+const ease = t => t < .5 ? 4*t*t*t : 1 - Math.pow(-2*t + 2, 3) / 2;
+const sm = x => { const t = cl(x); return t*t*(3 - 2*t); };
+function sceneCoord() {
+  const r = root.getBoundingClientRect(), travel = r.height - stage.clientHeight;
+  const p = travel > 0 ? cl(-r.top / travel) : 0, t = p * (N - 1), i = Math.min(Math.floor(t), N - 2), h = .18;
+  return i + ease(cl((t - i - h) / (1 - 2*h)));
+}
+const span = (c, a, b) => Math.min(sm((c - (a - .55)) / .3), sm((b + .55 - c) / .3));
+function goScene(s) {
+  const r = root.getBoundingClientRect(), travel = r.height - stage.clientHeight;
+  scrollTo({top: scrollY + r.top + travel * (s / (N - 1)) + 1, behavior: reduce ? 'auto' : 'smooth'});
+}
+document.querySelectorAll('[data-scene]').forEach(el => el.addEventListener('click', e => { e.preventDefault(); goScene(+el.dataset.scene); }));
+
+// ---------- text layer ----------
+const fxs = [...document.querySelectorAll('.fx')].map(el => ({el, a: +el.dataset.a, b: +el.dataset.b, v: -1}));
+const words = [...document.querySelectorAll('#words span')];
+const dots = [...document.querySelectorAll('.dots button')];
+const navs = [...document.querySelectorAll('.top nav button[data-scene]')];
+const count = document.getElementById('count'), topbar = document.querySelector('.top');
+const paper = [235,231,242], night = [42,33,66];
+let cs = -1, lastDark = -1, lastBg = '', themeDark = null, lastFeat = -1;
+const theme = document.getElementById('theme');
+const bgCol = new THREE.Color();
+function paint(c, rootBottom) {
+  for (const f of fxs) {
+    const v = span(c, f.a, f.b);
+    if (Math.abs(v - f.v) < .002) continue; f.v = v;
+    f.el.style.opacity = v.toFixed(3);
+    f.el.style.visibility = v < .01 ? 'hidden' : 'visible';
+    if (!f.el.classList.contains('word') && !f.el.classList.contains('big')) f.el.style.translate = `0 ${((1 - v) * 22).toFixed(1)}px`;
+    f.el.style.setProperty('--p', v.toFixed(3));
+    if (f.el.classList.contains('big')) f.el.style.setProperty('--draw', `${((1 - v) * 100).toFixed(1)}%`);
+  }
+  const w = Math.round(cl((c - .75) * 2.2, 0, 4));
+  words.forEach((s, i) => s.toggleAttribute('data-on', i <= w));
+  const s = Math.round(c);
+  dots.forEach((d, i) => d.setAttribute('aria-current', String(i + 3 === s)));
+  if (s >= 3 && s <= 5) { count.textContent = `${s - 2} of 3`; if (s !== lastFeat) { lastFeat = s; window.ALTITUDE.feature(s - 3); } }
+  navs[0].setAttribute('aria-current', String(s === 1 || s === 2));
+  navs[1].setAttribute('aria-current', String(s >= 3 && s <= 5));
+  const d = span(c, 3, 5); nightK = d; const inStage = rootBottom > 72, dark = inStage ? Math.round(d * 100) / 100 : 0;
+  const rgb = paper.map((x, i) => Math.round(x + (night[i] - x) * d));
+  const bg = `rgb(${rgb.join(',')})`;
+  if (bg !== lastBg) { lastBg = bg; stage.style.setProperty('--stage-bg', bg); bgCol.setRGB(rgb[0]/255, rgb[1]/255, rgb[2]/255, THREE.SRGBColorSpace); if (scene.fog) scene.fog.color.copy(bgCol); }
+  if (dark !== lastDark) { lastDark = dark; document.documentElement.style.setProperty('--dark', dark); topbar.classList.toggle('dark', dark > .5); }
+  const isDark = dark > .5; if (isDark !== themeDark) { themeDark = isDark; theme.content = isDark ? '#2a2142' : '#ebe7f2'; }
+}
+
+// ---------- preloader ----------
+const pre = document.getElementById('pre'), bar = document.getElementById('pre-bar'), num = document.getElementById('pre-count');
+let preDone = reduce, built = false;
+const finishPre = () => { if (preDone && pre.classList.contains('gone')) return; preDone = true; pre.classList.add('gone'); introStart = performance.now(); };
+document.getElementById('pre-skip').addEventListener('click', finishPre);
+if (reduce) pre.classList.add('gone');
+const preStart = performance.now();
+function preTick(now) {
+  if (preDone) return;
+  const k = cl((now - preStart) / 2200), shown = built ? k : Math.min(k, .9);
+  bar.style.transform = `scaleX(${shown})`; num.textContent = String(Math.round(shown * 100)).padStart(3, '0');
+  if (shown >= 1) setTimeout(finishPre, 200); else requestAnimationFrame(preTick);
+}
+requestAnimationFrame(preTick);
+let introStart = reduce ? -1e9 : Infinity;
+
+// ---------- 3D ----------
+let renderer = null;
+try { renderer = new THREE.WebGLRenderer({canvas, antialias: true, alpha: true}); } catch (e) { canvas.style.display = 'none'; }
+const scene = new THREE.Scene();
+scene.fog = new THREE.Fog(0xebe7f2, 300, 980);
+const camera = new THREE.PerspectiveCamera(24, 1, 0.5, 1400);
+if (renderer) {
+  renderer.setPixelRatio(Math.min(devicePixelRatio, coarse ? 1.5 : 2));
+  renderer.toneMapping = THREE.NeutralToneMapping;
+  renderer.shadowMap.enabled = !coarse; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+  const pmrem = new THREE.PMREMGenerator(renderer);
+  scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+  scene.environmentIntensity = 0.55;
+}
+const key = new THREE.DirectionalLight(0xfff1dc, 2.4); key.position.set(-24, 46, 30); key.castShadow = true;
+key.shadow.mapSize.set(2048, 2048); Object.assign(key.shadow.camera, {left:-18, right:18, top:30, bottom:-8, near:1, far:120});
+key.shadow.bias = -0.0005; key.shadow.normalBias = 0.04; scene.add(key);
+const rim = new THREE.DirectionalLight(0xc9b8ff, 1.6); rim.position.set(26, 22, -30); scene.add(rim);
+scene.add(new THREE.HemisphereLight(0xf6f2ff, 0x4a3d6a, 0.7));
+
+// seeded random so the plant grows the same way every visit
+let seed = 20261211; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647; const rr = (a, b) => a + (b - a) * rnd();
+const V = (x, y, z) => new THREE.Vector3(x, y, z), UP = V(0, 1, 0);
+
+// a tube that tapers from r0 to r1 along a curve
+function taper(curve, r0, r1, seg = 20, rad = 8) {
+  const fr = curve.computeFrenetFrames(seg, false), pos = [], idx = [], uv = [];
+  for (let i = 0; i <= seg; i++) { const t = i / seg, p = curve.getPointAt(t), n = fr.normals[i], b = fr.binormals[i], r = r0 + (r1 - r0) * t;
+    for (let j = 0; j <= rad; j++) { const a = j / rad * TAU, c = Math.cos(a), s = Math.sin(a); pos.push(p.x + r * (c * n.x + s * b.x), p.y + r * (c * n.y + s * b.y), p.z + r * (c * n.z + s * b.z)); uv.push(j / rad, t); } }
+  for (let i = 0; i < seg; i++) for (let j = 0; j < rad; j++) { const a = i * (rad + 1) + j, b2 = a + rad + 1; idx.push(a, b2, a + 1, b2, b2 + 1, a + 1); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals(); return g;
+}
+
+// one serrated leaflet, pointing +y, facing +z, folded along the midrib
+function leaflet(L, W, teeth = 13, fold = .32, droop = .12) {
+  const M = teeth * 4, pos = [], uv = [], idx = [];
+  for (let i = 0; i <= M; i++) {
+    const t = i / M, base = Math.pow(Math.sin(Math.PI * Math.pow(t, .72)), 1.15), saw = (t * teeth) % 1, tooth = t > .06 && t < .96 ? 1 + .2 * saw - .1 : 1;
+    const w = W * base * tooth, y = t * L, z = droop * L * t * t;
+    pos.push(-w, y, z - fold * w, 0, y, z + .02 * L, w, y, z - fold * w); uv.push(0, t, .5, t, 1, t);
+  }
+  for (let i = 0; i < M; i++) { const a = i * 3, b = a + 3; idx.push(a, b, a + 1, b, b + 1, a + 1, a + 1, b + 1, a + 2, b + 1, b + 2, a + 2); }
+  const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); g.setAttribute('uv', new THREE.Float32BufferAttribute(uv, 2)); g.setIndex(idx); g.computeVertexNormals(); return g;
+}
+function leafMap() {
+  const c = document.createElement('canvas'); c.width = 128; c.height = 512; const g = c.getContext('2d');
+  const gr = g.createLinearGradient(0, 0, 0, 512); gr.addColorStop(0, '#2c4d1f'); gr.addColorStop(.6, '#365c25'); gr.addColorStop(1, '#41692c'); g.fillStyle = gr; g.fillRect(0, 0, 128, 512);
+  const side = g.createLinearGradient(0, 0, 128, 0); side.addColorStop(0, 'rgba(20,40,10,.35)'); side.addColorStop(.5, 'rgba(255,255,255,0)'); side.addColorStop(1, 'rgba(20,40,10,.35)'); g.fillStyle = side; g.fillRect(0, 0, 128, 512);
+  g.strokeStyle = 'rgba(190,220,150,.55)'; g.lineWidth = 3; g.beginPath(); g.moveTo(64, 512); g.lineTo(64, 0); g.stroke();
+  g.lineWidth = 1.2; g.strokeStyle = 'rgba(180,210,140,.35)'; for (let y = 470; y > 20; y -= 26) { g.beginPath(); g.moveTo(64, y); g.quadraticCurveTo(40, y - 10, 4, y - 30); g.moveTo(64, y); g.quadraticCurveTo(88, y - 10, 124, y - 30); g.stroke(); }
+  for (let i = 0; i < 2500; i++) { g.fillStyle = `rgba(${rnd() > .5 ? '255,255,255' : '0,0,0'},.04)`; g.fillRect(rnd() * 128, rnd() * 512, 2, 2); }
+  const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8; return t;
+}
+function dotSprite() { const c = document.createElement('canvas'); c.width = c.height = 32; const g = c.getContext('2d'); const r = g.createRadialGradient(16, 16, 0, 16, 16, 16); r.addColorStop(0, 'rgba(255,255,255,1)'); r.addColorStop(.4, 'rgba(255,255,255,.8)'); r.addColorStop(1, 'rgba(255,255,255,0)'); g.fillStyle = r; g.fillRect(0, 0, 32, 32); return new THREE.CanvasTexture(c); }
+
+// orient local (x: side, y: along, z: face) onto a direction with the face kept upward
+function basisTo(dir, roll = 0) {
+  const y = dir.clone().normalize(); let x = new THREE.Vector3().crossVectors(y, UP); if (x.lengthSq() < 1e-4) x.set(1, 0, 0); x.normalize();
+  let z = new THREE.Vector3().crossVectors(x, y).normalize();
+  if (roll) { const q = new THREE.Quaternion().setFromAxisAngle(y, roll); x.applyQuaternion(q); z.applyQuaternion(q); }
+  return new THREE.Matrix4().makeBasis(x, y, z);
+}
+
+const plant = new THREE.Group(), world = new THREE.Group(); world.add(plant); scene.add(world);
+let mats = [], mountainMat = null, nightK = 0;
+function build() {
+  const leafG = [], stemG = [], budG = [], pistil = [], frost = [];
+  const LEAFLET = [leaflet(1, .13), leaflet(1, .15, 12, .36, .16), leaflet(1, .11, 14, .28, .1)];
+  // a fan leaf of n leaflets at p, pointing along dir
+  function fan(p, dir, size, n = 7, droop = .35) {
+    const d = dir.clone().setY(0).normalize(); d.y = Math.sin(droop) * .4 + dir.y * .5; d.normalize();
+    const pet = size * .45, tip = p.clone().addScaledVector(d, pet);
+    const mid = p.clone().lerp(tip, .5); mid.y += pet * .12;
+    stemG.push(taper(new THREE.CatmullRomCurve3([p, mid, tip]), .05 * size, .025 * size, 6, 5));
+    const B = basisTo(d), tilt = new THREE.Matrix4().makeRotationX(-droop * .6);
+    for (let k = 0; k < n; k++) {
+      const a = (k / (n - 1) - .5) * 2.35, len = size * (.42 + .58 * Math.pow(Math.cos(a * .78), 1.6)) * rr(.92, 1.05);
+      const g = LEAFLET[k % 3].clone();
+      const m = new THREE.Matrix4().makeScale(len, len, len).premultiply(new THREE.Matrix4().makeRotationX(rr(-.12, .12) - Math.abs(a) * .18)).premultiply(new THREE.Matrix4().makeRotationZ(-a)).premultiply(tilt).premultiply(B).premultiply(new THREE.Matrix4().makeTranslation(tip.x, tip.y, tip.z));
+      g.applyMatrix4(m); leafG.push(g);
+    }
+  }
+  // a bud: stacked calyxes around an axis, with sugar leaves, pistils and frost
+  const calyx = new THREE.SphereGeometry(1, 6, 4), DENS = coarse ? .55 : 1;
+  function bud(base, dir, h, r) {
+    const ax = dir.clone().normalize(), B = basisTo(ax), cnt = Math.round((90 + h * r * 210) * DENS);
+    const col = new THREE.Color();
+    for (let i = 0; i < cnt; i++) {
+      const t = Math.pow(rnd(), .9), prof = Math.pow(Math.sin(Math.PI * (.1 + .9 * t)), .5) * (1 - .5 * t) + .12, a = rnd() * TAU, rad = r * prof * rr(.72, 1);
+      const lp = V(Math.cos(a) * rad, t * h, Math.sin(a) * rad).applyMatrix4(B).add(base);
+      const s = r * rr(.13, .22) * (1 - .3 * t), g = calyx.clone();
+      const out = V(Math.cos(a), .9, Math.sin(a)).applyMatrix4(B).normalize();
+      g.applyMatrix4(new THREE.Matrix4().makeScale(s, s * 1.8, s * .85).premultiply(basisTo(out, rnd() * TAU)).premultiply(new THREE.Matrix4().makeTranslation(lp.x, lp.y, lp.z)));
+      const k = rnd(); if (k < .18) col.setHSL(.77 + rnd() * .03, .22, .26 + rnd() * .06); else if (k < .3) col.setHSL(.19, .2, .44 + rnd() * .08); else col.setHSL(.2 + rnd() * .05, .34 + rnd() * .14, .25 + rnd() * .1);
+      const n = g.attributes.position.count, cols = new Float32Array(n * 3); for (let v = 0; v < n; v++) { cols[v * 3] = col.r; cols[v * 3 + 1] = col.g; cols[v * 3 + 2] = col.b; }
+      g.setAttribute('color', new THREE.BufferAttribute(cols, 3)); budG.push(g);
+      if (rnd() < .7) { const p0 = lp.clone().addScaledVector(out, s * .9), p1 = p0.clone().addScaledVector(out, s * rr(.8, 1.6)).add(V(rr(-.3, .3), rr(0, .4), rr(-.3, .3)).multiplyScalar(s)); pistil.push(p0.x, p0.y, p0.z, p1.x, p1.y, p1.z); }
+      for (let f = 0; f < 4; f++) { const fp = lp.clone().addScaledVector(V(rr(-1, 1), rr(-1, 1), rr(-1, 1)).normalize(), s * 1.02); frost.push(fp.x, fp.y, fp.z); }
+      if (rnd() < .07) { const g2 = LEAFLET[2].clone(), L2 = r * rr(.6, 1.0); g2.applyMatrix4(new THREE.Matrix4().makeScale(L2, L2, L2).premultiply(basisTo(out.clone().add(V(0, .6, 0)), rr(-1, 1))).premultiply(new THREE.Matrix4().makeTranslation(lp.x, lp.y, lp.z))); leafG.push(g2); }
+    }
+  }
+  // the main stem, with opposite pairs of branches turning 90° at each node
+  const H = 19, POT = 4.2, nodes = 9;
+  const stemPts = []; for (let i = 0; i <= 8; i++) { const y = POT + i / 8 * H; stemPts.push(V(Math.sin(i * 1.3) * .12, y, Math.cos(i * 1.7) * .1)); }
+  const stem = new THREE.CatmullRomCurve3(stemPts); stemG.push(taper(stem, .36, .1, 40, 10));
+  for (let i = 0; i < nodes; i++) {
+    const t = .1 + i / nodes * .8, p = stem.getPointAt(t), life = 1 - t, phase = i % 2 ? Math.PI / 2 : 0;
+    for (const side of [0, Math.PI]) {
+      const a = phase + side + rr(-.25, .25), out = V(Math.cos(a), 0, Math.sin(a));
+      const len = 1.6 + life * 4.6;
+      const end = p.clone().addScaledVector(out, len * .62).add(V(0, len * 1.15, 0)), mid = p.clone().addScaledVector(out, len * .5).add(V(0, len * .35, 0));
+      const br = new THREE.CatmullRomCurve3([p, mid, end]); stemG.push(taper(br, .14 + life * .1, .05, 14, 6));
+      fan(p.clone().add(V(0, .05, 0)), out.clone().applyAxisAngle(UP, .5), 3.8 + life * 3.6, life > .4 ? 7 : 5, .5);
+      if (life > .35) fan(br.getPointAt(.55), out.clone().applyAxisAngle(UP, -.6), 2.2 + life * 1.6, 5, .3);
+      bud(end.clone().add(V(0, -.5, 0)), V(out.x * .12, 1, out.z * .12), 1.5 + (1 - life) * 1.3, .5 + (1 - life) * .18);
+      fan(end.clone().add(V(0, -.3, 0)), out.clone().applyAxisAngle(UP, 2), 1.6, 5, .2);
+    }
+  }
+  const top = stem.getPointAt(1); bud(top.clone().add(V(0, -2.4, 0)), UP, 5.2, 1.05);
+  for (let k = 0; k < 4; k++) fan(top.clone().add(V(0, -1.6 - k * .7, 0)), V(Math.cos(k * 1.9), 0, Math.sin(k * 1.9)), 2 - k * .15, 5, .1);
+
+  const leafMat = new THREE.MeshStandardMaterial({map: leafMap(), roughness: .62, side: THREE.DoubleSide});
+  const stemMat = new THREE.MeshStandardMaterial({color: 0x5a7a38, roughness: .75});
+  const budMat = new THREE.MeshStandardMaterial({vertexColors: true, roughness: .55, metalness: 0});
+  const mk = (arr, mat) => { const m = new THREE.Mesh(mergeGeometries(arr), mat); m.castShadow = m.receiveShadow = true; plant.add(m); return m; };
+  mk(leafG, leafMat); mk(stemG, stemMat); mk(budG, budMat);
+  const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.Float32BufferAttribute(pistil, 3));
+  plant.add(new THREE.LineSegments(pg, new THREE.LineBasicMaterial({color: 0xd9782a, transparent: true, opacity: .9})));
+  const fg = new THREE.BufferGeometry(); fg.setAttribute('position', new THREE.Float32BufferAttribute(frost, 3));
+  plant.add(new THREE.Points(fg, new THREE.PointsMaterial({size: .055, map: dotSprite(), transparent: true, depthWrite: false, color: 0xf4f6ee})));
+
+  // fabric grow pot and soil
+  const pot = new THREE.Mesh(new THREE.CylinderGeometry(3.3, 2.8, POT, 48, 1, true), new THREE.MeshStandardMaterial({color: 0x2a2433, roughness: .95, side: THREE.DoubleSide}));
+  pot.position.y = POT / 2; pot.castShadow = pot.receiveShadow = true; plant.add(pot);
+  const rimG = new THREE.Mesh(new THREE.TorusGeometry(3.3, .14, 8, 48), pot.material); rimG.rotation.x = Math.PI / 2; rimG.position.y = POT; plant.add(rimG);
+  const soil = new THREE.Mesh(new THREE.CircleGeometry(3.25, 48), new THREE.MeshStandardMaterial({color: 0x3b2c22, roughness: 1})); soil.rotation.x = -Math.PI / 2; soil.position.y = POT - .25; soil.receiveShadow = true; plant.add(soil);
+
+  // the Altitude mountain: three faceted peaks like the logo, the plant on the summit
+  const MW = 420, seg = coarse ? 110 : 170, mg = new THREE.PlaneGeometry(MW, MW, seg, seg); mg.rotateX(-Math.PI / 2);
+  const peaks = [[0, 0, 70, 120], [-95, -60, 52, 105], [100, -80, 46, 100], [-160, 40, 30, 90], [180, 30, 26, 90]];
+  const hsh = (x, z) => { const s = Math.sin(x * 12.9898 + z * 78.233) * 43758.5453; return s - Math.floor(s); };
+  const noise = (x, z) => { const xi = Math.floor(x), zi = Math.floor(z), xf = x - xi, zf = z - zi, u = xf * xf * (3 - 2 * xf), v = zf * zf * (3 - 2 * zf);
+    return THREE.MathUtils.lerp(THREE.MathUtils.lerp(hsh(xi, zi), hsh(xi + 1, zi), u), THREE.MathUtils.lerp(hsh(xi, zi + 1), hsh(xi + 1, zi + 1), u), v); };
+  const ridged = (x, z) => { let a = 0, f = 1 / 26, amp = 1; for (let o = 0; o < 4; o++) { a += (1 - Math.abs(noise(x * f, z * f) * 2 - 1)) * amp; f *= 2.1; amp *= .48; } return a; };
+  const P = mg.attributes.position, cols = new Float32Array(P.count * 3), cLow = new THREE.Color(0x6a5c96), cMid = new THREE.Color(0x8f80bd), cTop = new THREE.Color(0xe9e4f4), cc = new THREE.Color();
+  for (let i = 0; i < P.count; i++) {
+    const x = P.getX(i), z = P.getZ(i); let y = -80;
+    for (const [px, pz, ph, pr] of peaks) { const d = Math.hypot(x - px, z - pz), k = Math.max(0, 1 - d / pr); y = Math.max(y, ph * Math.pow(k, 1.25) - 70 + ridged(x, z) * 7 * k); }
+    const dc = Math.hypot(x, z); if (dc < 6) y = 0.2; else if (dc < 14) y = Math.min(y, THREE.MathUtils.lerp(0.2, y, (dc - 6) / 8));
+    P.setY(i, y - .3);
+    const hgt = cl((y + 70) / 72); cc.copy(cLow).lerp(cMid, sm(hgt * 1.4)).lerp(cTop, sm((hgt - .62) / .3));
+    const j = (hsh(x, z) - .5) * .06; cols[i * 3] = cc.r + j; cols[i * 3 + 1] = cc.g + j; cols[i * 3 + 2] = cc.b + j;
+  }
+  mg.setAttribute('color', new THREE.BufferAttribute(cols, 3));
+  const flat = mg.toNonIndexed(); flat.computeVertexNormals();
+  const mountain = new THREE.Mesh(flat, new THREE.MeshStandardMaterial({vertexColors: true, roughness: .92, flatShading: true}));
+  mountain.receiveShadow = true; world.add(mountain); mountainMat = mountain.material; mountainMat.transparent = true;
+  mats = [leafMat, stemMat, budMat];
+}
+
+// ---------- scenes: where the plant sits, how it's seen ----------
+// fx/fy: offset as a fraction of the stage half-width/half-height; d: camera distance; az/el: camera angle in degrees; ty: look-at height; rot: plant turn
+const WIDE = [
+  {fx:.42, fy:-.02, d:1.55, az:12, el:8,  ty:12,  rot:0},
+  {fx:0,   fy:-.30, d:7.2,  az:18, el:13, ty:-14, rot:TAU*.5},
+  {fx:.26, fy:-.04, d:.55,  az:28, el:10, ty:20.5,rot:TAU*.75},
+  {fx:.12, fy:-.02, d:1.45, az:4,  el:6,  ty:12,  rot:TAU},
+  {fx:.12, fy:0,    d:.85,  az:20, el:34, ty:15,  rot:TAU + .7},
+  {fx:.12, fy:-.02, d:1.25, az:8,  el:58, ty:13,  rot:TAU + 1.6},
+  {fx:.16, fy:-.06, d:1.8,  az:10, el:10, ty:11,  rot:2*TAU},
+];
+const TALL = [
+  {fx:0, fy:-.48, d:2.2,  az:12, el:8,  ty:12,  rot:0},
+  {fx:0, fy:-.22, d:9.5,  az:18, el:13, ty:-14, rot:TAU*.5},
+  {fx:0, fy:-.18, d:.75,  az:28, el:10, ty:20.5,rot:TAU*.75},
+  {fx:0, fy:.38,  d:2.6,  az:4,  el:6,  ty:12,  rot:TAU},
+  {fx:0, fy:.36,  d:1.5,  az:20, el:34, ty:15,  rot:TAU + .7},
+  {fx:0, fy:.36,  d:2.2,  az:8,  el:58, ty:13,  rot:TAU + 1.6},
+  {fx:0, fy:-.22, d:3.0,  az:10, el:10, ty:11,  rot:2*TAU},
+];
+const SHORT = WIDE.map((p, i) => ({...p, fx: i === 1 ? .3 : .5}));
+const KEYS = Object.keys(WIDE[0]);
+const lerp = (a, b, t) => a + (b - a) * t;
+function sceneParams(c) {
+  const P = short ? SHORT : tall ? TALL : WIDE, i = Math.min(Math.floor(c), N - 2), t = c - i, o = {};
+  for (const k of KEYS) o[k] = lerp(P[i][k], P[i + 1][k], t);
+  return o;
+}
+
+// ---------- input: drag sideways to turn ----------
+const U = {spin: 0, vel: 0, drag: false, x: 0, t: 0};
+canvas.addEventListener('pointerdown', e => { if (U.drag) return; U.drag = true; U.vel = 0; U.x = e.clientX; U.t = performance.now(); canvas.setPointerCapture(e.pointerId); });
+canvas.addEventListener('pointermove', e => { if (!U.drag) return; const now = performance.now(), dx = e.clientX - U.x; U.spin += dx * .012; U.vel = dx * .012 / Math.max(8, now - U.t) * 1000; U.x = e.clientX; U.t = now; });
+const up = e => { if (!U.drag) return; U.drag = false; if (e.type === 'pointercancel' || performance.now() - U.t > 80) U.vel = 0; };
+canvas.addEventListener('pointerup', up); canvas.addEventListener('pointercancel', up);
+
+// ---------- loop ----------
+let visible = true; new IntersectionObserver(([e]) => { visible = e.isIntersecting; }).observe(stage);
+let W = 0, Hs = 0, tall = false, short = false;
+function resize() { W = stage.clientWidth; Hs = stage.clientHeight; short = Hs < 520 && W >= Hs; tall = !short && (W < 761 || W / Hs < .8); if (renderer) renderer.setSize(W, Hs, false); camera.aspect = W / Hs; camera.fov = tall ? 30 : 24; camera.updateProjectionMatrix(); }
+let dirty = true;
+const stageRO = new ResizeObserver(() => { resize(); dirty = true; }); stageRO.observe(stage); resize();
+const target = new THREE.Vector3();
+let last = performance.now();
+function frame(now) {
+  requestAnimationFrame(frame);
+  const dt = Math.min(.05, (now - last) / 1000); last = now;
+  const c = sceneCoord(), prev = cs;
+  cs = cs < 0 || reduce ? c : cs + (c - cs) * Math.min(1, dt * 9);
+  if (Math.abs(c - cs) < .0005) cs = c;
+  if (cs !== prev || dirty) paint(cs, root.getBoundingClientRect().bottom);
+  if (!renderer || !built || !visible) return;
+  const sway = !coarse && !reduce;
+  if (!(dirty || sway || cs !== prev || U.drag || Math.abs(U.vel) > .002 || now - introStart < 1900)) return;
+  dirty = false;
+  const P = sceneParams(cs);
+  if (!U.drag) { U.spin += U.vel * dt; U.vel *= Math.pow(.05, dt); }
+  const ik = cl((now - introStart) / 1800), intro = 1 - Math.pow(1 - ik, 3);
+  plant.rotation.y = P.rot + U.spin + (1 - intro) * -2.2 + (sway ? Math.sin(now / 2600) * .05 : 0);
+  plant.scale.setScalar(.6 + .4 * intro);
+  plant.rotation.z = sway ? Math.sin(now / 1900) * .006 : 0;
+  const R = 52 * P.d, az = P.az * Math.PI / 180, el = P.el * Math.PI / 180;
+  target.set(0, P.ty, 0);
+  camera.position.set(R * Math.cos(el) * Math.sin(az), P.ty + R * Math.sin(el), R * Math.cos(el) * Math.cos(az));
+  camera.lookAt(target);
+  camera.setViewOffset(W, Hs, -P.fx * W / 2, P.fy * Hs / 2, W, Hs);
+  if (mountainMat) { mountainMat.opacity = 1 - nightK; mountainMat.depthWrite = nightK < .5; }
+  scene.fog.near = R * .85 + 30; scene.fog.far = R * .85 + 520;
+  renderer.render(scene, camera);
+}
+requestAnimationFrame(frame);
+
+(async () => {
+  if (!renderer) { built = true; return; }
+  try { await Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 2000))]); } catch {}
+  build();
+  built = true; dirty = true; stage.classList.add('ready');
+  if (reduce) introStart = -1e9;
+})();
+</script>
+</body>
+</html>
